@@ -1,41 +1,95 @@
 (() => {
-  const groups = [...document.querySelectorAll(".publication-rail details")];
-  const papers = document.querySelector(".publication-list");
-  let currentLink = null;
-  let currentPaper = null;
+  const controls = document.querySelector(".catalog-controls");
+  const list = document.querySelector(".catalog-list");
+  if (!controls || !list) return;
 
-  function showLocation() {
-    currentLink?.removeAttribute("aria-current");
-    currentLink = null;
-    currentPaper?.classList.remove("is-selected");
-    const target = document.getElementById(location.hash.slice(1));
-    currentPaper = target?.closest(".publication-list .paper");
-    currentPaper?.classList.add("is-selected");
-    const direction = target?.closest(".publication-direction");
-    const group = direction && groups.find(item => item.dataset.direction === direction.id);
-    if (!group) return;
+  const buttons = [...controls.querySelectorAll("[data-topic]")];
+  const input = controls.querySelector("#catalog-query");
+  const yearControl = controls.querySelector("#catalog-year");
+  const status = document.querySelector(".catalog-count");
+  const empty = document.querySelector(".catalog-empty");
+  const years = [...list.querySelectorAll(".catalog-year")];
+  const entries = years.map(section => ({
+    section,
+    records: [...section.querySelectorAll(".catalog-record")].map(record => ({
+      record,
+      text: [
+        ...[...record.querySelectorAll(".catalog-title, .catalog-authors, .catalog-venue")]
+          .map(element => element.textContent),
+        record.dataset.alias || "",
+      ].join(" ").normalize("NFKC").toLocaleLowerCase(),
+    })),
+  }));
+  const validTopics = new Set(buttons.map(button => button.dataset.topic));
+  const validYears = new Set([...yearControl.options].map(option => option.value));
+  let activeTopic = "";
 
-    group.open = true;
-    currentLink = [...group.querySelectorAll("a")].find(link => link.getAttribute("href") === location.hash)
-      || group.querySelector("summary");
-    currentLink.setAttribute("aria-current", "location");
+  function refresh() {
+    const words = input.value.normalize("NFKC").toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
+    let count = 0;
+    for (const { section, records } of entries) {
+      let hasVisibleRecord = false;
+      for (const { record, text } of records) {
+        const topics = record.dataset.topics.split(" ").filter(Boolean);
+        const matchesTopic = !activeTopic
+          || (activeTopic === "other" ? !topics.length : topics.includes(activeTopic));
+        const match = matchesTopic
+          && (!yearControl.value || yearControl.value === section.dataset.year)
+          && words.every(word => text.includes(word));
+        record.hidden = !match;
+        if (match) {
+          count++;
+          hasVisibleRecord = true;
+        }
+      }
+      section.hidden = !hasVisibleRecord;
+    }
+    for (const button of buttons) {
+      button.setAttribute("aria-pressed", String(button.dataset.topic === activeTopic));
+    }
+    status.textContent = count === Number(status.dataset.total)
+      ? `共 ${count} 条`
+      : `显示 ${count} 条，共 ${status.dataset.total} 条`;
+    empty.hidden = count !== 0;
   }
 
-  papers.addEventListener("click", event => {
-    if (event.defaultPrevented || event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
-    if (event.target.closest("a, button, input, select, textarea, summary, [contenteditable]")) return;
-    if (window.getSelection()?.isCollapsed === false) return;
-    const paper = event.target.closest(".paper[id]");
-    if (!paper) return;
+  function readLocation() {
+    const params = new URLSearchParams(location.search);
+    const legacy = location.hash.match(/^#papers-(power|scheduling|llm|ts|fl)(?:-(\d{4}))?$/);
+    const topic = params.get("topic") || legacy?.[1] || "";
+    const year = params.get("year") || legacy?.[2] || "";
+    activeTopic = validTopics.has(topic) ? topic : "";
+    yearControl.value = validYears.has(year) ? year : "";
+    input.value = params.get("q") || "";
+    refresh();
+    const fragment = document.getElementById(location.hash.slice(1));
+    if (fragment?.matches(".catalog-record") && fragment.hidden) {
+      activeTopic = "";
+      yearControl.value = "";
+      input.value = "";
+      refresh();
+    }
+  }
 
-    const fragment = "#" + paper.id;
-    if (fragment !== location.hash) history.replaceState(history.state, "", fragment);
-    showLocation();
-  });
+  function writeLocation() {
+    const url = new URL(location.href);
+    url.hash = "";
+    for (const [key, value] of [["topic", activeTopic], ["year", yearControl.value], ["q", input.value.trim()]]) {
+      if (value) url.searchParams.set(key, value);
+      else url.searchParams.delete(key);
+    }
+    history.replaceState(null, "", url);
+    refresh();
+  }
 
-  window.addEventListener("hashchange", showLocation);
-  window.addEventListener("popstate", showLocation);
-  window.addEventListener("pageshow", showLocation);
-  showLocation();
-  document.body.classList.add("publication-selection-ready");
+  buttons.forEach(button => button.addEventListener("click", () => {
+    activeTopic = button.dataset.topic;
+    writeLocation();
+  }));
+  input.addEventListener("input", writeLocation);
+  yearControl.addEventListener("change", writeLocation);
+  window.addEventListener("popstate", readLocation);
+  window.addEventListener("hashchange", readLocation);
+  readLocation();
+  controls.hidden = false;
 })();

@@ -1,0 +1,3422 @@
+{
+  "source": {
+    "url": "https://scholar.google.com/citations?user=IWsha94AAAAJ&hl=en",
+    "label": "Google Scholar",
+    "date": "2026-11-29",
+    "profile_rows": 342,
+    "rows_withheld": 61,
+    "matched_curated": 26,
+    "crossref_enriched": 91
+  },
+  "records": [
+    {
+      "id": "paper-interfacerca-2026",
+      "title": "InterfaceRCA: fault root cause analysis of microservice system based on interface multimodal data",
+      "authors": "Yongxiang Wang, Zhengyang Hu, Huikang Huang, Weiwei Lin, Keqin Li",
+      "venue": "Cluster Computing · 30 · 16",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/s10586-026-06819-x",
+      "doi": "10.1007/s10586-026-06819-x",
+      "topics": [],
+      "short": "InterfaceRCA",
+      "publication_detail": "2026 年 11 月在线发表 · 正式卷期为 2027 年"
+    },
+    {
+      "id": "scholar-g8uWPOAv7ggC",
+      "title": "Adaptive multi-objective swarm intelligence for containerized microservice deployment",
+      "authors": "Jiaxian Zhu, Weihua Bai, Huibing Zhang, Weiwei Lin, Teng Zhou, Keqin Li",
+      "venue": "Future Generation Computer Systems · 174 · 108012",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:g8uWPOAv7ggC",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1016/j.future.2025.108012",
+      "url": "https://doi.org/10.1016/j.future.2025.108012"
+    },
+    {
+      "id": "scholar-cBPnxVikjH8C",
+      "title": "An Extensible Thread Throttling Method for Multiple OpenMP Parallel Programs",
+      "authors": "Xiaoxuan Luo, Weiwei Lin, Jiachun Li, Fan Chen, Haocheng Zhong, Keqin Li",
+      "venue": "ACM Transactions on Embedded Computing Systems · 25(5) · 1-22",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:cBPnxVikjH8C",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1145/3769679",
+      "url": "https://doi.org/10.1145/3769679"
+    },
+    {
+      "id": "scholar-W2uZP3ddy8sC",
+      "title": "AQESF: An adaptive QoS-enhanced scheduling framework for online batch of task scheduling",
+      "authors": "Huikang Huang, Weiwei Lin, Minxian Xu, Keqin Li",
+      "venue": "Future Generation Computer Systems · 176 · 108174",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:W2uZP3ddy8sC",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1016/j.future.2025.108174",
+      "url": "https://doi.org/10.1016/j.future.2025.108174"
+    },
+    {
+      "id": "paper-double-bench-2026",
+      "title": "Are We on the Right Way to Assess Document Retrieval-Augmented Generation?",
+      "authors": "Wenxuan Shen, Mingjia Wang, Yaochen Wang, Dongping Chen, Junjie Yang, Yao Wan, Weiwei Lin",
+      "venue": "AAAI · Poster",
+      "year": 2026,
+      "url": "https://doi.org/10.1609/aaai.v40i39.40574",
+      "topics": [
+        "llm"
+      ],
+      "short": "Double-Bench",
+      "summary": "围绕文档检索增强生成构建评测基准，检查文档 RAG 系统的评估方式。",
+      "doi": "10.1609/aaai.v40i39.40574",
+      "links": [
+        {
+          "url": "https://github.com/ACAT-SCUT/Double-Bench",
+          "label": "代码"
+        }
+      ],
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:R22Rs3tN8aoC"
+    },
+    {
+      "id": "scholar-3A3nxV7CjKIC",
+      "title": "AWTO: A latency-optimized task offloading scheme for LLM-driven agentic workflows on heterogeneous edge",
+      "authors": "Peng Yu, Bo Liu, Shaomin Tang, Dongdong Li, Weiwei Lin",
+      "venue": "Future Generation Computer Systems · 180 · 108415",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:3A3nxV7CjKIC",
+      "topics": [
+        "scheduling",
+        "llm"
+      ],
+      "doi": "10.1016/j.future.2026.108415",
+      "url": "https://doi.org/10.1016/j.future.2026.108415"
+    },
+    {
+      "id": "scholar-orDZ08hpP44C",
+      "title": "BlockEdge: A Hybrid Blockchain Framework for Secure and Efficient Collaboration in EEC Environments",
+      "authors": "Wangbo Shen, Weiwei Lin, Tiansheng Huang, Xinyi Hu, Mian Guo, Haijie Wu",
+      "venue": "ACM Transactions on Internet Technology · 26(1) · 1-29",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:orDZ08hpP44C",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1145/3747349",
+      "url": "https://doi.org/10.1145/3747349"
+    },
+    {
+      "id": "scholar-vnF2_uLGgtgC",
+      "title": "BOTVPA: An SLO-Aware and Efficient Resource Scheduling Method for Microservice",
+      "authors": "Xiaoming Ye, Weiwei Lin, Xiaoxuan Luo, Mengheng Li, Qi Mu",
+      "venue": "IEEE Transactions on Services Computing · 19(4) · 2716-2729",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:vnF2_uLGgtgC",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1109/tsc.2026.3709898",
+      "url": "https://doi.org/10.1109/tsc.2026.3709898"
+    },
+    {
+      "id": "scholar-_tF6a-HnqWAC",
+      "title": "CAGO-ECIL: Cloud-Assisted Genetic Optimization for Edge-Class Incremental Learning with training acceleration",
+      "authors": "Huayue Zeng, Wangbo Shen, Haijie Wu, Min Dong, Weiwei Lin, C.L. Philip Chen",
+      "venue": "Future Generation Computer Systems · 174 · 108021",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:_tF6a-HnqWAC",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1016/j.future.2025.108021",
+      "url": "https://doi.org/10.1016/j.future.2025.108021"
+    },
+    {
+      "id": "scholar-U0iAMwwPxtsC",
+      "title": "Clover: Workload Verification for Real-Time Detection of Contention-Induced Slowdowns in Serverless Platforms",
+      "authors": "Junxian Shen, Han Zhang, Weiwei Lin, Yantao Geng, Jiawei Li, Jilong Wang, Mingwei Xu",
+      "venue": "IEEE Transactions on Networking · 34 · 4700-4715",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:U0iAMwwPxtsC",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1109/ton.2026.3680829",
+      "url": "https://doi.org/10.1109/ton.2026.3680829"
+    },
+    {
+      "id": "scholar-RMgMIBzvq-4C",
+      "title": "ComHA: Cloud-Edge-Device Cooperative Model Building Based on Hierarchical Automated Machine Learning",
+      "authors": "Weiwei Lin, Wangbo Shen, Wentai Wu, Keqin Li",
+      "venue": "IEEE Transactions on Computers · 75(8) · 2673-2686",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:RMgMIBzvq-4C",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1109/tc.2025.3628026",
+      "url": "https://doi.org/10.1109/tc.2025.3628026"
+    },
+    {
+      "id": "paper-concord-2026",
+      "title": "Concord: A GPU cluster scheduler with enhanced interference profiling and asymmetric job packing",
+      "authors": "Xinhua Wang, Weiwei Lin, Haijie Wu, Jidong Zhai, Keqin Li",
+      "venue": "FGCS",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.future.2026.108596",
+      "topics": [
+        "scheduling"
+      ],
+      "short": "Concord",
+      "summary": "通过干扰建模与非对称作业组合，优化 GPU 集群中的资源共享与调度。正式卷期为 2026 年 10 月。",
+      "doi": "10.1016/j.future.2026.108596",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:ifOnle78iJkC"
+    },
+    {
+      "id": "paper-crowdselect-2026",
+      "title": "CrowdSelect: Synthetic Instruction Data Selection with Multi-LLM Wisdom",
+      "authors": "Yisen Li, Lingfeng Yang, Wenxuan Shen, Pan Zhou, Yao Wan, Weiwei Lin, Dongping Chen",
+      "venue": "Findings of EACL",
+      "year": 2026,
+      "url": "https://aclanthology.org/2026.findings-eacl.79/",
+      "topics": [
+        "llm"
+      ],
+      "short": "CrowdSelect",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:9DLIHnF0jcYC"
+    },
+    {
+      "id": "scholar-XDrR66g3YHsC",
+      "title": "Deformable Pyramid Sparse Transformer for Semi-Supervised Driver Distraction Detection",
+      "authors": "Qiang Zhao, Zhichao Yu, Jiahui Yu, Simon James Fong, Yuchu Lin, Rui Wang, Weiwei Lin",
+      "venue": "Sensors · 26(3) · 803",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:XDrR66g3YHsC",
+      "topics": [],
+      "doi": "10.3390/s26030803",
+      "url": "https://doi.org/10.3390/s26030803"
+    },
+    {
+      "id": "scholar-aDl3D7KC1E4C",
+      "title": "Distributed Open-Set Human Activity Recognition for IoMT via Federated Data Stream Mining With Lightweight Auxiliary Novelty Detection on Wi-Fi CSI Edge Devices",
+      "authors": "Kexing Liu, Jiahui Yu, Rong Fu, Simon James Fong, Wei Luo, Weiwei Lin, Richard Charles Millham, Nilanjan Dey, Andrea Sciarrone",
+      "venue": "IEEE Transactions on Consumer Electronics · 72(4) · 8186-8198",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:aDl3D7KC1E4C",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1109/tce.2026.3723788",
+      "url": "https://doi.org/10.1109/tce.2026.3723788"
+    },
+    {
+      "id": "paper-exfairs-2026",
+      "title": "Experiential Fairness: Bridging the Gap Between User Experience and Resource-Centric Fairness in Online LLM Services",
+      "authors": "Jiahua Huang, Wentai Wu, Yongheng Liu, Guozhi Liu, Yang Wang, Weiwei Lin",
+      "venue": "AAAI",
+      "year": 2026,
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40946",
+      "topics": [
+        "llm"
+      ],
+      "short": "ExFairS",
+      "summary": "从用户体验出发重新定义大模型服务公平性，并设计轻量级推理调度框架。",
+      "links": [
+        {
+          "url": "https://github.com/dadiaokua/ExFairS",
+          "label": "代码"
+        }
+      ],
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:aEW5N-EHWIMC"
+    },
+    {
+      "id": "scholar-I858iXPj1OkC",
+      "title": "FLEX: Robust client selection for dynamic federated learning environments",
+      "authors": "Mao Li, Hao Li, Weiwei Lin, Dongdong Li, Li Zhang, James Z. Wang",
+      "venue": "Knowledge-Based Systems · 344 · 116014",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:I858iXPj1OkC",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1016/j.knosys.2026.116014",
+      "url": "https://doi.org/10.1016/j.knosys.2026.116014"
+    },
+    {
+      "id": "scholar-KTwcwpFFj4wC",
+      "title": "Interference modeling and scheduling for compute-intensive batch applications",
+      "authors": "Chennian Xiong, Weiwei Lin, Huikang Huang, Jianpeng Lin, Keqin Li",
+      "venue": "Future Generation Computer Systems · 179 · 108355",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:KTwcwpFFj4wC",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1016/j.future.2025.108355",
+      "url": "https://doi.org/10.1016/j.future.2025.108355"
+    },
+    {
+      "id": "scholar-yeL6HyUMUGUC",
+      "title": "Layer-Reused Collaborative Scheduling for Container-Dependent Tasks in Industrial Real-Time Systems",
+      "authors": "Haotong Zhang, Weiwei Lin, Yuebin Huang, Haijie Wu, Chenjieting Wu, Keqin Li",
+      "venue": "ACM Transactions on Embedded Computing Systems · 25(5) · 1-25",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:yeL6HyUMUGUC",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1145/3779131",
+      "url": "https://doi.org/10.1145/3779131"
+    },
+    {
+      "id": "scholar-xyvS_IvSCKsC",
+      "title": "maxVSTAR: Maximally Adaptive Vision-Guided CSI Sensing with Closed-Loop Edge Model Adaptation for Robust Human Activity Recognition",
+      "authors": "Kexing Liu, Simon James Fong, Joao Alexandre Lobo Marques, Weiwei Lin, Richard Charles Millham, Nilanjan Dey, Rui Wang, Andrea Sciarrone, Huafeng Qin",
+      "venue": "IEEE Internet of Things Journal · 1-1",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:xyvS_IvSCKsC",
+      "topics": [],
+      "doi": "10.1109/jiot.2026.3750216",
+      "url": "https://doi.org/10.1109/jiot.2026.3750216"
+    },
+    {
+      "id": "scholar-BAanoTsO0WEC",
+      "title": "MixloadSched: An interference aware and energy efficient scheduling method for mixed workloads in cloud data centers",
+      "authors": "Jianzhuo Li, Weiwei Lin, Haijie Wu, JiaHe Chen, Duanyang Du, Keqin Li",
+      "venue": "Future Generation Computer Systems · 185 · 108677",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:BAanoTsO0WEC",
+      "topics": [
+        "power",
+        "scheduling"
+      ],
+      "doi": "10.1016/j.future.2026.108677",
+      "url": "https://doi.org/10.1016/j.future.2026.108677"
+    },
+    {
+      "id": "paper-nospf-2026",
+      "title": "NoSPF: Non-Stationary Long-Term Power Consumption Forecasting for Servers in Cloud Data Centers",
+      "authors": "Ruichao Mo, Weiwei Lin, Shengsheng Lin, Simon Fong, Keqin Li",
+      "venue": "IEEE TC",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/TC.2025.3624486",
+      "topics": [
+        "power",
+        "ts"
+      ],
+      "short": "NoSPF",
+      "summary": "以分层优化刻画功耗序列中的平稳与非平稳成分，研究服务器长期功耗预测。",
+      "doi": "10.1109/tc.2025.3624486",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:Y0-TYkg6YM4C"
+    },
+    {
+      "id": "scholar-TGkaJS32XoUC",
+      "title": "One Size Fits All: Achieving Generic and Communication-Efficient Federated Multi-Task Learning via Bi-Level Sparsification",
+      "authors": "Wentai Wu, Chiyuan Tan, Zhetao Li, Saiqin Long, Pengpeng Qiao, Zhirun Zheng, Weiwei Lin, Yang Cao",
+      "venue": "IEEE Transactions on Mobile Computing · 25(10) · 16494-16506",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:TGkaJS32XoUC",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1109/tmc.2026.3683668",
+      "url": "https://doi.org/10.1109/tmc.2026.3683668"
+    },
+    {
+      "id": "scholar-eH23hyXCXa4C",
+      "title": "PaTGen: Temporal Similarity-Driven Proxy Benchmark Generation Method for Cloud Workloads",
+      "authors": "Haolang Yin, Weiwei Lin, Huikang Huang, Xiaoxuan Luo, Haocheng Zhong, Keqin Li",
+      "venue": "ACM Transactions on Architecture and Code Optimization · 23(2) · 1-25",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:eH23hyXCXa4C",
+      "topics": [
+        "ts"
+      ],
+      "doi": "10.1145/3816437",
+      "url": "https://doi.org/10.1145/3816437"
+    },
+    {
+      "id": "paper-pawssp-2026",
+      "title": "PAWSSP: A Two-Stage Parallelism-Aware Algorithm for Joint Workflow Scheduling and Service Placement in Edge Computing",
+      "authors": "Guanyu Chen, Weiwei Lin, Fang Shi, Haotong Zhang, Bin Wang",
+      "venue": "IEEE TSC",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/TSC.2025.3643326",
+      "topics": [
+        "scheduling",
+        "fl"
+      ],
+      "short": "PAWSSP",
+      "summary": "利用任务并行性联合优化边缘服务放置与工作流调度，减少应用完成时间。",
+      "publication_detail": "IEEE Transactions on Services Computing 19(1), 572–588, January 2026.",
+      "doi": "10.1109/tsc.2025.3643326"
+    },
+    {
+      "id": "scholar-L24QuVWYgZ0C",
+      "title": "Pharmacist: Safety Alignment Data Curation for Large Language Models Against Harmful Fine-Tuning",
+      "authors": "Guozhi Liu, Qi Mu, Tiansheng Huang, Xinhua Wang, Li Shen, Weiwei Lin, Li Zhang",
+      "venue": "IEEE Transactions on Information Forensics and Security · 21 · 9425-9439",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:L24QuVWYgZ0C",
+      "topics": [
+        "llm"
+      ],
+      "doi": "10.1109/tifs.2026.3744640",
+      "url": "https://doi.org/10.1109/tifs.2026.3744640"
+    },
+    {
+      "id": "paper-prodigal-2026",
+      "title": "Prodigal: Backdoor defense for federated learning beyond robust aggregation",
+      "authors": "Guozhi Liu, Weiwei Lin, Tiansheng Huang, Fang Shi, Xiumin Wang, Li Shen",
+      "venue": "Knowledge-Based Systems",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.knosys.2025.114903",
+      "topics": [
+        "fl"
+      ],
+      "short": "Prodigal",
+      "summary": "研究联邦学习后门防御中的污染转移现象，通过参数共识与个性化分发提高防御稳健性。",
+      "publication_detail": "Knowledge-Based Systems 333, article 114903, 30 January 2026.",
+      "doi": "10.1016/j.knosys.2025.114903",
+      "links": [
+        {
+          "url": "https://github.com/Lslland/Prodigal",
+          "label": "代码"
+        }
+      ],
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:yTLRzDEmwhEC"
+    },
+    {
+      "id": "scholar-PuOEWVtPfzwC",
+      "title": "ReSO: A Real-Time Scalable Offloading Approach for Dynamic Vehicle-to-Everything Systems",
+      "authors": "Peng Peng, Weiwei Lin, Wentai Wu, Fang Shi, Mian Guo, Keqin Li",
+      "venue": "IEEE Transactions on Intelligent Transportation Systems · 27(10) · 12531-12543",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:PuOEWVtPfzwC",
+      "topics": [],
+      "doi": "10.1109/tits.2026.3708270",
+      "url": "https://doi.org/10.1109/tits.2026.3708270"
+    },
+    {
+      "id": "paper-ruler-2026",
+      "title": "Ruler: Extremely Efficient Power-Aware Optimization for Latency-Critical Systems",
+      "authors": "Huikang Huang, Weiwei Lin, Xiaoxuan Luo, Xiumin Wang, Keqin Li",
+      "venue": "IEEE TC",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/TC.2026.3733233",
+      "topics": [
+        "power"
+      ],
+      "short": "Ruler",
+      "publication_detail": "75(12), 4419–4432 · 卷期为 2026 年 12 月",
+      "doi": "10.1109/tc.2026.3733233",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:0sTkTiv_uMkC"
+    },
+    {
+      "id": "paper-segrnn-2026",
+      "title": "SegRNN: Segment Recurrent Neural Network for Long-Term Time Series Forecasting",
+      "authors": "Shengsheng Lin, Weiwei Lin, Wentai Wu, Feiyu Zhao, Ruichao Mo, Haotong Zhang",
+      "venue": "IEEE IoT-J",
+      "year": 2026,
+      "url": "https://ieeexplore.ieee.org/document/11313095",
+      "topics": [
+        "ts"
+      ],
+      "short": "SegRNN",
+      "summary": "通过分段迭代与并行多步预测，构建高效的循环时序预测网络。",
+      "links": [
+        {
+          "url": "https://github.com/lss-1138/SegRNN",
+          "label": "代码"
+        }
+      ],
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:-DxkuPiZhfEC"
+    },
+    {
+      "id": "scholar-J3LtWjKFLicC",
+      "title": "SensaScale: A deadline-aware scheduler for DNN training tasks based on resource sensitivity",
+      "authors": "Kaimin Wu, Xinhua Wang, Zhiping Peng, Rong Xie, Weiwei Lin, Keqin Li",
+      "venue": "Future Generation Computer Systems · 188 · 108820",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:J3LtWjKFLicC",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1016/j.future.2026.108820",
+      "url": "https://doi.org/10.1016/j.future.2026.108820",
+      "publication_detail": "正式卷期为 2027 年"
+    },
+    {
+      "id": "paper-sparsetsf-2026",
+      "title": "SparseTSF: Lightweight and Robust Time Series Forecasting via Sparse Modeling",
+      "authors": "Shengsheng Lin, Weiwei Lin, Wentai Wu, Haojun Chen, C. L. Philip Chen",
+      "venue": "IEEE TPAMI",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/TPAMI.2025.3602445",
+      "topics": [
+        "ts"
+      ],
+      "short": "SparseTSF 期刊扩展版",
+      "summary": "在稀疏时序建模框架中进一步研究轻量化与鲁棒性；为 ICML 2024 工作的期刊扩展版。",
+      "doi": "10.1109/tpami.2025.3602445",
+      "links": [
+        {
+          "url": "https://github.com/lss-1138/SparseTSF",
+          "label": "代码"
+        },
+        {
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyMTY1MTEzNg==&mid=2247491744&idx=1&sn=42402180154eef68ca0ea1664a7911db&chksm=c182f20ff6f57b198d93abfea2ba1e9b276cd5bf795e961e733024578f2630435711b2a000f0#rd",
+          "label": "推文"
+        }
+      ],
+      "figure": "assets/sparsetsf-model.png",
+      "series": {
+        "id": "paper-sparsetsf-2024",
+        "label": "查看 ICML 会议版"
+      },
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:Azgs6IHzeyYC"
+    },
+    {
+      "id": "paper-surgery-2026",
+      "title": "Surgery: Mitigating Harmful Fine-Tuning for Large Language Models via Attention Sink",
+      "authors": "Guozhi Liu, Weiwei Lin, Tiansheng Huang, Ruichao Mo, Qi Mu, Xiumin Wang, Li Shen",
+      "venue": "ICML · Spotlight",
+      "year": 2026,
+      "url": "https://proceedings.mlr.press/v306/liu26cf.html",
+      "topics": [
+        "llm"
+      ],
+      "short": "Surgery",
+      "summary": "通过注意力沉降机制分析有害微调，并利用正则化抑制大模型学习有害模式。",
+      "publication_detail": "PMLR 306, 77402–77437",
+      "links": [
+        {
+          "url": "https://github.com/Lslland/Surgery",
+          "label": "代码"
+        }
+      ]
+    },
+    {
+      "id": "scholar-Y9VhQm-5nPIC",
+      "title": "TFCG: A time-frequency enhanced deep learning model for temperature prediction in air-liquid cooled data centers",
+      "authors": "Yu Li, Weiwei Lin, Jianpeng Lin, Zhiyu Yan, Junxian Shen, Xiumin Wang",
+      "venue": "Applied Soft Computing · 202 · 115789",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:Y9VhQm-5nPIC",
+      "topics": [
+        "power",
+        "ts"
+      ],
+      "doi": "10.1016/j.asoc.2026.115789",
+      "url": "https://doi.org/10.1016/j.asoc.2026.115789"
+    },
+    {
+      "id": "paper-tspt-2026",
+      "title": "TSPT: A two-stage parameter tuning method for HPL-MxP benchmark energy efficiency optimization",
+      "authors": "Zhiyu Yan, Weiwei Lin, Qi Mu, Jianpeng Lin, Zhihao Li",
+      "venue": "FGCS",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.future.2026.108501",
+      "topics": [
+        "power"
+      ],
+      "short": "TSPT",
+      "summary": "以两阶段调参优化 HPL-MxP 基准的能效。",
+      "doi": "10.1016/j.future.2026.108501",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:lbI08cpqPnQC"
+    },
+    {
+      "id": "scholar-KI9T_ytC6pkC",
+      "title": "Unified task profiling and performance interference-aware Makespan and energy scheduling for cloud robotics tasks driven by an improved genetic algorithm",
+      "authors": "Chennian Xiong, Weiwei Lin, Huikang Huang, Qi Mu, Keqin Li",
+      "venue": "Future Generation Computer Systems · 188 · 108855",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:KI9T_ytC6pkC",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1016/j.future.2026.108855",
+      "url": "https://doi.org/10.1016/j.future.2026.108855",
+      "publication_detail": "正式卷期为 2027 年"
+    },
+    {
+      "id": "scholar-6ZzL7HXColQC",
+      "title": "Wave-CompNet: A hybrid wavelet network with an asymmetric architecture for long-term multivariate time series forecasting",
+      "authors": "Jiapeng Fu, Bo Liu, Shengsheng Lin, Shaomin Tang, Weiwei Lin, Li Zhang",
+      "venue": "Applied Soft Computing · 201 · 115735",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:6ZzL7HXColQC",
+      "topics": [
+        "ts"
+      ],
+      "doi": "10.1016/j.asoc.2026.115735",
+      "url": "https://doi.org/10.1016/j.asoc.2026.115735"
+    },
+    {
+      "id": "scholar-kUhpeDhEZMUC",
+      "title": "WSDBS: Workflow Scheduling With Dynamic Bandwidth Slicing in Resource-Constrained Edge Computing Environment",
+      "authors": "Yuebin Huang, Weiwei Lin, Fang Shi, Haotong Zhang, Simon Fong, Bin Wang",
+      "venue": "IEEE Transactions on Mobile Computing · 25(6) · 8144-8160",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:kUhpeDhEZMUC",
+      "topics": [
+        "scheduling",
+        "fl"
+      ],
+      "doi": "10.1109/tmc.2025.3647689",
+      "url": "https://doi.org/10.1109/tmc.2025.3647689"
+    },
+    {
+      "id": "scholar-natZJ_-F0IUC",
+      "title": "Revisiting workflow scheduling with the power of edge computing: Taxonomy, review, and open challenges",
+      "authors": "S Li, W Wu, H Zhang, Y Liu, W Lin, K Li",
+      "venue": "Computer Science Review 60, 100887 , 2026",
+      "year": 2026,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:natZJ_-F0IUC",
+      "topics": [
+        "scheduling",
+        "fl"
+      ]
+    },
+    {
+      "id": "scholar-Vr2j17o0sqMC",
+      "title": "A Cross-Workload Power Prediction Method Based on Transfer Gaussian Process Regression in Cloud Data Centers",
+      "authors": "Ruichao Mo, Weiwei Lin, Haocheng Zhong, Minxian Xu, Keqin Li",
+      "venue": "IEEE Transactions on Cloud Computing · 13(3) · 910-921",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:Vr2j17o0sqMC",
+      "topics": [
+        "power",
+        "ts"
+      ],
+      "doi": "10.1109/tcc.2025.3575790",
+      "url": "https://doi.org/10.1109/tcc.2025.3575790"
+    },
+    {
+      "id": "scholar-ymY9cBF3mdcC",
+      "title": "A multi-agent reinforcement learning-based method for cooling control optimization in hybrid cooling data centers",
+      "authors": "Wenjun Lin, Weiwei Lin, Jianpeng Lin, Ligang He, Jiangtao Wang, Hongliang Jiang",
+      "venue": "Journal of Building Engineering · 108 · 112811",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:ymY9cBF3mdcC",
+      "topics": [
+        "power"
+      ],
+      "doi": "10.1016/j.jobe.2025.112811",
+      "url": "https://doi.org/10.1016/j.jobe.2025.112811"
+    },
+    {
+      "id": "scholar-eI34FqJmdUoC",
+      "title": "Adaptive Incremental Broad Learning System Based on Interval Type-2 Fuzzy Set With Automatic Determination of Hyperparameters",
+      "authors": "Haijie Wu, Weiwei Lin, Yuehong Chen, Fang Shi, Wangbo Shen, C. L. Philip Chen",
+      "venue": "IEEE Transactions on Fuzzy Systems · 33(6) · 1713-1725",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:eI34FqJmdUoC",
+      "topics": [],
+      "doi": "10.1109/tfuzz.2025.3530458",
+      "url": "https://doi.org/10.1109/tfuzz.2025.3530458"
+    },
+    {
+      "id": "paper-adaptivefl-2025",
+      "title": "AdaptiveFL: Communication-Adaptive Federated Learning Under Dynamic Bandwidth",
+      "authors": "Guozhi Liu, Weiwei Lin, Tiansheng Huang, Fang Shi, Wentai Wu, Li Shen",
+      "venue": "IEEE TNNLS",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/TNNLS.2025.3560656",
+      "topics": [
+        "fl"
+      ],
+      "short": "AdaptiveFL",
+      "summary": "面向动态带宽环境研究通信自适应联邦学习。",
+      "doi": "10.1109/tnnls.2025.3560656",
+      "links": [
+        {
+          "url": "https://github.com/Lslland/AdaptiveFL",
+          "label": "代码"
+        }
+      ],
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:pYKElYtJMmwC"
+    },
+    {
+      "id": "scholar-N4u4nq0IxgcC",
+      "title": "Cacomp: A Cloud-Assisted Collaborative Deep Learning Compiler Framework for DNN Tasks on Edge",
+      "authors": "Weiwei Lin, Jinhui Lin, Haotong Zhang, Wentai Wu, Weizheng Wu, Zhetao Li, Keqin Li",
+      "venue": "IEEE Transactions on Computers · 74(8) · 2663-2674",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:N4u4nq0IxgcC",
+      "topics": [
+        "scheduling",
+        "fl"
+      ],
+      "doi": "10.1109/tc.2025.3569132",
+      "url": "https://doi.org/10.1109/tc.2025.3569132"
+    },
+    {
+      "id": "scholar-M0leSnx2MbUC",
+      "title": "CASR: Optimizing cold start and resources utilization in serverless computing",
+      "authors": "Yu Chen, Bo Liu, Weiwei Lin, Yulin Guo, Zhiping Peng",
+      "venue": "Future Generation Computer Systems · 170 · 107851",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:M0leSnx2MbUC",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1016/j.future.2025.107851",
+      "url": "https://doi.org/10.1016/j.future.2025.107851"
+    },
+    {
+      "id": "scholar-n3vGvpFsckwC",
+      "title": "Container Scheduling Strategy Based on Image Layer Reuse and Sequential Arrangement in Mobile Edge Computing",
+      "authors": "Haijie Wu, Weiwei Lin, Haotong Zhang, Fang Shi, Wangbo Shen, Keqin Li, Albert Y. Zomaya",
+      "venue": "IEEE Transactions on Mobile Computing · 24(9) · 8700-8713",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:n3vGvpFsckwC",
+      "topics": [
+        "scheduling",
+        "fl"
+      ],
+      "doi": "10.1109/tmc.2025.3557160",
+      "url": "https://doi.org/10.1109/tmc.2025.3557160"
+    },
+    {
+      "id": "scholar-ji7lAbPyDbYC",
+      "title": "Dynamic Client Selection for Over-the-Air Federated Learning Network",
+      "authors": "Fang Shi, Weiwei Lin, Chaoda Peng, Cankun Zhong, Dong Wang, Mingyue Cheng",
+      "venue": "IEEE Internet of Things Journal · 12(12) · 18508-18519",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:ji7lAbPyDbYC",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1109/jiot.2024.3523947",
+      "url": "https://doi.org/10.1109/jiot.2024.3523947"
+    },
+    {
+      "id": "scholar-wSy_KLzO7YEC",
+      "title": "Dynamic neighborhood grouping-based multi-objective scheduling algorithm for workflow in hybrid cloud",
+      "authors": "Yulin Guo, Bo Liu, Weiwei Lin, Xiaoying Ye, James Z. Wang",
+      "venue": "Future Generation Computer Systems · 166 · 107633",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:wSy_KLzO7YEC",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1016/j.future.2024.107633",
+      "url": "https://doi.org/10.1016/j.future.2024.107633"
+    },
+    {
+      "id": "scholar-Og1tA8FjbJAC",
+      "title": "EarlyBirdFL: Leveraging Early Bird Ticket Networks for Enhanced Personalized Learning",
+      "authors": "Dongdong Li, Weiwei Lin, Wenying Duan, Bo Liu, Victor Chang",
+      "venue": "IEEE Transactions on Emerging Topics in Computational Intelligence · 9(4) · 2879-2893",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:Og1tA8FjbJAC",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1109/tetci.2024.3500009",
+      "url": "https://doi.org/10.1109/tetci.2024.3500009"
+    },
+    {
+      "id": "scholar-yY3RG6sOEgwC",
+      "title": "End-Edge-Cloud Heterogeneous Resources Scheduling Method Based on RNN and Particle Swarm Optimization",
+      "authors": "Haijie Wu, Wangbo Shen, Weiwei Lin, Wei Li, Keqin Li",
+      "venue": "IEEE Transactions on Network and Service Management · 22(2) · 1664-1676",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:yY3RG6sOEgwC",
+      "topics": [
+        "scheduling",
+        "fl"
+      ],
+      "doi": "10.1109/tnsm.2024.3507017",
+      "url": "https://doi.org/10.1109/tnsm.2024.3507017"
+    },
+    {
+      "id": "scholar-EaFouW7jFu4C",
+      "title": "Fairness-Aware Client Selection and Payment Determination for Differentially Private Federated Learning",
+      "authors": "Xin Zhao, Xiumin Wang, Weiwei Lin, Wing W. Y. Ng, Kai Liu",
+      "venue": "IEEE Transactions on Information Forensics and Security · 20 · 9818-9831",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:EaFouW7jFu4C",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1109/tifs.2025.3610241",
+      "url": "https://doi.org/10.1109/tifs.2025.3610241"
+    },
+    {
+      "id": "scholar-qmtmRrLr0tkC",
+      "title": "GAS-MARL: Green-Aware job Scheduling algorithm for HPC clusters based on Multi-Action Deep Reinforcement Learning",
+      "authors": "Rui Chen, Weiwei Lin, Huikang Huang, Xiaoying Ye, Zhiping Peng",
+      "venue": "Future Generation Computer Systems · 167 · 107760",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:qmtmRrLr0tkC",
+      "topics": [
+        "power",
+        "scheduling"
+      ],
+      "doi": "10.1016/j.future.2025.107760",
+      "url": "https://doi.org/10.1016/j.future.2025.107760"
+    },
+    {
+      "id": "scholar-aIdbFUkbNIkC",
+      "title": "Generic User Behavior: A User Behavior Similarity-Based Recommendation Method",
+      "authors": "Zhengyang Hu, Weiwei Lin, Xiaoying Ye, Haojun Xu, Haocheng Zhong, Huikang Huang, Xinyang Wang",
+      "venue": "Big Data · 13(1) · 3-15",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:aIdbFUkbNIkC",
+      "topics": [],
+      "doi": "10.1089/big.2022.0260",
+      "url": "https://doi.org/10.1089/big.2022.0260"
+    },
+    {
+      "id": "scholar-m4fbC6XIj1kC",
+      "title": "K-Core Structure Feature Encoding-Based Enhanced Federated Graph Learning Framework",
+      "authors": "Dongdong Li, Bo Liu, Chunqiao Yang, Fang Shi, Yunfei Peng, Weiwei Lin",
+      "venue": "IEEE Transactions on Emerging Topics in Computational Intelligence · 9(4) · 3097-3111",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:m4fbC6XIj1kC",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1109/tetci.2025.3526278",
+      "url": "https://doi.org/10.1109/tetci.2025.3526278"
+    },
+    {
+      "id": "paper-kairos-2025",
+      "title": "Kairos: Deterministic Scheduling Enhanced by User Collaboration for Deep Learning Workloads",
+      "authors": "Xinhua Wang, Weiwei Lin, Ruichao Mo, Guozhi Liu, Haijie Wu, Shengjun Tang",
+      "venue": "IEEE TPDS",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/TPDS.2025.3624245",
+      "topics": [
+        "scheduling"
+      ],
+      "short": "Kairos",
+      "summary": "结合用户协作与抢占式调度，改善深度学习作业排队时间的可预测性。",
+      "doi": "10.1109/tpds.2025.3624245",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:tz746QTLzJkC"
+    },
+    {
+      "id": "scholar-PQEM9vzQD9gC",
+      "title": "Learning from imbalance: Cross-server power prediction in large data centers via domain adaptation regression",
+      "authors": "Ruichao Mo, Weiwei Lin, Guozhi Liu, Haolin Liu, Ligang He",
+      "venue": "Expert Systems with Applications · 287 · 127845",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:PQEM9vzQD9gC",
+      "topics": [
+        "power",
+        "ts"
+      ],
+      "doi": "10.1016/j.eswa.2025.127845",
+      "url": "https://doi.org/10.1016/j.eswa.2025.127845"
+    },
+    {
+      "id": "scholar-jlhcAiayVhoC",
+      "title": "Li-MSA: Power Consumption Prediction of Servers Based on Few-Shot Learning",
+      "authors": "Saiqin Long, Yuan Li, Zhetao Li, Guoqi Xie, Weiwei Lin, Kenli Li",
+      "venue": "IEEE Transactions on Services Computing · 18(2) · 926-939",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:jlhcAiayVhoC",
+      "topics": [
+        "power",
+        "ts"
+      ],
+      "doi": "10.1109/tsc.2025.3541555",
+      "url": "https://doi.org/10.1109/tsc.2025.3541555"
+    },
+    {
+      "id": "scholar-I8rxH6phXEkC",
+      "title": "MCG-Sched: Multi-Cluster GPU Scheduling for Resource Fragmentation Reduction and Load Balancing",
+      "authors": "Haijie Wu, Xinhua Wang, Xiaoxuan Luo, Wangbo Shen, Weiwei Lin",
+      "venue": "IEEE Transactions on Parallel and Distributed Systems · 36(12) · 2789-2800",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:I8rxH6phXEkC",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1109/tpds.2025.3626153",
+      "url": "https://doi.org/10.1109/tpds.2025.3626153"
+    },
+    {
+      "id": "paper-mscnet-2025",
+      "title": "MSCNet: Multi-Scale Network with Convolutions for Long-term Cloud Workload Prediction",
+      "authors": "Feiyu Zhao, Weiwei Lin, Shengsheng Lin, Shaomin Tang, Keqin Li",
+      "venue": "IEEE TSC",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/TSC.2025.3536313",
+      "topics": [
+        "ts"
+      ],
+      "short": "MSCNet",
+      "summary": "融合多尺度建模与卷积，研究长时间跨度的云工作负载预测。",
+      "doi": "10.1109/tsc.2025.3536313",
+      "links": [
+        {
+          "url": "https://github.com/ACAT-SCUT/MSCNet",
+          "label": "代码"
+        }
+      ],
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:iyewoVqAXLQC"
+    },
+    {
+      "id": "scholar-nPTYJWkExTIC",
+      "title": "On Efficiency, Fairness and Security in AI Accelerator Resource Sharing: A Survey",
+      "authors": "Jiahua Huang, Weiwei Lin, Wentai Wu, Yang Wang, Haocheng Zhong, Xinhua Wang, Keqin Li",
+      "venue": "ACM Computing Surveys · 57(9) · 1-35",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:nPTYJWkExTIC",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1145/3721427",
+      "url": "https://doi.org/10.1145/3721427"
+    },
+    {
+      "id": "scholar-hSRAE-fF4OAC",
+      "title": "PETformer: Long-Term Time Series Forecasting via Placeholder-Enhanced Transformer",
+      "authors": "Shengsheng Lin, Weiwei Lin, Wentai Wu, Songbo Wang, Yongxiang Wang",
+      "venue": "IEEE Transactions on Emerging Topics in Computational Intelligence · 9(2) · 1189-1201",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:hSRAE-fF4OAC",
+      "topics": [
+        "ts"
+      ],
+      "doi": "10.1109/tetci.2024.3502437",
+      "url": "https://doi.org/10.1109/tetci.2024.3502437",
+      "links": [
+        {
+          "label": "预印本",
+          "url": "https://arxiv.org/abs/2308.04791"
+        }
+      ]
+    },
+    {
+      "id": "paper-power-supply-survey-2025",
+      "title": "Power Management Optimization for Data Centers: A Power Supply Perspective",
+      "authors": "Huikang Huang, Weiwei Lin, Jianpeng Lin, Keqin Li",
+      "venue": "IEEE TSUSC",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/TSUSC.2025.3542779",
+      "topics": [
+        "power"
+      ],
+      "short": "数据中心供电管理综述",
+      "summary": "从供电系统结构与功率模型出发，系统梳理数据中心成本感知的电力管理与绿色能源优化。",
+      "publication_detail": "IEEE Transactions on Sustainable Computing 10(4), 784–803, July/August 2025. Online publication: 18 February 2025; current version: 8 August 2025.",
+      "doi": "10.1109/tsusc.2025.3542779",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:4Yq6kJLCcecC"
+    },
+    {
+      "id": "paper-device-runtime-prediction-2025",
+      "title": "Prediction of Heterogeneous Device Task Runtime Based on Edge Server-Oriented Deep Neuro-Fuzzy System",
+      "authors": "Haijie Wu, Weiwei Lin, Wangbo Shen, Xiumin Wang, C. L. Philip Chen, Keqin Li",
+      "venue": "IEEE TSC",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/TSC.2024.3520869",
+      "topics": [
+        "fl"
+      ],
+      "short": "异构设备运行时间预测",
+      "summary": "面向边缘服务器预测异构设备任务运行时间，为协同调度提供支持。",
+      "doi": "10.1109/tsc.2024.3520869",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:2vr6o8x5NLkC"
+    },
+    {
+      "id": "paper-cloud-datasets-survey-2025",
+      "title": "Public Datasets for Cloud Computing: A Comprehensive Survey",
+      "authors": "Guozhi Liu, Weiwei Lin, Haotong Zhang, Jianpeng Lin, Shaoliang Peng, Keqin Li",
+      "venue": "ACM Computing Surveys",
+      "year": 2025,
+      "url": "https://doi.org/10.1145/3719003",
+      "topics": [
+        "scheduling"
+      ],
+      "short": "云计算数据集综述",
+      "summary": "系统梳理云计算公开数据集，为资源管理、调度与系统研究提供数据参考。",
+      "doi": "10.1145/3719003",
+      "links": [
+        {
+          "url": "https://github.com/ACAT-SCUT/Awesome-CloudComputing-Datasets",
+          "label": "代码"
+        }
+      ],
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:R-LXmdHK_14C"
+    },
+    {
+      "id": "paper-synflowfl-2025",
+      "title": "SynFlowFL: A Dynamic Synaptic Flow Framework for Efficient, Personalized Federated Learning",
+      "authors": "Dongdong Li, Weiwei Lin, Wentai Wu, Haotong Zhang, Xiumin Wang",
+      "venue": "IEEE TETCI",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/TETCI.2025.3526941",
+      "topics": [
+        "fl"
+      ],
+      "short": "SynFlowFL",
+      "summary": "研究资源受限条件下的高效个性化联邦学习。",
+      "doi": "10.1109/tetci.2025.3526941",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:wUn16MOA3RoC"
+    },
+    {
+      "id": "paper-t-vaccine-2025",
+      "title": "Targeted Vaccine: Safety Alignment for Large Language Models Against Harmful Fine-Tuning via Layer-Wise Perturbation",
+      "authors": "Guozhi Liu, Weiwei Lin, Qi Mu, Tiansheng Huang, Ruichao Mo, Yuren Tao, Li Shen",
+      "venue": "IEEE TIFS",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/TIFS.2025.3615412",
+      "topics": [
+        "llm"
+      ],
+      "short": "T-Vaccine",
+      "summary": "通过针对安全关键层的扰动，提高大模型面对有害微调时的安全性与资源效率。",
+      "doi": "10.1109/tifs.2025.3615412",
+      "links": [
+        {
+          "url": "https://github.com/Lslland/T-Vaccine",
+          "label": "代码"
+        }
+      ],
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:wLxue7F8ec0C"
+    },
+    {
+      "id": "paper-tqnet-2025",
+      "title": "Temporal Query Network for Efficient Multivariate Time Series Forecasting",
+      "authors": "Shengsheng Lin, Haojun Chen, Haijie Wu, Chunyun Qiu, Weiwei Lin",
+      "venue": "ICML",
+      "year": 2025,
+      "url": "https://proceedings.mlr.press/v267/lin25e.html",
+      "topics": [
+        "ts"
+      ],
+      "short": "TQNet",
+      "summary": "以时间查询捕获全局周期模式，学习多元时间序列中的依赖关系。",
+      "links": [
+        {
+          "url": "https://github.com/ACAT-SCUT/TQNet",
+          "label": "代码"
+        }
+      ],
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:WwIwg2wKZ0QC"
+    },
+    {
+      "id": "scholar-AZju0d2GQJ0C",
+      "title": "TFEGRU: Time-Frequency Enhanced Gated Recurrent Unit With Attention for Cloud Workload Prediction",
+      "authors": "Feiyu Zhao, Weiwei Lin, Shengsheng Lin, Haocheng Zhong, Keqin Li",
+      "venue": "IEEE Transactions on Services Computing · 18(1) · 467-478",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:AZju0d2GQJ0C",
+      "topics": [
+        "ts"
+      ],
+      "doi": "10.1109/tsc.2024.3517324",
+      "url": "https://doi.org/10.1109/tsc.2024.3517324"
+    },
+    {
+      "id": "scholar-rCNdntzdTkkC",
+      "title": "Towards imbalanced regression over distributionally biased data: A fast static approach",
+      "authors": "Wentai Wu, Ligang He, Weiwei Lin, Jinyi Long, Zhiquan Liu, C.L. Philip Chen",
+      "venue": "Information and Software Technology · 188 · 107897",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:rCNdntzdTkkC",
+      "topics": [],
+      "doi": "10.1016/j.infsof.2025.107897",
+      "url": "https://doi.org/10.1016/j.infsof.2025.107897"
+    },
+    {
+      "id": "scholar-DXE8ND7PrJAC",
+      "title": "An adversarial reinforcement learning method to enhance server energy efficiency via DVFS and dynamic fan speed management: W. Lin et al.",
+      "authors": "W Lin, J Lin, J Li, M Guo, L He, W Lin",
+      "venue": "Computing 107 (7), 160 , 2025",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:DXE8ND7PrJAC",
+      "topics": [
+        "power"
+      ]
+    },
+    {
+      "id": "scholar-QoJ_w57xiyAC",
+      "title": "An organizational framework for multiple monitoring tools to improve the correctness of high performance computing datasets",
+      "authors": "X Luo, W Lin, F Chen, H Zhong, K Li",
+      "venue": "Cluster Computing 28 (10), 667 , 2025",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:QoJ_w57xiyAC",
+      "topics": []
+    },
+    {
+      "id": "scholar-sJPMR1oEGYQC",
+      "title": "Benchmarking and revisiting time series forecasting methods in cloud workload prediction",
+      "authors": "S Lin, W Lin, F Zhao, H Chen",
+      "venue": "Cluster Computing 28 (1), 71 , 2025",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:sJPMR1oEGYQC",
+      "topics": [
+        "ts"
+      ]
+    },
+    {
+      "id": "scholar-hNSvKAmkeYkC",
+      "title": "Exploiting Gaussian distribution in channel pruning for convolutional neural networks: Y. Liu et al.",
+      "authors": "Y Liu, B Liu, W Lin, Y Yan, L Zhang",
+      "venue": "The Journal of Supercomputing 81 (5), 688 , 2025",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:hNSvKAmkeYkC",
+      "topics": []
+    },
+    {
+      "id": "scholar-xm0LlTxljI0C",
+      "title": "RCCS: resource clustering-based container scheduling for serverless edge intelligence: Y. Lin et al.",
+      "authors": "Y Lin, B Liu, W Lin, T Zhu, C Guo, SJ Fong",
+      "venue": "The Journal of Supercomputing 81 (12), 1236 , 2025",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:xm0LlTxljI0C",
+      "topics": [
+        "scheduling",
+        "fl"
+      ]
+    },
+    {
+      "id": "scholar-pQTOvowfQioC",
+      "title": "Reinforcement learning-based task scheduling for heterogeneous computing in end-edge-cloud environment",
+      "authors": "W Shen, W Lin, W Wu, H Wu, K Li",
+      "venue": "Cluster Computing 28 (3), 179 , 2025",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:pQTOvowfQioC",
+      "topics": [
+        "scheduling",
+        "fl"
+      ]
+    },
+    {
+      "id": "scholar-In6cVmBjs0IC",
+      "title": "Salient Features Guided Augmentation for Enhanced Deep Learning Classification in Hematoxylin and Eosin Images",
+      "authors": "T Li, S Song, J Zhou, S Fong, G Li, Q Song, S Mohammed, W Lin, J Gao",
+      "venue": "Computers, Materials & Continua 84 (1), 1711-1730 , 2025",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:In6cVmBjs0IC",
+      "topics": []
+    },
+    {
+      "id": "scholar-x21FZCSn4ZoC",
+      "title": "SIMPLO: a reinforcement learning-based long-running container scheduling algorithm with interference awareness for performance and power efficiency optimization",
+      "authors": "J Li, W Lin, X Wang, H Huang",
+      "venue": "Cluster Computing 28 (10), 640 , 2025",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:x21FZCSn4ZoC",
+      "topics": [
+        "power",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-3_LpOwP6eMYC",
+      "title": "基于 Transformer 的时间序列预测方法综述",
+      "authors": "陈嘉俊， 刘波， 林伟伟， 郑剑文， 谢家晨",
+      "venue": "计算机科学 52 (6), 96-105 , 2025",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:3_LpOwP6eMYC",
+      "topics": [
+        "ts"
+      ]
+    },
+    {
+      "id": "scholar-rOcdG6UcVlcC",
+      "title": "横向联邦学习：研究现状、系统应用与挑战",
+      "authors": "吴文泰， 吴应良， 林伟伟， 左文明",
+      "venue": "计算机学报 48 (1), 35-67 , 2025",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:rOcdG6UcVlcC",
+      "topics": [
+        "fl"
+      ]
+    },
+    {
+      "id": "scholar-xGWFX6Gbr9MC",
+      "title": "联邦增量学习研究综述",
+      "authors": "谢家晨， 刘波， 林伟伟， 郑剑文",
+      "venue": "计算机科学 52 (03), 377-385 , 2025",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:xGWFX6Gbr9MC",
+      "topics": [
+        "fl"
+      ]
+    },
+    {
+      "id": "scholar-YPNY0knpFBYC",
+      "title": "联邦学习通信效率研究综述",
+      "authors": "郑剑文， 刘波， 林伟伟， 谢家晨",
+      "venue": "计算机科学 52 (02), 1-7 , 2025",
+      "year": 2025,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:YPNY0knpFBYC",
+      "topics": [
+        "fl"
+      ]
+    },
+    {
+      "id": "scholar-RtRctb2lSbAC",
+      "title": "A multi-agent reinforcement learning-based method for server energy efficiency optimization combining DVFS and dynamic fan control",
+      "authors": "Wenjun Lin, Weiwei Lin, Jianpeng Lin, Haocheng Zhong, Jiangtao Wang, Ligang He",
+      "venue": "Sustainable Computing: Informatics and Systems · 42 · 100977",
+      "year": 2024,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:RtRctb2lSbAC",
+      "topics": [
+        "power"
+      ],
+      "doi": "10.1016/j.suscom.2024.100977",
+      "url": "https://doi.org/10.1016/j.suscom.2024.100977"
+    },
+    {
+      "id": "scholar-oPLKW5k6eA4C",
+      "title": "A systematic review of green-aware management techniques for sustainable data center",
+      "authors": "Weiwei Lin, Jianpeng Lin, Zhiping Peng, Huikang Huang, Wenjun Lin, Keqin Li",
+      "venue": "Sustainable Computing: Informatics and Systems · 42 · 100989",
+      "year": 2024,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:oPLKW5k6eA4C",
+      "topics": [
+        "power"
+      ],
+      "doi": "10.1016/j.suscom.2024.100989",
+      "url": "https://doi.org/10.1016/j.suscom.2024.100989"
+    },
+    {
+      "id": "scholar-BOlwja0KXvYC",
+      "title": "AMORA: An Advanced Malleable and Operational Framework for Performance Prediction of Big Data Systems",
+      "authors": "Weiwei Lin, Haojun Xu, Haocheng Zhong, Fan Chen, Zhengyang Hu",
+      "venue": "Software: Practice and Experience · 55(3) · 491-523",
+      "year": 2024,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:BOlwja0KXvYC",
+      "topics": [],
+      "doi": "10.1002/spe.3382",
+      "url": "https://doi.org/10.1002/spe.3382"
+    },
+    {
+      "id": "scholar-X9ykpCP0fEIC",
+      "title": "Attention-based CNN–LSTM for high-frequency multiple cryptocurrency trend prediction",
+      "authors": "Peng Peng, Yuehong Chen, Weiwei Lin, James Z. Wang",
+      "venue": "Expert Systems with Applications · 237 · 121520",
+      "year": 2024,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:X9ykpCP0fEIC",
+      "topics": [
+        "ts"
+      ],
+      "doi": "10.1016/j.eswa.2023.121520",
+      "url": "https://doi.org/10.1016/j.eswa.2023.121520"
+    },
+    {
+      "id": "scholar-mel-f30kHHgC",
+      "title": "Cocv: A compression algorithm for time-series data with continuous constant values in IoT-based monitoring systems",
+      "authors": "Shengsheng Lin, Weiwei Lin, Keyi Wu, Songbo Wang, Minxian Xu, James Z. Wang",
+      "venue": "Internet of Things · 25 · 101049",
+      "year": 2024,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:mel-f30kHHgC",
+      "topics": [
+        "ts"
+      ],
+      "doi": "10.1016/j.iot.2023.101049",
+      "url": "https://doi.org/10.1016/j.iot.2023.101049"
+    },
+    {
+      "id": "paper-cyclenet-2024",
+      "title": "CycleNet: Enhancing Time Series Forecasting through Modeling Periodic Patterns",
+      "authors": "Shengsheng Lin, Weiwei Lin, Xinyi Hu, Wentai Wu, Ruichao Mo, Haocheng Zhong",
+      "venue": "NeurIPS · Spotlight",
+      "year": 2024,
+      "url": "https://arxiv.org/abs/2409.18479",
+      "topics": [
+        "ts"
+      ],
+      "short": "CycleNet",
+      "summary": "显式建模周期模式，通过周期与残差分解增强时序预测。",
+      "links": [
+        {
+          "url": "https://github.com/ACAT-SCUT/CycleNet",
+          "label": "代码"
+        },
+        {
+          "url": "https://mp.weixin.qq.com/s/dQwAWjqS-eQsSn_kRweZLA",
+          "label": "推文"
+        }
+      ],
+      "figure": "assets/cyclenet-overview.png",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:OzeSX8-yOCQC"
+    },
+    {
+      "id": "paper-tevp-2024",
+      "title": "Energy-aware virtual machine placement based on a holistic thermal model for cloud data centers",
+      "authors": "Jianpeng Lin, Weiwei Lin, Wentai Wu, Wenjun Lin, Keqin Li",
+      "venue": "FGCS",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.future.2024.07.020",
+      "topics": [
+        "power",
+        "scheduling"
+      ],
+      "short": "TEVP",
+      "summary": "结合整体热模型研究虚拟机放置，联合考虑计算与制冷能耗。",
+      "doi": "10.1016/j.future.2024.07.020",
+      "links": [
+        {
+          "url": "https://github.com/ACAT-SCUT/TEVP",
+          "label": "代码"
+        },
+        {
+          "url": "https://www2.scut.edu.cn/cs/2026/0427/c39840a625692/page.htm",
+          "label": "推文"
+        }
+      ],
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:jmjb1lOE9QIC"
+    },
+    {
+      "id": "paper-hpcsight-2024",
+      "title": "HPCSight: Fusing Intelligence with Usability in High-Performance Computing System Monitoring",
+      "authors": "Xiaoxuan Luo, Weiwei Lin, Fan Chen, Haocheng Zhong",
+      "venue": "SSRN · 预印本",
+      "year": 2024,
+      "url": "https://doi.org/10.2139/ssrn.4896637",
+      "topics": [],
+      "doi": "10.2139/ssrn.4896637",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:Vno172sVVMwC"
+    },
+    {
+      "id": "scholar-2v_ZtQDX9iAC",
+      "title": "HybridAD: A Hybrid Model-Driven Anomaly Detection Approach for Multivariate Time Series",
+      "authors": "Weiwei Lin, Songbo Wang, Wentai Wu, Dongdong Li, Albert Y. Zomaya",
+      "venue": "IEEE Transactions on Emerging Topics in Computational Intelligence · 8(1) · 866-878",
+      "year": 2024,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:2v_ZtQDX9iAC",
+      "topics": [
+        "ts"
+      ],
+      "doi": "10.1109/tetci.2023.3290027",
+      "url": "https://doi.org/10.1109/tetci.2023.3290027"
+    },
+    {
+      "id": "scholar-dAp6zn-oMfAC",
+      "title": "Joint AoI-Aware UAVs Trajectory Planning and Data Collection in UAV-Based IoT Systems: A Deep Reinforcement Learning Approach",
+      "authors": "Xiongbing Xiao, Xiumin Wang, Weiwei Lin",
+      "venue": "IEEE Transactions on Consumer Electronics · 70(4) · 6484-6495",
+      "year": 2024,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:dAp6zn-oMfAC",
+      "topics": [],
+      "doi": "10.1109/tce.2024.3440406",
+      "url": "https://doi.org/10.1109/tce.2024.3440406"
+    },
+    {
+      "id": "scholar-QVtou7C4vgoC",
+      "title": "Reliable Task Offloading in Sustainable Edge Computing with Imperfect Channel State Information",
+      "authors": "Peng Peng, Wentai Wu, Weiwei Lin, Fan Zhang, Yongheng Liu, Keqin Li",
+      "venue": "IEEE Transactions on Network and Service Management · 21(6) · 6423-6436",
+      "year": 2024,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:QVtou7C4vgoC",
+      "topics": [
+        "scheduling",
+        "fl"
+      ],
+      "doi": "10.1109/tnsm.2024.3456568",
+      "url": "https://doi.org/10.1109/tnsm.2024.3456568"
+    },
+    {
+      "id": "paper-sparsetsf-2024",
+      "title": "SparseTSF: Modeling Long-term Time Series Forecasting with 1k Parameters",
+      "authors": "Shengsheng Lin, Weiwei Lin, Wentai Wu, Haojun Chen, Junjie Yang",
+      "venue": "ICML · Oral",
+      "year": 2024,
+      "url": "https://proceedings.mlr.press/v235/lin24n.html",
+      "topics": [
+        "ts"
+      ],
+      "short": "SparseTSF 会议版",
+      "summary": "通过跨周期稀疏预测分离周期性与趋势，以极少参数完成长时间序列预测。",
+      "links": [
+        {
+          "url": "https://github.com/lss-1138/SparseTSF",
+          "label": "代码"
+        },
+        {
+          "url": "https://mp.weixin.qq.com/s?__biz=MzkyMTY1MTEzNg==&mid=2247491744&idx=1&sn=42402180154eef68ca0ea1664a7911db&chksm=c182f20ff6f57b198d93abfea2ba1e9b276cd5bf795e961e733024578f2630435711b2a000f0#rd",
+          "label": "推文"
+        }
+      ],
+      "series": {
+        "id": "paper-sparsetsf-2026",
+        "label": "查看 IEEE TPAMI 期刊扩展版"
+      },
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:hQUaER0FWQ4C"
+    },
+    {
+      "id": "scholar-c59VksA5Vz4C",
+      "title": "The Analysis and Optimization of Volatile Clients in Over-the-Air Federated Learning",
+      "authors": "Fang Shi, Weiwei Lin, Xiumin Wang, Keqin Li, Albert Y. Zomaya",
+      "venue": "IEEE Transactions on Mobile Computing · 23(12) · 13144-13157",
+      "year": 2024,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:c59VksA5Vz4C",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1109/tmc.2024.3427709",
+      "url": "https://doi.org/10.1109/tmc.2024.3427709"
+    },
+    {
+      "id": "paper-thermal-modeling-review-2024",
+      "title": "Thermal Modeling and Thermal-Aware Energy Saving Methods for Cloud Data Centers: A Review",
+      "authors": "Jianpeng Lin, Weiwei Lin, Huikang Huang, Wenjun Lin, Keqin Li",
+      "venue": "IEEE TSUSC",
+      "year": 2024,
+      "url": "https://doi.org/10.1109/TSUSC.2023.3346332",
+      "topics": [
+        "power"
+      ],
+      "doi": "10.1109/tsusc.2023.3346332",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:ZqE1mSdD_DYC"
+    },
+    {
+      "id": "scholar-s9ia6_kGH2AC",
+      "title": "Time-Sensitive Federated Learning With Heterogeneous Training Intensity: A Deep Reinforcement Learning Approach",
+      "authors": "Weijian Pan, Xiumin Wang, Pan Zhou, Weiwei Lin",
+      "venue": "IEEE Transactions on Emerging Topics in Computational Intelligence · 8(2) · 1402-1415",
+      "year": 2024,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:s9ia6_kGH2AC",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1109/tetci.2023.3345366",
+      "url": "https://doi.org/10.1109/tetci.2023.3345366"
+    },
+    {
+      "id": "scholar-nPT8s1NX_-sC",
+      "title": "A novel virtual machine consolidation algorithm with server power mode management for energy-efficient cloud data centers",
+      "authors": "H Lin, G Liu, W Lin, X Wang, X Wang",
+      "venue": "Cluster Computing 27 (8), 11709-11725 , 2024",
+      "year": 2024,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:nPT8s1NX_-sC",
+      "topics": [
+        "power",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-lYAcb2jw7qUC",
+      "title": "A survey on computation offloading in edge systems: From the perspective of deep reinforcement learning approaches",
+      "authors": "P Peng, W Lin, W Wu, H Zhang, S Peng, Q Wu, K Li",
+      "venue": "Computer Science Review 53, 100656 , 2024",
+      "year": 2024,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:lYAcb2jw7qUC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-c1e4I3QdEKYC",
+      "title": "Energy-aware parameter tuning for mixed workloads in cloud server",
+      "authors": "J Liang, W Lin, Y Xu, Y Liu, R Mo, X Luo",
+      "venue": "Cluster Computing 27 (4), 4805-4821 , 2024",
+      "year": 2024,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:c1e4I3QdEKYC",
+      "topics": [
+        "power"
+      ]
+    },
+    {
+      "id": "scholar-t-hv7AR41mYC",
+      "title": "FS-DBoost: cross-server energy efficiency and performance prediction in cloud based on transfer regression",
+      "authors": "G Wu, H Wang, W Lin, R Mo, X Luo",
+      "venue": "Cluster Computing 27 (6), 7705-7719 , 2024",
+      "year": 2024,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:t-hv7AR41mYC",
+      "topics": [
+        "power"
+      ]
+    },
+    {
+      "id": "scholar-naSTrk-c4S8C",
+      "title": "Multi-objective cooling control optimization for air-liquid cooled data centers using TCN-BiGRU-Attention-based thermal prediction models",
+      "authors": "J Lin, W Lin, W Lin, T Liu, J Wang, H Jiang",
+      "venue": "Building simulation 17 (12), 2145-2161 , 2024",
+      "year": 2024,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:naSTrk-c4S8C",
+      "topics": [
+        "power"
+      ]
+    },
+    {
+      "id": "scholar-27LrP4qxOz0C",
+      "title": "An Energy-Efficient Tuning Method for Cloud Servers Combining DVFS and Parameter Optimization",
+      "authors": "Weiwei Lin, Xiaoxuan Luo, ChunKi Li, Jiechao Liang, Guokai Wu, Keqin Li",
+      "venue": "IEEE Transactions on Cloud Computing · 11(4) · 3643-3655",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:27LrP4qxOz0C",
+      "topics": [
+        "power"
+      ],
+      "doi": "10.1109/tcc.2023.3308927",
+      "url": "https://doi.org/10.1109/tcc.2023.3308927"
+    },
+    {
+      "id": "scholar-An6A6Jpfc1oC",
+      "title": "An interpretable intuitionistic fuzzy inference model for stock prediction",
+      "authors": "Weiming Wang, Weiwei Lin, Yiming Wen, Xiaozheng Lai, Peng Peng, Yi Zhang, Keqin Li",
+      "venue": "Expert Systems with Applications · 213 · 118908",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:An6A6Jpfc1oC",
+      "topics": [
+        "ts"
+      ],
+      "doi": "10.1016/j.eswa.2022.118908",
+      "url": "https://doi.org/10.1016/j.eswa.2022.118908"
+    },
+    {
+      "id": "scholar-g5Ck-dwhA_QC",
+      "title": "An optimal container update method for edge‐cloud collaboration",
+      "authors": "Haotong Zhang, Weiwei Lin, Rong Xie, Shenghai Li, Zhiyan Dai, James Z. Wang",
+      "venue": "Software: Practice and Experience · 54(4) · 617-634",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:g5Ck-dwhA_QC",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1002/spe.3232",
+      "url": "https://doi.org/10.1002/spe.3232"
+    },
+    {
+      "id": "scholar-JTqpx9DYBaYC",
+      "title": "Efficient Client Selection Based on Contextual Combinatorial Multi-Arm Bandits",
+      "authors": "Fang Shi, Weiwei Lin, Lisheng Fan, Xiazhi Lai, Xiumin Wang",
+      "venue": "IEEE Transactions on Wireless Communications · 22(8) · 5265-5277",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:JTqpx9DYBaYC",
+      "topics": [],
+      "doi": "10.1109/twc.2022.3232891",
+      "url": "https://doi.org/10.1109/twc.2022.3232891"
+    },
+    {
+      "id": "scholar-EPG8bYD4jVwC",
+      "title": "Evolving Deep Multiple Kernel Learning Networks Through Genetic Algorithms",
+      "authors": "Wangbo Shen, Weiwei Lin, Yulei Wu, Fang Shi, Wentai Wu, Keqin Li",
+      "venue": "IEEE Transactions on Industrial Informatics · 19(2) · 1569-1580",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:EPG8bYD4jVwC",
+      "topics": [],
+      "doi": "10.1109/tii.2022.3206817",
+      "url": "https://doi.org/10.1109/tii.2022.3206817"
+    },
+    {
+      "id": "scholar-QsaTk4IG4EwC",
+      "title": "FedProf: Selective Federated Learning based on Distributional Representation Profiling",
+      "authors": "Wentai Wu, Ligang He, Weiwei Lin, Carsten Maple",
+      "venue": "IEEE Transactions on Parallel and Distributed Systems · 1-12",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:QsaTk4IG4EwC",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1109/tpds.2023.3265588",
+      "url": "https://doi.org/10.1109/tpds.2023.3265588",
+      "links": [
+        {
+          "label": "预印本",
+          "url": "https://arxiv.org/abs/2102.01733"
+        }
+      ]
+    },
+    {
+      "id": "scholar-Xl6nMSl579sC",
+      "title": "Generation of high-order random key matrix for Hill Cipher encryption using the modular multiplicative inverse of triangular matrices",
+      "authors": "Yuehong Chen, Rong Xie, Haotong Zhang, Dongdong Li, Weiwei Lin",
+      "venue": "Wireless Networks · 30(6) · 5697-5707",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:Xl6nMSl579sC",
+      "topics": [],
+      "doi": "10.1007/s11276-023-03330-8",
+      "url": "https://doi.org/10.1007/s11276-023-03330-8"
+    },
+    {
+      "id": "scholar-UuEBAcK4md4C",
+      "title": "Performance Interference of Virtual Machines: A Survey",
+      "authors": "Weiwei Lin, Chennian Xiong, Wentai Wu, Fang Shi, Keqin Li, Minxian Xu",
+      "venue": "ACM Computing Surveys · 55(12) · 1-37",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:UuEBAcK4md4C",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1145/3573009",
+      "url": "https://doi.org/10.1145/3573009"
+    },
+    {
+      "id": "scholar-4xDN1ZYqzskC",
+      "title": "A novel approach for CPU load prediction of cloud server combining denoising and error correction: D. You et al.",
+      "authors": "D You, W Lin, F Shi, J Li, D Qi, S Fong",
+      "venue": "Computing 105 (3), 577-594 , 2023",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:4xDN1ZYqzskC",
+      "topics": [
+        "ts"
+      ]
+    },
+    {
+      "id": "scholar-Hck25ST_3aIC",
+      "title": "A package-aware scheduling strategy for edge serverless functions based on multi-stage optimization",
+      "authors": "S Zheng, B Liu, W Lin, X Ye, K Li",
+      "venue": "Future Generation Computer Systems 144, 105-116 , 2023",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:Hck25ST_3aIC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-rbm3iO8VlycC",
+      "title": "A resource scheduling method for cloud data centers based on thermal management",
+      "authors": "L Mao, R Chen, H Cheng, W Lin, B Liu, JZ Wang",
+      "venue": "Journal of Cloud Computing 12 (1), 84 , 2023",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:rbm3iO8VlycC",
+      "topics": [
+        "power",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-v6i8RKmR8ToC",
+      "title": "A Server Placement Algorithm for Reducing Risk and Improving Power Utilization in Data Centers",
+      "authors": "R Chen, H Huang, X Luo, W Lin",
+      "venue": "Tsinghua Science and Technology 29 (1), 158-173 , 2023",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:v6i8RKmR8ToC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-YlPif8NxrbYC",
+      "title": "AdfNet: 一种基于多样化特征的自适应 深度伪造检测网络.",
+      "authors": "李家春， 李博文， 林伟伟",
+      "venue": "Journal of South China University of Technology (Natural Science Edition) 51 (9) , 2023",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:YlPif8NxrbYC",
+      "topics": [],
+      "alternate_title": "AdfNet: An Adaptive Deep Forgery Detection Network Based on Diverse Features"
+    },
+    {
+      "id": "scholar-Bg7qf7VwUHIC",
+      "title": "An adaptive workload-aware power consumption measuring method for servers in cloud data centers: W. Lin et al.",
+      "authors": "W Lin, Y Zhang, W Wu, S Fong, L He, J Chang",
+      "venue": "Computing 105 (3), 515-538 , 2023",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:Bg7qf7VwUHIC",
+      "topics": [
+        "power"
+      ]
+    },
+    {
+      "id": "scholar-jSAVyFp_754C",
+      "title": "Fusion of global and local knowledge for personalized federated learning",
+      "authors": "T Huang, L Shen, Y Sun, W Lin, D Tao",
+      "venue": "arXiv preprint arXiv:2302.11051 , 2023",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:jSAVyFp_754C",
+      "topics": [
+        "fl"
+      ]
+    },
+    {
+      "id": "scholar-BrOSOlqYqPUC",
+      "title": "HCIndex: a Hilbert-Curve-based clustering index for efficient multi-dimensional queries for cloud storage systems",
+      "authors": "X Wang, Y Sun, Q Sun, W Lin, JZ Wang, W Li",
+      "venue": "Cluster Computing 26 (3), 2011-2025 , 2023",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:BrOSOlqYqPUC",
+      "topics": []
+    },
+    {
+      "id": "scholar-kzcSZmkxUKAC",
+      "title": "MCCP: Multi-Collaboration Channel Pruning for Model Compression: Y. Yan et al.",
+      "authors": "Y Yan, B Liu, W Lin, Y Chen, K Li, J Ou, C Fan",
+      "venue": "Neural Processing Letters 55 (3), 2777-2797 , 2023",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:kzcSZmkxUKAC",
+      "topics": []
+    },
+    {
+      "id": "scholar-8Xgff_V0N9gC",
+      "title": "Pedestrian and vehicle detection based on pruning YOLOv4 with cloud-edge collaboration",
+      "authors": "H Wang, R Mo, Y Chen, W Lin, M Xu, B Liu",
+      "venue": "CMES-Computer Modeling in Engineering and Sciences 137 (2), 2025-2047 , 2023",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:8Xgff_V0N9gC",
+      "topics": [
+        "fl"
+      ]
+    },
+    {
+      "id": "scholar-LXmCCkuhhTsC",
+      "title": "Power and thermal-aware virtual machine scheduling optimization in cloud data center",
+      "authors": "R Chen, B Liu, WW Lin, JP Lin, HW Cheng, KQ Li",
+      "venue": "Future Generation Computer Systems 145, 578-589 , 2023",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:LXmCCkuhhTsC",
+      "topics": [
+        "power",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-k_7cPK9k7w8C",
+      "title": "Thermal-aware virtual machine placement based on multi-objective optimization: B. Liu et al.",
+      "authors": "B Liu, R Chen, W Lin, W Wu, J Lin, K Li",
+      "venue": "The Journal of Supercomputing 79 (11), 12563-12590 , 2023",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:k_7cPK9k7w8C",
+      "topics": [
+        "power",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-m92CDrhVnKEC",
+      "title": "联邦学习开源框架综述",
+      "authors": "林伟伟, 石方, 曾岚, 李董东, 许银海刘波",
+      "venue": "计算机研究与发展 60 (7), 1551-1580 , 2023",
+      "year": 2023,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:m92CDrhVnKEC",
+      "topics": [
+        "fl"
+      ]
+    },
+    {
+      "id": "scholar-raTqNPD5sRQC",
+      "title": "A GAN-based method for time-dependent cloud workload generation",
+      "authors": "Weiwei Lin, Kun Yao, Lan Zeng, Fagui Liu, Chun Shan, Xiaobin Hong",
+      "venue": "Journal of Parallel and Distributed Computing · 168 · 33-44",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:raTqNPD5sRQC",
+      "topics": [],
+      "doi": "10.1016/j.jpdc.2022.05.007",
+      "url": "https://doi.org/10.1016/j.jpdc.2022.05.007"
+    },
+    {
+      "id": "scholar-jgBuDB5drN8C",
+      "title": "Adaptive Processor Frequency Adjustment for Mobile-Edge Computing With Intermittent Energy Supply",
+      "authors": "Tiansheng Huang, Weiwei Lin, Xiaobin Hong, Xiumin Wang, Qingbo Wu, Rui Li, Ching-Hsien Hsu, Albert Y. Zomaya",
+      "venue": "IEEE Internet of Things Journal · 9(10) · 7446-7462",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:jgBuDB5drN8C",
+      "topics": [
+        "power",
+        "fl"
+      ],
+      "doi": "10.1109/jiot.2021.3119866",
+      "url": "https://doi.org/10.1109/jiot.2021.3119866"
+    },
+    {
+      "id": "scholar-u-coK7KVo8oC",
+      "title": "An On-Line Virtual Machine Consolidation Strategy for Dual Improvement in Performance and Energy Conservation of Server Clusters in Cloud Data Centers",
+      "authors": "Weiwei Lin, Wentai Wu, Ligang He",
+      "venue": "IEEE Transactions on Services Computing · 15(2) · 766-777",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:u-coK7KVo8oC",
+      "topics": [
+        "power",
+        "scheduling"
+      ],
+      "doi": "10.1109/tsc.2019.2961082",
+      "url": "https://doi.org/10.1109/tsc.2019.2961082"
+    },
+    {
+      "id": "scholar-O0nohqN1r9EC",
+      "title": "BenchSubset: A framework for selecting benchmark subsets based on consensus clustering",
+      "authors": "Hongping Zhan, Weiwei Lin, Feiqiao Mao, Minxian Xu, Guangxin Wu, Guokai Wu, Jianzhuo Li",
+      "venue": "International Journal of Intelligent Systems · 37(8) · 5248-5271",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:O0nohqN1r9EC",
+      "topics": [],
+      "doi": "10.1002/int.22791",
+      "url": "https://doi.org/10.1002/int.22791"
+    },
+    {
+      "id": "scholar-oi2SiIJ9l4AC",
+      "title": "Contribution‐based Federated Learning client selection",
+      "authors": "Weiwei Lin, Yinhai Xu, Bo Liu, Dongdong Li, Tiansheng Huang, Fang Shi",
+      "venue": "International Journal of Intelligent Systems · 37(10) · 7235-7260",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:oi2SiIJ9l4AC",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1002/int.22879",
+      "url": "https://doi.org/10.1002/int.22879"
+    },
+    {
+      "id": "scholar-PVgj2kMGcgYC",
+      "title": "Developing an Unsupervised Real-Time Anomaly Detection Scheme for Time Series With Multi-Seasonality",
+      "authors": "Wentai Wu, Ligang He, Weiwei Lin, Yi Su, Yuhua Cui, Carsten Maple, Stephen Jarvis",
+      "venue": "IEEE Transactions on Knowledge and Data Engineering · 34(9) · 4147-4160",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:PVgj2kMGcgYC",
+      "topics": [
+        "ts"
+      ],
+      "doi": "10.1109/tkde.2020.3035685",
+      "url": "https://doi.org/10.1109/tkde.2020.3035685"
+    },
+    {
+      "id": "scholar-w0F2JDEymm0C",
+      "title": "Heterogeneous Semi-Asynchronous Federated Learning in Internet of Things: A Multi-Armed Bandit Approach",
+      "authors": "Shuai Chen, Xiumin Wang, Pan Zhou, Weiwei Wu, Weiwei Lin, Zhenyu Wang",
+      "venue": "IEEE Transactions on Emerging Topics in Computational Intelligence · 6(5) · 1113-1124",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:w0F2JDEymm0C",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1109/tetci.2022.3146871",
+      "url": "https://doi.org/10.1109/tetci.2022.3146871"
+    },
+    {
+      "id": "scholar-jL-93Qbq4QoC",
+      "title": "Stochastic Client Selection for Federated Learning With Volatile Clients",
+      "authors": "Tiansheng Huang, Weiwei Lin, Li Shen, Keqin Li, Albert Y. Zomaya",
+      "venue": "IEEE Internet of Things Journal · 9(20) · 20055-20070",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:jL-93Qbq4QoC",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1109/jiot.2022.3172113",
+      "url": "https://doi.org/10.1109/jiot.2022.3172113"
+    },
+    {
+      "id": "scholar-kF1pexMAQbMC",
+      "title": "VFedCS: Optimizing Client Selection for Volatile Federated Learning",
+      "authors": "Fang Shi, Chunchao Hu, Weiwei Lin, Lisheng Fan, Tiansheng Huang, Wentai Wu",
+      "venue": "IEEE Internet of Things Journal · 9(24) · 24995-25010",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:kF1pexMAQbMC",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1109/jiot.2022.3195073",
+      "url": "https://doi.org/10.1109/jiot.2022.3195073"
+    },
+    {
+      "id": "scholar-F2UWTTQJPOcC",
+      "title": "A multi-output prediction model for physical machine resource usage in cloud data centers",
+      "authors": "Y Zhang, F Liu, B Wang, W Lin, G Zhong, M Xu, K Li",
+      "venue": "Future Generation Computer Systems 130, 292-306 , 2022",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:F2UWTTQJPOcC",
+      "topics": []
+    },
+    {
+      "id": "scholar-WAzi4Gm8nLoC",
+      "title": "A novel interpretable stock selection algorithm for quantitative trading",
+      "authors": "Z Li, WW Lin, JZ Wang, P Peng, J Lin, V Chang, J Pan",
+      "venue": "International Journal of Grid and High Performance Computing (IJGHPC) 14 (1 … , 2022",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:WAzi4Gm8nLoC",
+      "topics": []
+    },
+    {
+      "id": "scholar-FiDNX6EVdGUC",
+      "title": "Achieving personalized federated learning with sparse local models",
+      "authors": "T Huang, S Liu, L Shen, F He, W Lin, D Tao",
+      "venue": "arXiv preprint arXiv:2201.11380 , 2022",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:FiDNX6EVdGUC",
+      "topics": [
+        "fl"
+      ]
+    },
+    {
+      "id": "scholar-w1MjKQ0l0TYC",
+      "title": "An ambient air quality evaluation model based on improved evidence theory",
+      "authors": "Q Sun, T Zhang, X Wang, W Lin, S Fong, Z Chen, F Xu, L Wu",
+      "venue": "Scientific Reports 12 (1), 5753 , 2022",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:w1MjKQ0l0TYC",
+      "topics": []
+    },
+    {
+      "id": "scholar-2l5NCbZemmgC",
+      "title": "ARM 架构云服务器的 CPU 功耗模型研究",
+      "authors": "金育妍， 余天豪， 王松波， 林伟伟， 潘宇聪",
+      "venue": "计算机科学 49 (10), 59-65 , 2022",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:2l5NCbZemmgC",
+      "topics": [
+        "power"
+      ]
+    },
+    {
+      "id": "scholar-OBSaB-F7qqsC",
+      "title": "Multi-scale residual denoising GAN model for producing super-resolution CTA images",
+      "authors": "P Li, Z Li, X Pang, H Wang, W Lin, W Wu",
+      "venue": "Journal of Ambient Intelligence and Humanized Computing 13 (3), 1515-1524 , 2022",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:OBSaB-F7qqsC",
+      "topics": []
+    },
+    {
+      "id": "scholar-zGdJYJv2LkUC",
+      "title": "On heterogeneously distributed data, sparsity matters",
+      "authors": "T Huang, S Liu, L Shen, F He, W Lin, D Tao",
+      "venue": "",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:zGdJYJv2LkUC",
+      "topics": []
+    },
+    {
+      "id": "scholar-qwy9JoKyICEC",
+      "title": "Optimization of the Pedestrian and Vehicle Detection Model based on Cloud-Edge Collaboration",
+      "authors": "H Wang, Y Chen, B Liu, R Mo, W Lin",
+      "venue": "2022 IEEE Smartworld, Ubiquitous Intelligence & Computing, Scalable … , 2022",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:qwy9JoKyICEC",
+      "topics": [
+        "fl"
+      ]
+    },
+    {
+      "id": "scholar-HGTzPopzzJcC",
+      "title": "PDMA: Probabilistic service migration approach for delay‐aware and mobility‐aware mobile edge computing",
+      "authors": "M Xu, Q Zhou, H Wu, W Lin, K Ye, C Xu",
+      "venue": "Software: Practice and Experience 52 (2), 394-414 , 2022",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:HGTzPopzzJcC",
+      "topics": [
+        "scheduling",
+        "fl"
+      ]
+    },
+    {
+      "id": "scholar-1DsIQWDZLl8C",
+      "title": "The g-extra diagnosability of the balanced hypercube under the PMC and MM* model",
+      "authors": "X Wang, L Huang, Q Sun, N Zhou, Y Chen, W Lin, K Li",
+      "venue": "The Journal of Supercomputing 78 (5), 6995-7015 , 2022",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:1DsIQWDZLl8C",
+      "topics": []
+    },
+    {
+      "id": "scholar-5bg8sr1QxYwC",
+      "title": "Thermal prediction for air-cooled data center using data driven-based model",
+      "authors": "J Lin, W Lin, W Lin, J Wang, H Jiang",
+      "venue": "Applied Thermal Engineering 217, 119207 , 2022",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:5bg8sr1QxYwC",
+      "topics": [
+        "power",
+        "ts"
+      ]
+    },
+    {
+      "id": "scholar-U_HPUtbDl20C",
+      "title": "基于混合群智能的节能虚拟机整合方法",
+      "authors": "李俊祺， 林伟伟， 石方， 李克勤",
+      "venue": "软件学报 33 (11), 3944-3966 , 2022",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:U_HPUtbDl20C",
+      "topics": [
+        "power",
+        "scheduling"
+      ],
+      "alternate_title": "Energy Efficient Hybrid Swarm Intelligence Virtual Machine Consolidation Method"
+    },
+    {
+      "id": "scholar-YsrPvlHIBpEC",
+      "title": "混合云工作流调度综述",
+      "authors": "P Liu, B Liu, NQ Zhou, XY Peng, WW Lin",
+      "venue": "Computer Science 49 (5), 235-243 , 2022",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:YsrPvlHIBpEC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-DrR-2ekChdkC",
+      "title": "联邦学习激励机制研究综述",
+      "authors": "梁文雅， 刘波， 林伟伟， 严远超",
+      "venue": "计算机科学 49 (12), 46-52 , 2022",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:DrR-2ekChdkC",
+      "topics": [
+        "fl"
+      ]
+    },
+    {
+      "id": "scholar-sA9dB-pw3HoC",
+      "title": "面向混部云失败批处理作业的预测算法.",
+      "authors": "林伟伟， 石方， 李毓睿， 刘发贵， 刘捷， 彭绍亮， 王子骏",
+      "venue": "Journal of National University of Defense Technology/Guofang Keji Daxue … , 2022",
+      "year": 2022,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:sA9dB-pw3HoC",
+      "topics": [],
+      "alternate_title": "Prediction algorithm for failed batch jobs in co-located cloud"
+    },
+    {
+      "id": "paper-elman-server-power-2021",
+      "title": "A Power Consumption Model for Cloud Servers Based on Elman Neural Network",
+      "authors": "Wentai Wu, Weiwei Lin, Ligang He, Guangxin Wu, Ching-Hsien Hsu",
+      "venue": "IEEE TCC",
+      "year": 2021,
+      "url": "https://doi.org/10.1109/TCC.2019.2922379",
+      "topics": [
+        "power"
+      ],
+      "doi": "10.1109/tcc.2019.2922379",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:fFSKOagxvKUC"
+    },
+    {
+      "id": "scholar-Dem6FJhTUoYC",
+      "title": "A survey of energy-saving technologies in cloud data centers",
+      "authors": "Huiwen Cheng, Bo Liu, Weiwei Lin, Zehua Ma, Keqin Li, Ching-Hsien Hsu",
+      "venue": "The Journal of Supercomputing · 77(11) · 13385-13420",
+      "year": 2021,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:Dem6FJhTUoYC",
+      "topics": [
+        "power"
+      ],
+      "doi": "10.1007/s11227-021-03805-5",
+      "url": "https://doi.org/10.1007/s11227-021-03805-5"
+    },
+    {
+      "id": "scholar-Ak0FvsSvgGUC",
+      "title": "An Ant Colony Optimization-Based Multiobjective Service Replicas Placement Strategy for Fog Computing",
+      "authors": "Tiansheng Huang, Weiwei Lin, Chennian Xiong, Rui Pan, Jingxuan Huang",
+      "venue": "IEEE Transactions on Cybernetics · 51(11) · 5595-5608",
+      "year": 2021,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:Ak0FvsSvgGUC",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1109/tcyb.2020.2989309",
+      "url": "https://doi.org/10.1109/tcyb.2020.2989309"
+    },
+    {
+      "id": "scholar-NyGDZy8z5eUC",
+      "title": "An Efficiency-Boosting Client Selection Scheme for Federated Learning With Fairness Guarantee",
+      "authors": "Tiansheng Huang, Weiwei Lin, Wentai Wu, Ligang He, Keqin Li, Albert Y. Zomaya",
+      "venue": "IEEE Transactions on Parallel and Distributed Systems · 32(7) · 1552-1564",
+      "year": 2021,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:NyGDZy8z5eUC",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1109/tpds.2020.3040887",
+      "url": "https://doi.org/10.1109/tpds.2020.3040887"
+    },
+    {
+      "id": "scholar-MAUkC_7iAq8C",
+      "title": "Deep-profiling: a deep neural network model for scholarly Web user profiling",
+      "authors": "Weiwei Lin, Haojun Xu, Jianzhuo Li, Ziming Wu, Zhengyang Hu, Victor Chang, James Z. Wang",
+      "venue": "Cluster Computing · 26(3) · 1753-1766",
+      "year": 2021,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:MAUkC_7iAq8C",
+      "topics": [],
+      "doi": "10.1007/s10586-021-03315-2",
+      "url": "https://doi.org/10.1007/s10586-021-03315-2"
+    },
+    {
+      "id": "scholar-ZzlSgRqYykMC",
+      "title": "SAFA: A Semi-Asynchronous Protocol for Fast Federated Learning With Low Overhead",
+      "authors": "Wentai Wu, Ligang He, Weiwei Lin, Rui Mao, Carsten Maple, Stephen Jarvis",
+      "venue": "IEEE Transactions on Computers · 70(5) · 655-668",
+      "year": 2021,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:ZzlSgRqYykMC",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1109/tc.2020.2994391",
+      "url": "https://doi.org/10.1109/tc.2020.2994391"
+    },
+    {
+      "id": "scholar-LgRImbQfgY4C",
+      "title": "Stable Task Assignment for Mobile Crowdsensing With Budget Constraint",
+      "authors": "Chenxin Dai, Xiumin Wang, Kai Liu, Deyu Qi, Weiwei Lin, Pan Zhou",
+      "venue": "IEEE Transactions on Mobile Computing · 20(12) · 3439-3452",
+      "year": 2021,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:LgRImbQfgY4C",
+      "topics": [],
+      "doi": "10.1109/tmc.2020.3000234",
+      "url": "https://doi.org/10.1109/tmc.2020.3000234"
+    },
+    {
+      "id": "scholar-6yz0xqPARnAC",
+      "title": "A hardware-aware CPU power measurement based on the power-exponent function model for cloud servers",
+      "authors": "W Lin, T Yu, C Gao, F Liu, T Li, S Fong, Y Wang",
+      "venue": "Information Sciences 547, 1045-1065 , 2021",
+      "year": 2021,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:6yz0xqPARnAC",
+      "topics": [
+        "power"
+      ]
+    },
+    {
+      "id": "scholar-PyEswDtIyv0C",
+      "title": "A hierarchical caching strategy in content delivery network",
+      "authors": "F Shi, L Fan, X Lai, Y Chen, W Lin",
+      "venue": "Computer Communications 179, 92-101 , 2021",
+      "year": 2021,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:PyEswDtIyv0C",
+      "topics": []
+    },
+    {
+      "id": "scholar-LPtt_HFRSbwC",
+      "title": "Effective multiple cancer disease diagnosis frameworks for improved healthcare using machine learning",
+      "authors": "CH Hsu, X Chen, W Lin, C Jiang, Y Zhang, Z Hao, YC Chung",
+      "venue": "Measurement 175, 109145 , 2021",
+      "year": 2021,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:LPtt_HFRSbwC",
+      "topics": []
+    },
+    {
+      "id": "scholar-RoXSNcbkSzsC",
+      "title": "Energy-efficient collaborative optimization for VM scheduling in cloud computing",
+      "authors": "B Wang, F Liu, W Lin, Z Ma, D Xu",
+      "venue": "Computer Networks 201, 108565 , 2021",
+      "year": 2021,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:RoXSNcbkSzsC",
+      "topics": [
+        "power",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-VN7nJs4JPk0C",
+      "title": "Energy-efficient computation offloading for UAV-assisted MEC: A two-stage optimization scheme",
+      "authors": "W Lin, T Huang, X Li, F Shi, X Wang, CH Hsu",
+      "venue": "ACM Transactions on Internet Technology (TOIT) 22 (1), 1-23 , 2021",
+      "year": 2021,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:VN7nJs4JPk0C",
+      "topics": [
+        "power",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-NDuN12AVoxsC",
+      "title": "Energy-efficient VM scheduling based on deep reinforcement learning",
+      "authors": "B Wang, F Liu, W Lin",
+      "venue": "Future Generation Computer Systems 125, 616-628 , 2021",
+      "year": 2021,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:NDuN12AVoxsC",
+      "topics": [
+        "power",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-sszUF3NjhM4C",
+      "title": "Variation-incentive loss re-weighting for regression analysis on biased data",
+      "authors": "W Wu, L He, W Lin",
+      "venue": "arXiv preprint arXiv:2109.06565 , 2021",
+      "year": 2021,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:sszUF3NjhM4C",
+      "topics": []
+    },
+    {
+      "id": "scholar-kWvqk_afx_IC",
+      "title": "云数据中心虚拟机调度研究综述",
+      "authors": "胡康立， 曾岚， 石方， 李俊祺， 林伟伟， 刘波",
+      "venue": "广州大学学报 (自然科学版) 20 (3), 59-68 , 2021",
+      "year": 2021,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:kWvqk_afx_IC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-CdxZDUztZiMC",
+      "title": "云边协同综述",
+      "authors": "陈玉平， 刘波， 林伟伟， 程慧雯",
+      "venue": "计算机科学 48 (3), 259-268 , 2021",
+      "year": 2021,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:CdxZDUztZiMC",
+      "topics": [
+        "fl"
+      ],
+      "alternate_title": "Survey of cloud-edge collaboration"
+    },
+    {
+      "id": "scholar--7ulzOJl1JYC",
+      "title": "无服务器平台资源调度综述",
+      "authors": "马泽华， 刘波， 林伟伟， 李加伟",
+      "venue": "计算机科学 48 (4), 261-267 , 2021",
+      "year": 2021,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:-7ulzOJl1JYC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-ce2CqMG-AY4C",
+      "title": "面向时序大数据的数据库性能研究",
+      "authors": "李庆宇， 王松波， 林伟伟",
+      "venue": "广州大学学报 (自然科学版) 20 (3), 69-79 , 2021",
+      "year": 2021,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:ce2CqMG-AY4C",
+      "topics": [
+        "ts"
+      ]
+    },
+    {
+      "id": "scholar-GtLg2Ama23sC",
+      "title": "A Reinforcement Learning-Based Mixed Job Scheduler Scheme for Grid or IaaS Cloud",
+      "authors": "Delong Cui, Zhiping Peng, Jianbin Xiong, Bo Xu, Weiwei Lin",
+      "venue": "IEEE Transactions on Cloud Computing · 8(4) · 1030-1039",
+      "year": 2020,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:GtLg2Ama23sC",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1109/tcc.2017.2773078",
+      "url": "https://doi.org/10.1109/tcc.2017.2773078"
+    },
+    {
+      "id": "scholar-fbc8zXXH2BUC",
+      "title": "A Virtual Machine Consolidation Algorithm Based on Ant Colony System and Extreme Learning Machine for Cloud Data Center",
+      "authors": "Fagui Liu, Zhenjiang Ma, Bin Wang, Weiwei Lin",
+      "venue": "IEEE Access · 8 · 53-67",
+      "year": 2020,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:fbc8zXXH2BUC",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1109/access.2019.2961786",
+      "url": "https://doi.org/10.1109/access.2019.2961786"
+    },
+    {
+      "id": "scholar-KbBQZpvPDL4C",
+      "title": "An Artificial Neural Network Approach to Power Consumption Model Construction for Servers in Cloud Data Centers",
+      "authors": "Weiwei Lin, Guangxin Wu, Xinyang Wang, Keqin Li",
+      "venue": "IEEE Transactions on Sustainable Computing · 5(3) · 329-340",
+      "year": 2020,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:KbBQZpvPDL4C",
+      "topics": [
+        "power"
+      ],
+      "doi": "10.1109/tsusc.2019.2910129",
+      "url": "https://doi.org/10.1109/tsusc.2019.2910129"
+    },
+    {
+      "id": "scholar-2tRrZ1ZAMYUC",
+      "title": "Budget-deadline constrained approach for scientific workflows scheduling in a cloud environment",
+      "authors": "Naqin Zhou, Weiwei Lin, Wei Feng, Fang Shi, Xiongwen Pang",
+      "venue": "Cluster Computing · 26(3) · 1737-1751",
+      "year": 2020,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:2tRrZ1ZAMYUC",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1007/s10586-020-03176-1",
+      "url": "https://doi.org/10.1007/s10586-020-03176-1"
+    },
+    {
+      "id": "scholar-gVv57TyPmFsC",
+      "title": "K‐PSO: An improved PSO‐based container scheduling algorithm for big data applications",
+      "authors": "Bo Liu, Jiawei Li, Weiwei Lin, Weihua Bai, Pengfei Li, Qian Gao",
+      "venue": "International Journal of Network Management · 31(2)",
+      "year": 2020,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:gVv57TyPmFsC",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1002/nem.2092",
+      "url": "https://doi.org/10.1002/nem.2092"
+    },
+    {
+      "id": "scholar-BJbdYPG6LGMC",
+      "title": "A cost saving and load balancing task scheduling model for computational biology in heterogeneous cloud datacenters: W. Cai et al.",
+      "authors": "W Cai, J Zhu, W Bai, W Lin, N Zhou, K Li",
+      "venue": "The Journal of Supercomputing 76 (8), 6113-6139 , 2020",
+      "year": 2020,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:BJbdYPG6LGMC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-1yWc8FF-_SYC",
+      "title": "A Novel Classification Model to Predict Batch Job Failures in Co-located Cloud",
+      "authors": "Y Li, W Lin, K Li, JZ Wang, F Liu, J Liu",
+      "venue": "2020 IEEE 26th International Conference on Parallel and Distributed Systems … , 2020",
+      "year": 2020,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:1yWc8FF-_SYC",
+      "topics": []
+    },
+    {
+      "id": "scholar-gKiMpY-AVTkC",
+      "title": "A novel syntax-aware automatic graphics code generation with attention-based deep neural network",
+      "authors": "X Pang, Y Zhou, P Li, W Lin, W Wu, JZ Wang",
+      "venue": "Journal of Network and Computer Applications 161, 102636 , 2020",
+      "year": 2020,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:gKiMpY-AVTkC",
+      "topics": []
+    },
+    {
+      "id": "scholar-4X0JR2_MtJMC",
+      "title": "A taxonomy and survey of power models and power modeling for cloud servers",
+      "authors": "W Lin, F Shi, W Wu, K Li, G Wu, AA Mohammed",
+      "venue": "ACM Computing Surveys (CSUR) 53 (5), 1-41 , 2020",
+      "year": 2020,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:4X0JR2_MtJMC",
+      "topics": [
+        "power"
+      ]
+    },
+    {
+      "id": "scholar-F1b5ZUV5XREC",
+      "title": "Accelerating federated learning over reliability-agnostic clients in mobile edge computing systems",
+      "authors": "W Wu, L He, W Lin, R Mao",
+      "venue": "IEEE Transactions on Parallel and Distributed Systems 32 (7), 1539-1551 , 2020",
+      "year": 2020,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:F1b5ZUV5XREC",
+      "topics": [
+        "fl"
+      ]
+    },
+    {
+      "id": "scholar-LO7wyVUgiFcC",
+      "title": "An innovative neural network approach for stock market prediction",
+      "authors": "X Pang, Y Zhou, P Wang, W Lin, V Chang",
+      "venue": "The Journal of Supercomputing 76 (3), 2098-2118 , 2020",
+      "year": 2020,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:LO7wyVUgiFcC",
+      "topics": [
+        "ts"
+      ]
+    },
+    {
+      "id": "scholar-uDGL6kOW6j0C",
+      "title": "Hybridized white learning in cloud-based picture archiving and communication system for predictability and interpretability",
+      "authors": "AJ Tallón-Ballesteros, S Fong, T Li, L Liu, T Hanne, W Lin",
+      "venue": "International Conference on Hybrid Artificial Intelligence Systems, 511-521 , 2020",
+      "year": 2020,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:uDGL6kOW6j0C",
+      "topics": []
+    },
+    {
+      "id": "scholar-3NQIlFlcGxIC",
+      "title": "Virtual machine consolidation for NUMA systems: A hybrid heuristic grey wolf approach",
+      "authors": "K Hu, W Lin, T Huang, K Li, L Ma",
+      "venue": "2020 IEEE 26th International Conference on Parallel and Distributed Systems … , 2020",
+      "year": 2020,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:3NQIlFlcGxIC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-LhH-TYMQEocC",
+      "title": "A Dual-Attention-Based Stock Price Trend Prediction Model With Dual Features",
+      "authors": "Yingxuan Chen, Weiwei Lin, James Z. Wang",
+      "venue": "IEEE Access · 7 · 148047-148058",
+      "year": 2019,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:LhH-TYMQEocC",
+      "topics": [
+        "ts"
+      ],
+      "doi": "10.1109/access.2019.2946223",
+      "url": "https://doi.org/10.1109/access.2019.2946223"
+    },
+    {
+      "id": "scholar-OcBU2YAGkTUC",
+      "title": "A Latency-Aware Multiple Data Replicas Placement Strategy for Fog Computing",
+      "authors": "Tiansheng Huang, Weiwei Lin, Yin Li, LiGang He, ShaoLiang Peng",
+      "venue": "Journal of Signal Processing Systems · 91(10) · 1191-1204",
+      "year": 2019,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:OcBU2YAGkTUC",
+      "topics": [
+        "fl"
+      ],
+      "doi": "10.1007/s11265-019-1444-5",
+      "url": "https://doi.org/10.1007/s11265-019-1444-5"
+    },
+    {
+      "id": "scholar-yMeIxYmEMEAC",
+      "title": "A Multi-Dimensional Resource Scheduling Strategy Based on Multilateral Complementarity",
+      "authors": "Weihua Bai, Jiaxian Zhu, Huibing Zhang, Weiwei Lin, Jianqing Xi",
+      "venue": "IEEE Access · 7 · 88481-88503",
+      "year": 2019,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:yMeIxYmEMEAC",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1109/access.2019.2926352",
+      "url": "https://doi.org/10.1109/access.2019.2926352"
+    },
+    {
+      "id": "scholar-GFxP56DSvIMC",
+      "title": "Predicting Long-Term Scientific Impact Based on Multi-Field Feature Extraction",
+      "authors": "Ziming Wu, Weiwei Lin, Pan Liu, Jingbang Chen, Li Mao",
+      "venue": "IEEE Access · 7 · 51759-51770",
+      "year": 2019,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:GFxP56DSvIMC",
+      "topics": [],
+      "doi": "10.1109/access.2019.2910239",
+      "url": "https://doi.org/10.1109/access.2019.2910239"
+    },
+    {
+      "id": "scholar-OP4eGU-M3BUC",
+      "title": "Scheduling Algorithms for Heterogeneous Cloud Environment: Main Resource Load Balancing Algorithm and Time Balancing Algorithm",
+      "authors": "Weiwei Lin, Gaofeng Peng, Xinran Bian, Siyao Xu, Victor Chang, Yin Li",
+      "venue": "Journal of Grid Computing · 17(4) · 699-726",
+      "year": 2019,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:OP4eGU-M3BUC",
+      "topics": [
+        "scheduling"
+      ],
+      "doi": "10.1007/s10723-019-09499-7",
+      "url": "https://doi.org/10.1007/s10723-019-09499-7"
+    },
+    {
+      "id": "scholar-_OXeSy2IsFwC",
+      "title": "A novel sensor data pre-processing methodology for the Internet of Things using anomaly detection and transfer-by-subspace-similarity transformation",
+      "authors": "Y Zhong, S Fong, S Hu, R Wong, W Lin",
+      "venue": "Sensors 19 (20), 4536 , 2019",
+      "year": 2019,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:_OXeSy2IsFwC",
+      "topics": []
+    },
+    {
+      "id": "scholar-nZcligLrVowC",
+      "title": "Academic research trend analysis based on big data technology",
+      "authors": "W Lin, Z Zhang, S Peng",
+      "venue": "International Journal of Computational Science and Engineering 20 (1), 31-39 , 2019",
+      "year": 2019,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:nZcligLrVowC",
+      "topics": []
+    },
+    {
+      "id": "scholar-5MTHONV0fEkC",
+      "title": "An improved container scheduling algorithm based on pso for big data applications",
+      "authors": "J Li, B Liu, W Lin, P Li, Q Gao",
+      "venue": "International Symposium on Cyberspace Safety and Security, 516-530 , 2019",
+      "year": 2019,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:5MTHONV0fEkC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-JWITY9-sCbMC",
+      "title": "Design and implementation of Netbutterfly Grid File System based on OGSA (EI 收录)",
+      "authors": "Z Zhang, Z Wang, D Qi, W Lin, D Zhang, F Li",
+      "venue": "",
+      "year": 2019,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:JWITY9-sCbMC",
+      "topics": []
+    },
+    {
+      "id": "scholar-3htObqc8RwsC",
+      "title": "Local trend inconsistency: A prediction-driven approach to unsupervised anomaly detection in multi-seasonal time series",
+      "authors": "W Wu, L He, W Lin",
+      "venue": "arXiv preprint arXiv:1908.01146 , 2019",
+      "year": 2019,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:3htObqc8RwsC",
+      "topics": [
+        "ts"
+      ]
+    },
+    {
+      "id": "scholar-bKqednn6t2AC",
+      "title": "分布式机器学习平台与算法综述",
+      "authors": "舒娜， 刘波， 林伟伟， 李鹏飞",
+      "venue": "计算机科学 46 (3), 9-18 , 2019",
+      "year": 2019,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:bKqednn6t2AC",
+      "topics": []
+    },
+    {
+      "id": "scholar-2VqYfGB8ITEC",
+      "title": "A cloud server energy consumption measurement system for heterogeneous cloud environments",
+      "authors": "Weiwei Lin, Haoyu Wang, Yufeng Zhang, Deyu Qi, James Z. Wang, Victor Chang",
+      "venue": "Information Sciences · 468 · 47-62",
+      "year": 2018,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:2VqYfGB8ITEC",
+      "topics": [
+        "power"
+      ],
+      "doi": "10.1016/j.ins.2018.08.032",
+      "url": "https://doi.org/10.1016/j.ins.2018.08.032"
+    },
+    {
+      "id": "scholar-4hFrxpcac9AC",
+      "title": "A general framework for big data knowledge discovery and integration",
+      "authors": "X Wang, D Qi, W Lin, MC Yu, Z Zheng, N Zhou, P Chen",
+      "venue": "Concurrency and Computation: Practice and Experience 30 (13), e4422 , 2018",
+      "year": 2018,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:4hFrxpcac9AC",
+      "topics": []
+    },
+    {
+      "id": "scholar-9pM33mqn1YgC",
+      "title": "A heuristic task scheduling algorithm based on server power efficiency model in cloud environments",
+      "authors": "W Lin, W Wang, W Wu, X Pang, B Liu, Y Zhang",
+      "venue": "Sustainable computing: informatics and systems 20, 56-65 , 2018",
+      "year": 2018,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:9pM33mqn1YgC",
+      "topics": [
+        "power",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-umqufdRvDiIC",
+      "title": "A multi-resource task scheduling algorithm for energy-performance trade-offs in green clouds",
+      "authors": "L Mao, Y Li, G Peng, X Xu, W Lin",
+      "venue": "Sustainable computing: informatics and systems 19, 233-241 , 2018",
+      "year": 2018,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:umqufdRvDiIC",
+      "topics": [
+        "power",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-_5tno0g5mFcC",
+      "title": "A new container scheduling algorithm based on multi-objective optimization: B. Liu et al.",
+      "authors": "B Liu, P Li, W Lin, N Shu, Y Li, V Chang",
+      "venue": "Soft Computing 22 (23), 7741-7752 , 2018",
+      "year": 2018,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:_5tno0g5mFcC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-FAceZFleit8C",
+      "title": "A power monitoring system based on a multi-component power model",
+      "authors": "W Lin, H Wang, W Wu",
+      "venue": "International Journal of Grid and High Performance Computing (IJGHPC) 10 (1 … , 2018",
+      "year": 2018,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:FAceZFleit8C",
+      "topics": [
+        "power"
+      ]
+    },
+    {
+      "id": "scholar-WJVC3Jt7v1AC",
+      "title": "Docker cluster scheduling strategy based on genetic algorithm",
+      "authors": "W Lin, Z Wang",
+      "venue": "Journal of South China University of Technology (Natural Science Edition) 46 … , 2018",
+      "year": 2018,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:WJVC3Jt7v1AC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-_FM0Bhl9EiAC",
+      "title": "Energy-efficient hadoop for big data analytics and computing: A systematic review and research insights",
+      "authors": "WT Wu, WW Lin, CH Hsu, LG He",
+      "venue": "Future Generation Computer Systems 86, 1351-1367 , 2018",
+      "year": 2018,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:_FM0Bhl9EiAC",
+      "topics": [
+        "power"
+      ]
+    },
+    {
+      "id": "scholar-kuK5TVdYjLIC",
+      "title": "Experimental and quantitative analysis of server power model for cloud data centers",
+      "authors": "W Lin, W Wu, H Wang, JZ Wang, CH Hsu",
+      "venue": "Future Generation Computer Systems 86, 940-950 , 2018",
+      "year": 2018,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:kuK5TVdYjLIC",
+      "topics": [
+        "power"
+      ]
+    },
+    {
+      "id": "scholar-TIZ-Mc8IlK0C",
+      "title": "Group object detection and tracking by combining RPCA and fractal analysis",
+      "authors": "L Lin, W Lin, S Huang",
+      "venue": "Soft computing 22 (1), 231-242 , 2018",
+      "year": 2018,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:TIZ-Mc8IlK0C",
+      "topics": []
+    },
+    {
+      "id": "scholar-Aul-kAQHnToC",
+      "title": "Stock Market Prediction based on Deep Long Short Term Memory Neural Network.",
+      "authors": "XW Pang, Y Zhou, P Wang, W Lin, V Chang",
+      "venue": "COMPLEXIS, 102-108 , 2018",
+      "year": 2018,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:Aul-kAQHnToC",
+      "topics": [
+        "ts"
+      ]
+    },
+    {
+      "id": "scholar-Ri6SYOTghG4C",
+      "title": "An Ensemble Random Forest Algorithm for Insurance Big Data Analysis",
+      "authors": "Weiwei Lin, Ziming Wu, Longxin Lin, Angzhan Wen, Jin Li",
+      "venue": "IEEE Access · 5 · 16568-16575",
+      "year": 2017,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:Ri6SYOTghG4C",
+      "topics": [],
+      "doi": "10.1109/access.2017.2738069",
+      "url": "https://doi.org/10.1109/access.2017.2738069"
+    },
+    {
+      "id": "scholar-p__nRnzSRKYC",
+      "title": "A list scheduling algorithm for heterogeneous systems based on a critical node cost table and pessimistic cost table",
+      "authors": "N Zhou, D Qi, X Wang, Z Zheng, W Lin",
+      "venue": "Concurrency and Computation: Practice and Experience 29 (5), e3944 , 2017",
+      "year": 2017,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:p__nRnzSRKYC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-L7CI7m0gUJcC",
+      "title": "A study of a multi-agent organizational framework with virtual machine clusters as the unit of granularity in cloud computing",
+      "authors": "Z Peng, B Xu, AM Gates, D Cui, W Lin",
+      "venue": "The Computer Journal 60 (7), 1032-1043 , 2017",
+      "year": 2017,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:L7CI7m0gUJcC",
+      "topics": []
+    },
+    {
+      "id": "scholar-rmuvC79q63oC",
+      "title": "An ensemble random forest algorithm for insurance big data analysis",
+      "authors": "Z Wu, W Lin, Z Zhang, A Wen, L Lin",
+      "venue": "2017 IEEE International Conference on Computational Science and Engineering … , 2017",
+      "year": 2017,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:rmuvC79q63oC",
+      "topics": []
+    },
+    {
+      "id": "scholar-ILKRHgRFtOwC",
+      "title": "An intelligent power consumption model for virtual machines under CPU-intensive workload in cloud environment",
+      "authors": "W Wu, W Lin, Z Peng",
+      "venue": "Soft Computing 21 (19), 5755-5764 , 2017",
+      "year": 2017,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:ILKRHgRFtOwC",
+      "topics": [
+        "power"
+      ]
+    },
+    {
+      "id": "scholar-738O_yMBCRsC",
+      "title": "An optimized video synopsis algorithm and its distributed processing model",
+      "authors": "L Lin, W Lin, W Xiao, S Huang",
+      "venue": "Soft computing 21 (4), 935-947 , 2017",
+      "year": 2017,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:738O_yMBCRsC",
+      "topics": []
+    },
+    {
+      "id": "scholar-XiSMed-E-HIC",
+      "title": "Design and theoretical analysis of virtual machine placement algorithm based on peak workload characteristics",
+      "authors": "W Lin, SY Xu, J Li, L Xu, Z Peng",
+      "venue": "Soft Computing 21 (5), 1301-1314 , 2017",
+      "year": 2017,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:XiSMed-E-HIC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-0N-VGjzr574C",
+      "title": "Multi-resource scheduling and power simulation for cloud computing",
+      "authors": "W Lin, S Xu, L He, J Li",
+      "venue": "Information Sciences 397, 168-186 , 2017",
+      "year": 2017,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:0N-VGjzr574C",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-Ug5p-4gJ2f0C",
+      "title": "News event evolution model based on the reading willingness and modified TF-IDF formula",
+      "authors": "A Wen, W Lin, Y Ma, H Xie, G Zhang",
+      "venue": "Journal of High Speed Networks 23 (1), 33-47 , 2017",
+      "year": 2017,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:Ug5p-4gJ2f0C",
+      "topics": []
+    },
+    {
+      "id": "scholar-XoXfffV-tXoC",
+      "title": "Performance analysis of clustering algorithm under two kinds of big data architecture",
+      "authors": "B Li, B Liu, W Lin, Y Zhang",
+      "venue": "Journal of High Speed Networks 23 (1), 49-57 , 2017",
+      "year": 2017,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:XoXfffV-tXoC",
+      "topics": []
+    },
+    {
+      "id": "scholar-ClCfbGk0d_YC",
+      "title": "面向移动设备的温度感知的任务调度算法.",
+      "authors": "莫文导， 利业鞑， 温昂展， 林伟伟",
+      "venue": "Computer Engineering & Science/Jisuanji Gongcheng yu Kexue 39 (4), 627 , 2017",
+      "year": 2017,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:ClCfbGk0d_YC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-JoZmwDi-zQgC",
+      "title": "A heuristic task scheduling algorithm for heterogeneous virtual clusters",
+      "authors": "W Lin, W Wu, JZ Wang",
+      "venue": "Scientific Programming 2016 (1), 7040276 , 2016",
+      "year": 2016,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:JoZmwDi-zQgC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-tYavs44e6CUC",
+      "title": "A reinforcement learning-based mixed job scheduler scheme for cloud computing under SLA constraint",
+      "authors": "Z Peng, D Cui, Y Ma, J Xiong, B Xu, W Lin",
+      "venue": "2016 IEEE 3rd International Conference on Cyber Security and Cloud Computing … , 2016",
+      "year": 2016,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:tYavs44e6CUC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-g3aElNc5_aQC",
+      "title": "An energy-efficient resource scheduling algorithm for cloud computing based on resource equivalence optimization",
+      "authors": "L Mao, WW Lin, B Liu, Y Da Li",
+      "venue": "International Journal of Grid and High Performance Computing (IJGHPC) 8 (2 … , 2016",
+      "year": 2016,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:g3aElNc5_aQC",
+      "topics": [
+        "power",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-EYYDruWGBe4C",
+      "title": "Cloud job access control scheme based on Gaussian process regression and reinforcement learning",
+      "authors": "Z Peng, D Cui, J Xiong, B Xu, Y Ma, W Lin",
+      "venue": "2016 IEEE 4th International Conference on Future Internet of Things and … , 2016",
+      "year": 2016,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:EYYDruWGBe4C",
+      "topics": []
+    },
+    {
+      "id": "scholar-gsN89kCJA0AC",
+      "title": "MR-LDA: an efficient topic model for classification of short text in big social data",
+      "authors": "X Pang, B Wan, H Li, W Lin",
+      "venue": "International Journal of Grid and High Performance Computing (IJGHPC) 8 (4 … , 2016",
+      "year": 2016,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:gsN89kCJA0AC",
+      "topics": []
+    },
+    {
+      "id": "scholar-hMsQuOkrut0C",
+      "title": "R-Learning and Gaussian process regression algorithm for cloud job access control",
+      "authors": "Z Peng, D Cui, Y Ma, J Xiong, B Xu, W Lin",
+      "venue": "2016 IEEE 3rd International Conference on Cyber Security and Cloud Computing … , 2016",
+      "year": 2016,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:hMsQuOkrut0C",
+      "topics": []
+    },
+    {
+      "id": "scholar-tS2w5q8j5-wC",
+      "title": "The twisted crossed cube",
+      "authors": "X Wang, J Liang, D Qi, W Lin",
+      "venue": "Concurrency and Computation: Practice and Experience 28 (5), 1507-1526 , 2016",
+      "year": 2016,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:tS2w5q8j5-wC",
+      "topics": []
+    },
+    {
+      "id": "scholar-BUYA1_V_uYcC",
+      "title": "基于负载高峰特征的虚拟机放置算法",
+      "authors": "徐思尧， 林伟伟， 王子骏",
+      "venue": "软件学报 27 (07), 1876-1887 , 2016",
+      "year": 2016,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:BUYA1_V_uYcC",
+      "topics": [
+        "scheduling"
+      ],
+      "alternate_title": "Virtual machine placement algorithm based on peak workload characteristics"
+    },
+    {
+      "id": "scholar-UxriW0iASnsC",
+      "title": "面向云计算环境的能耗测量和管理方法",
+      "authors": "林伟伟， 吴文泰",
+      "venue": "软件学报 27 (4), 1026-1041 , 2016",
+      "year": 2016,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:UxriW0iASnsC",
+      "topics": [
+        "power"
+      ],
+      "alternate_title": "Energy consumption measurement and management in cloud computing environment"
+    },
+    {
+      "id": "scholar-_xSYboBqXhAC",
+      "title": "A self-adaptive prediction algorithm for cloud workloads",
+      "authors": "L Mao, D Qi, W Lin, C Zhu",
+      "venue": "International Journal of Grid and High Performance Computing (IJGHPC) 7 (2 … , 2015",
+      "year": 2015,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:_xSYboBqXhAC",
+      "topics": [
+        "ts"
+      ]
+    },
+    {
+      "id": "scholar-4MWp96NkSFoC",
+      "title": "Deployment method of virtual machine cluster based on energy minimization and graph cuts theory",
+      "authors": "Z Peng, B Xu, D Cui, W Lin, XA Wang",
+      "venue": "2015 10th International Conference on P2P, Parallel, Grid, Cloud and … , 2015",
+      "year": 2015,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:4MWp96NkSFoC",
+      "topics": [
+        "power"
+      ]
+    },
+    {
+      "id": "scholar-u9iWguZQMMsC",
+      "title": "Novel algorithms and equivalence optimisation for resource allocation in cloud computing",
+      "authors": "W Lin, C Zhu, J Li, B Liu, H Lian",
+      "venue": "International Journal of Web and Grid Services 11 (2), 193-210 , 2015",
+      "year": 2015,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:u9iWguZQMMsC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-Tiz5es2fbqcC",
+      "title": "Random task scheduling scheme based on reinforcement learning in cloud computing",
+      "authors": "Z Peng, D Cui, J Zuo, Q Li, B Xu, W Lin",
+      "venue": "Cluster computing 18 (4), 1595-1607 , 2015",
+      "year": 2015,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:Tiz5es2fbqcC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-WbkHhVStYXYC",
+      "title": "Research on cloud computing resources provisioning based on reinforcement learning",
+      "authors": "Z Peng, D Cui, J Zuo, W Lin",
+      "venue": "Mathematical Problems in Engineering 2015 (1), 916418 , 2015",
+      "year": 2015,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:WbkHhVStYXYC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-abG-DnoFyZgC",
+      "title": "The feasibility and properties of dividing virtual machine resources using the virtual machine cluster as the unit in cloud computing",
+      "authors": "Z Peng, B Xu, AM Gates, D Cui, W Lin",
+      "venue": "KSII Transactions on Internet and Information Systems (TIIS) 9 (7), 2649-2666 , 2015",
+      "year": 2015,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:abG-DnoFyZgC",
+      "topics": []
+    },
+    {
+      "id": "scholar-f2IySw72cVMC",
+      "title": "一种面向云存储数据容错的 ARC 缓存淘汰机制",
+      "authors": "伍秋平， 刘波， 林伟伟",
+      "venue": "计算机科学 42 (S1), 332-336 340 , 2015",
+      "year": 2015,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:f2IySw72cVMC",
+      "topics": []
+    },
+    {
+      "id": "scholar-a0OBvERweLwC",
+      "title": "基于 Impala 的大数据查询分析计算性能研究",
+      "authors": "郭超， 刘波， 林伟伟",
+      "venue": "计算机应用研究 32 (5), 1330-1334 , 2015",
+      "year": 2015,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:a0OBvERweLwC",
+      "topics": [],
+      "alternate_title": "Research on performance of big data computing and query processing based on Impala."
+    },
+    {
+      "id": "scholar-bFI3QPDXJZMC",
+      "title": "基于对象的视频摘要算法的实现与加速",
+      "authors": "林龙新， 刘小丽， 全渝娟， 林伟伟",
+      "venue": "华南理工大学学报: 自然科学版, 92-99 , 2015",
+      "year": 2015,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:bFI3QPDXJZMC",
+      "topics": []
+    },
+    {
+      "id": "scholar-dshw04ExmUIC",
+      "title": "面向大规模云资源调度的可扩展分布式调度方法.",
+      "authors": "林伟伟， 朱朝悦",
+      "venue": "Computer Engineering & Science/Jisuanji Gongcheng yu Kexue 37 (11), 1997 , 2015",
+      "year": 2015,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:dshw04ExmUIC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-YOwf2qJgpHMC",
+      "title": "Bandwidth‐aware divisible task scheduling for cloud computing",
+      "authors": "W Lin, C Liang, JZ Wang, R Buyya",
+      "venue": "Software: Practice and Experience , 2014",
+      "year": 2014,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:YOwf2qJgpHMC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-xtRiw3GOFMkC",
+      "title": "Energy efficiency oriented scheduling for heterogeneous cloud systems",
+      "authors": "W Lin, C Yang, C Zhu, JZ Wang, Z Peng",
+      "venue": "International Journal of Grid and High Performance Computing (IJGHPC) 6 (4 … , 2014",
+      "year": 2014,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:xtRiw3GOFMkC",
+      "topics": [
+        "power",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-K3LRdlH-MEoC",
+      "title": "Novel resource allocation algorithm for energy-efficient cloud computing in heterogeneous environment",
+      "authors": "WW Lin, L Tan, JZ Wang",
+      "venue": "International Journal of Grid and High Performance Computing (IJGHPC) 6 (1 … , 2014",
+      "year": 2014,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:K3LRdlH-MEoC",
+      "topics": [
+        "power",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-cFHS6HbyZ2cC",
+      "title": "一种面向非对称多核处理器的虚拟机集成调度算法",
+      "authors": "陈锐忠， 齐德昱， 林伟伟， 李剑",
+      "venue": "计算机学报 37 (7), 1466-1477 , 2014",
+      "year": 2014,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:cFHS6HbyZ2cC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-fPk4N6BV_jEC",
+      "title": "云存储系统的能耗优化节点管理方法",
+      "authors": "林伟伟， 贺品嘉， 刘波",
+      "venue": "华南理工大学学报 (自然科学版) 42 (1), 104-110 , 2014",
+      "year": 2014,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:fPk4N6BV_jEC",
+      "topics": [
+        "power"
+      ]
+    },
+    {
+      "id": "scholar-vV6vV6tmYwMC",
+      "title": "大数据研究综述.",
+      "authors": "涂新莉， 刘波， 林伟伟",
+      "venue": "Application Research of Computers/Jisuanji Yingyong Yanjiu 31 (6), 1612 , 2014",
+      "year": 2014,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:vV6vV6tmYwMC",
+      "topics": [],
+      "alternate_title": "Survey of big data"
+    },
+    {
+      "id": "scholar-dhFuZR0502QC",
+      "title": "A dynamic data fault-tolerance mechanism for cloud storage",
+      "authors": "L Wu, B Liu, W Lin",
+      "venue": "2013 Fourth International Conference on Emerging Intelligent Data and Web … , 2013",
+      "year": 2013,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:dhFuZR0502QC",
+      "topics": []
+    },
+    {
+      "id": "scholar-hC7cP41nSMkC",
+      "title": "A novel triple encryption scheme for hadoop-based cloud data security",
+      "authors": "C Yang, W Lin, M Liu",
+      "venue": "2013 Fourth International Conference on Emerging Intelligent Data and Web … , 2013",
+      "year": 2013,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:hC7cP41nSMkC",
+      "topics": []
+    },
+    {
+      "id": "scholar-IjCSPb-OGe4C",
+      "title": "Novel resource allocation model and algorithms for cloud computing",
+      "authors": "W Lin, B Peng, C Liang, B Liu",
+      "venue": "2013 Fourth International Conference on Emerging Intelligent Data and Web … , 2013",
+      "year": 2013,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:IjCSPb-OGe4C",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-tOudhMTPpwUC",
+      "title": "一种面向非对称多核处理器的综合性调度算法",
+      "authors": "陈锐忠， 齐德昱， 林伟伟， 李剑",
+      "venue": "Journal of Software 24 (2) , 2013",
+      "year": 2013,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:tOudhMTPpwUC",
+      "topics": [
+        "scheduling"
+      ],
+      "alternate_title": "Comprehensive Scheduling Algorithm for Asymmetric Multi-Core Processors"
+    },
+    {
+      "id": "scholar-zA6iFVUQeVQC",
+      "title": "基于 CSP 的能耗高效云计算资源调度模型与算法",
+      "authors": "林伟伟， 刘波， 朱良昌， 齐德昱",
+      "venue": "通信学报 34 (12), 33-41 , 2013",
+      "year": 2013,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:zA6iFVUQeVQC",
+      "topics": [
+        "power",
+        "scheduling"
+      ],
+      "alternate_title": "CSP-based resource allocation model and algorithms for energy-efficient cloud computing"
+    },
+    {
+      "id": "scholar-yD5IFk8b50cC",
+      "title": "基于模糊预测的数据复制优化模型的研究",
+      "authors": "王理想， 刘波， 林伟伟",
+      "venue": "计算机技术与发展 23 (12), 82-85 , 2013",
+      "year": 2013,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:yD5IFk8b50cC",
+      "topics": []
+    },
+    {
+      "id": "scholar-M3NEmzRMIkIC",
+      "title": "一种 Hadoop 数据复制优化方法",
+      "authors": "利业鞑， 林伟伟",
+      "venue": "计算机工程与应用 48 (21), 58-61 , 2012",
+      "year": 2012,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:M3NEmzRMIkIC",
+      "topics": [],
+      "alternate_title": "Method for optimization of data replication in Hadoop"
+    },
+    {
+      "id": "scholar-_Qo2XoVZTnwC",
+      "title": "一种改进的 Hadoop 数据放置策略",
+      "authors": "林伟伟",
+      "venue": "华南理工大学学报: 自然科学版 40 (001), 152-158 , 2012",
+      "year": 2012,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:_Qo2XoVZTnwC",
+      "topics": [],
+      "alternate_title": "An improved data placement strategy for Hadoop"
+    },
+    {
+      "id": "scholar-TQgYirikUcIC",
+      "title": "云计算资源调度研究综述",
+      "authors": "林伟伟， 齐德昱",
+      "venue": "计算机科学 39 (10), 1-6 , 2012",
+      "year": 2012,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:TQgYirikUcIC",
+      "topics": [
+        "scheduling"
+      ],
+      "alternate_title": "Survey of resource scheduling in cloud computing"
+    },
+    {
+      "id": "scholar-pyW8ca7W8N0C",
+      "title": "基于动态带宽分配的 Hadoop 数据负载均衡方法",
+      "authors": "林伟伟， 刘波",
+      "venue": "华南理工大学学报: 自然科学版 40 (009), 42-47 , 2012",
+      "year": 2012,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:pyW8ca7W8N0C",
+      "topics": [
+        "scheduling"
+      ],
+      "alternate_title": "Hadoop data load balancing method based on dynamic bandwidth allocation"
+    },
+    {
+      "id": "scholar-bEWYMUwI8FkC",
+      "title": "数学专业英语与双语教学的教学探讨",
+      "authors": "陈月红， 林伟伟",
+      "venue": "广东技术师范学院学报 33 (3), 61-63 , 2012",
+      "year": 2012,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:bEWYMUwI8FkC",
+      "topics": []
+    },
+    {
+      "id": "scholar-iH-uZ7U-co4C",
+      "title": "非对称多核处理器上的操作系统集成调度",
+      "authors": "陈锐忠， 齐德昱， 林伟伟， 李剑",
+      "venue": "计算机学报 35 (3), 616-626 , 2012",
+      "year": 2012,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:iH-uZ7U-co4C",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-P5F9QuxV20EC",
+      "title": "A hadoop-based efficient economic cloud storage system",
+      "authors": "W Lin, L Chen, B Liu",
+      "venue": "2011 Third Pacific-Asia Conference on Circuits, Communications and System … , 2011",
+      "year": 2011,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:P5F9QuxV20EC",
+      "topics": []
+    },
+    {
+      "id": "scholar-MXK_kJrjxJIC",
+      "title": "A threshold-based dynamic resource allocation scheme for cloud computing",
+      "authors": "W Lin, JZ Wang, C Liang, D Qi",
+      "venue": "Procedia Engineering 23, 695-703 , 2011",
+      "year": 2011,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:MXK_kJrjxJIC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "paper-pseudocontractions-2010",
+      "title": "Strong Convergence Theorems for Strict Pseudocontractions in Uniformly Convex Banach Spaces",
+      "authors": "L. G. Hu, Wei-Wei Lin, J. P. Wang",
+      "venue": "Fixed Point Theory and Applications",
+      "year": 2010,
+      "url": "https://doi.org/10.1155/2010/150539",
+      "topics": [],
+      "doi": "10.1155/2010/150539",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:pAkWuXOU-OoC"
+    },
+    {
+      "id": "scholar-KUbvn5osdkgC",
+      "title": "A modified support vector machine model for credit scoring",
+      "authors": "X Liu, H Fu, W Lin",
+      "venue": "International Journal of Computational Intelligence Systems 3 (6), 797-804 , 2010",
+      "year": 2010,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:KUbvn5osdkgC",
+      "topics": []
+    },
+    {
+      "id": "scholar-KlAtU1dfN6UC",
+      "title": "Research on resource self-organizing model for cloud computing",
+      "authors": "W Lin, D Qi",
+      "venue": "2010 international conference on internet technology and applications, 1-5 , 2010",
+      "year": 2010,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:KlAtU1dfN6UC",
+      "topics": []
+    },
+    {
+      "id": "scholar-aqlVkmm33-oC",
+      "title": "Tree-based task scheduling model and dynamic load-balancing algorithm for P2P computing",
+      "authors": "W Lin, W Shen",
+      "venue": "2010 10th IEEE International Conference on Computer and Information … , 2010",
+      "year": 2010,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:aqlVkmm33-oC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-TFP_iSt0sucC",
+      "title": "一种冗余调度的可靠网格计算模型",
+      "authors": "刘波， 林伟伟， 齐德昱",
+      "venue": "小型微型计算机系统 31 (3), 515-518 , 2010",
+      "year": 2010,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:TFP_iSt0sucC",
+      "topics": [
+        "scheduling"
+      ],
+      "alternate_title": "Grid Reliable Computing Model Based on Redundant Task Scheduling"
+    },
+    {
+      "id": "scholar-blknAaTinKkC",
+      "title": "一种自组织资源发现模型和算法",
+      "authors": "刘波， 林伟伟， 齐德昱",
+      "venue": "小型微型计算机系统 31 (8), 1503-1508 , 2010",
+      "year": 2010,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:blknAaTinKkC",
+      "topics": [
+        "scheduling"
+      ],
+      "alternate_title": "Self-organizing Resource Discovery Model and Algorithm"
+    },
+    {
+      "id": "scholar-RHpTSmoSYBkC",
+      "title": "基于云计算的 HIS 研究",
+      "authors": "林伟伟， 齐德昱",
+      "venue": "电信科学 26 (S1), 44-47 , 2010",
+      "year": 2010,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:RHpTSmoSYBkC",
+      "topics": [],
+      "alternate_title": "Research on Cloud Computing-Based HIS"
+    },
+    {
+      "id": "scholar-l7t_Zn2s7bgC",
+      "title": "基于概率冗余调度的可靠 P2P 计算模型",
+      "authors": "林伟伟， 齐德昱",
+      "venue": "华南理工大学学报: 自然科学版, 84-88 , 2010",
+      "year": 2010,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:l7t_Zn2s7bgC",
+      "topics": [
+        "scheduling"
+      ],
+      "alternate_title": "Reliable P2P computing model based on probabilistic redundant scheduling"
+    },
+    {
+      "id": "scholar-RYcK_YlVTxYC",
+      "title": "面向临床路径支撑系统的药品知识库系统",
+      "authors": "吴静， 张倩， 齐德昱， 林伟伟",
+      "venue": "医药导报 29 (8), 1106-1110 , 2010",
+      "year": 2010,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:RYcK_YlVTxYC",
+      "topics": []
+    },
+    {
+      "id": "scholar-u5HHmVD_uO8C",
+      "title": "A Grid-based E-Assessment IRT-Item Bank Platform",
+      "authors": "M Dong, S Bi, D Qi, W Lin",
+      "venue": "2009 First International Workshop on Education Technology and Computer … , 2009",
+      "year": 2009,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:u5HHmVD_uO8C",
+      "topics": []
+    },
+    {
+      "id": "scholar-JV2RwH3_ST0C",
+      "title": "基于本体的语义数据融合方法",
+      "authors": "刘波， 齐德昱， 林伟伟， 庞雄文",
+      "venue": "华南理工大学学报: 自然科学版 37 (1), 96-101 , 2009",
+      "year": 2009,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:JV2RwH3_ST0C",
+      "topics": [],
+      "alternate_title": "Ontology-based fusion method of semantic data"
+    },
+    {
+      "id": "scholar-35N4QoGY0k4C",
+      "title": "基于资源融合的 FuseGrid 研究",
+      "authors": "林伟伟， 齐德昱， 董敏",
+      "venue": "计算机工程 35 (1), 61-64 , 2009",
+      "year": 2009,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:35N4QoGY0k4C",
+      "topics": []
+    },
+    {
+      "id": "scholar--f6ydRqryjwC",
+      "title": "A grid model based on tree-shaped resource fusion",
+      "authors": "W Lin, D Qi",
+      "venue": "2008 7th World Congress on Intelligent Control and Automation, 8790-8796 , 2008",
+      "year": 2008,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:-f6ydRqryjwC",
+      "topics": []
+    },
+    {
+      "id": "scholar-k_IJM867U9cC",
+      "title": "一种解决构件连接死锁问题的方法",
+      "authors": "毛斐巧， 齐德昱， 林伟伟",
+      "venue": "软件学报 19 (10), 2527-2538 , 2008",
+      "year": 2008,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:k_IJM867U9cC",
+      "topics": [],
+      "alternate_title": "An approach to solve deadlock problem of component connection"
+    },
+    {
+      "id": "scholar-r0BpntZqJG4C",
+      "title": "基于分层结构和树型覆盖网络的网格资源发现模型",
+      "authors": "林伟伟， 齐德昱",
+      "venue": "华南理工大学学报: 自然科学版 36 (5), 6-12 , 2008",
+      "year": 2008,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:r0BpntZqJG4C",
+      "topics": [
+        "scheduling"
+      ],
+      "alternate_title": "Grid Resource Discovery Model Based on Hierarchical Architecture and Tree Overlay Network"
+    },
+    {
+      "id": "scholar-cWzG1nlazyYC",
+      "title": "基于网格的 e-assessment 题库资源共享平台研究",
+      "authors": "董敏， 毕盛， 齐德昱， 林伟伟",
+      "venue": "计算机应用研究, 223-225 , 2008",
+      "year": 2008,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:cWzG1nlazyYC",
+      "topics": [],
+      "alternate_title": "Grid-based e-assessment item bank resource sharable platform"
+    },
+    {
+      "id": "scholar-j3f4tGmQtD8C",
+      "title": "基于资源融合的网格任务调度模型与算法",
+      "authors": "林伟伟， 齐德昱， 刘波",
+      "venue": "华南理工大学学报: 自然科学版 36 (1), 32-37 , 2008",
+      "year": 2008,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:j3f4tGmQtD8C",
+      "topics": [
+        "scheduling"
+      ],
+      "alternate_title": "Model and algorithms of grid task scheduling based on resource fusion"
+    },
+    {
+      "id": "scholar-L8Ckcad2t8MC",
+      "title": "A scheduling algorithm on heterogeneous star and tree grid computing platform",
+      "authors": "K Huang, ZY Wang, XX Weng, WW Lin",
+      "venue": "2007 International Conference on Convergence Information Technology (ICCIT … , 2007",
+      "year": 2007,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:L8Ckcad2t8MC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-4JMBOYKVnBMC",
+      "title": "树型网格环境 TGrid 的模型及算法",
+      "authors": "林伟伟， 齐德昱",
+      "venue": "华南理工大学学报: 自然科学版 35 (1), 89-93 , 2007",
+      "year": 2007,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:4JMBOYKVnBMC",
+      "topics": [],
+      "alternate_title": "Models and algorithms of tree-based grid environment"
+    },
+    {
+      "id": "scholar-3fE2CSJIrl8C",
+      "title": "Implementations of grid-based distributed parallel computing",
+      "authors": "W Lin, C Guo, D Qi, Y Chen, Z Zhili",
+      "venue": "First International Multi-Symposiums on Computer and Computational Sciences … , 2006",
+      "year": 2006,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:3fE2CSJIrl8C",
+      "topics": []
+    },
+    {
+      "id": "scholar-4DMP91E08xMC",
+      "title": "Research and implementation issues of FuseGrid",
+      "authors": "D Qi, W Lin",
+      "venue": "2006 International Conference on Machine Learning and Cybernetics, 1561-1565 , 2006",
+      "year": 2006,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:4DMP91E08xMC",
+      "topics": []
+    },
+    {
+      "id": "scholar-BqipwSGYUEgC",
+      "title": "TGrid 实现的关键算法",
+      "authors": "林伟伟， 齐德昱， 陈月红",
+      "venue": "计算机科学 33 (11), 45-48 , 2006",
+      "year": 2006,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:BqipwSGYUEgC",
+      "topics": []
+    },
+    {
+      "id": "scholar-Zph67rFs4hoC",
+      "title": "TGrid: A new grid environment",
+      "authors": "D Qi, W Lin",
+      "venue": "First International Multi-Symposiums on Computer and Computational Sciences … , 2006",
+      "year": 2006,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:Zph67rFs4hoC",
+      "topics": []
+    },
+    {
+      "id": "scholar-QIV2ME_5wuYC",
+      "title": "The research of scientific computing environment on scilab",
+      "authors": "Z Zhang, Z Wang, D Qi, W Lin, D Zhang, Y Li",
+      "venue": "Asia-Pacific Web Conference, 791-798 , 2006",
+      "year": 2006,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:QIV2ME_5wuYC",
+      "topics": []
+    },
+    {
+      "id": "scholar-maZDTaKrznsC",
+      "title": "一种新的网格环境模型——TGrid Model",
+      "authors": "齐德昱， 林伟伟",
+      "venue": "计算机科学 33 (12), 6-9 , 2006",
+      "year": 2006,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:maZDTaKrznsC",
+      "topics": []
+    },
+    {
+      "id": "scholar-4OULZ7Gr8RgC",
+      "title": "分布并行计算在网格环境下的一种新实现",
+      "authors": "王振宇， 林伟伟， 齐德昱",
+      "venue": "计算机应用研究 23 (1), 206-209 , 2006",
+      "year": 2006,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:4OULZ7Gr8RgC",
+      "topics": []
+    },
+    {
+      "id": "scholar-e5wmG9Sq2KIC",
+      "title": "基于网格的分布并行计算策略",
+      "authors": "林伟伟， 张志立， 齐德昱",
+      "venue": "计算机工程 32 (9), 104-106 , 2006",
+      "year": 2006,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:e5wmG9Sq2KIC",
+      "topics": []
+    },
+    {
+      "id": "scholar-HDshCWvjkbEC",
+      "title": "基于网格的分布式异构数据集成模型",
+      "authors": "林伟伟， 齐德昱， 李拥军",
+      "venue": "计算机工程 32 (24), 48-49 , 2006",
+      "year": 2006,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:HDshCWvjkbEC",
+      "topics": []
+    },
+    {
+      "id": "scholar-mB3voiENLucC",
+      "title": "树型网格计算环境下的独立任务调度",
+      "authors": "林伟伟， 齐德昱， 李拥军， 王振宇， 张志立",
+      "venue": "软件学报 17 (011), 2352-2361 , 2006",
+      "year": 2006,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:mB3voiENLucC",
+      "topics": [
+        "scheduling"
+      ]
+    },
+    {
+      "id": "scholar-IWHjjKOFINEC",
+      "title": "Design of a Uniform Interface Platform for Business and Operation Support System",
+      "authors": "ZY Wang, XY Peng, WW Lin",
+      "venue": "2005 International Conference on Machine Learning and Cybernetics 1, 372-377 , 2005",
+      "year": 2005,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:IWHjjKOFINEC",
+      "topics": []
+    },
+    {
+      "id": "scholar-lSLTfruPkqcC",
+      "title": "利用 Spaces 搭建网格计算框架",
+      "authors": "谢景明， 齐德昱， 林伟伟",
+      "venue": "微型机与应用 24 (11), 11-13 , 2005",
+      "year": 2005,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:lSLTfruPkqcC",
+      "topics": []
+    },
+    {
+      "id": "scholar-R3hNpaxXUhUC",
+      "title": "网格计算环境下分布并行计算的一种实现方法",
+      "authors": "林伟伟， 齐德昱， 王振宇",
+      "venue": "计算机工程与应用 41 (27), 32-34 , 2005",
+      "year": 2005,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:R3hNpaxXUhUC",
+      "topics": []
+    },
+    {
+      "id": "scholar-DkZNVXde3BIC",
+      "title": "ORACLE 数据库空闲碎片",
+      "authors": "段隆振， 林伟伟， 黄水源",
+      "venue": "南昌大学学报 (理科版) 28 (2), 201-204 , 2004",
+      "year": 2004,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:DkZNVXde3BIC",
+      "topics": []
+    },
+    {
+      "id": "scholar-SGW5VrABaM0C",
+      "title": "Oracle 数据库应用系统安全问题探讨",
+      "authors": "李向军， 林伟伟， 段隆振",
+      "venue": "南昌大学学报: 工科版 25 (4), 70-72 , 2003",
+      "year": 2003,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:SGW5VrABaM0C",
+      "topics": [],
+      "alternate_title": "Research of Oracle Database Application Security Problems"
+    },
+    {
+      "id": "scholar-HhcuHIWmDEUC",
+      "title": "A Flexible Data Structure for Heterogeneous Information Integration",
+      "authors": "XY WANG, DY QI, WW LIN, NQ ZHOU",
+      "venue": "",
+      "year": null,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:HhcuHIWmDEUC",
+      "topics": []
+    }
+  ]
+}

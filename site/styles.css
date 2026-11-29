@@ -77,93 +77,6 @@ img {
   min-width: 0;
   max-width: 904px;
 }
-.sidebar {
-  position: sticky;
-  top: 34px;
-  align-self: start;
-  font-size: 14px;
-  line-height: 1.55;
-}
-.lab-logo {
-  width: 146px;
-  height: 146px;
-  margin-bottom: 19px;
-}
-.lab-name {
-  font-size: 24px;
-  font-weight: 750;
-  letter-spacing: -.04em;
-  color: var(--text);
-  display: block;
-  line-height: 1.25;
-}
-.lab-name span {
-  font-size: 20px;
-  font-weight: 500;
-}
-.lab-chinese {
-  font-size: 14px;
-  font-weight: 600;
-  margin: 8px 0 12px;
-}
-.affiliation {
-  color: var(--muted);
-  margin-bottom: 10px;
-}
-.location {
-  color: var(--muted);
-  font-size: 13px;
-  margin-bottom: 21px;
-}
-.sidebar-lead {
-  display: flex;
-  gap: 10px;
-  align-items: center;
-  padding: 17px 0;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-}
-.sidebar-lead img {
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  object-fit: cover;
-  flex-shrink: 0;
-}
-.sidebar-lead a {
-  font-size: 14px;
-  font-weight: 650;
-}
-.sidebar-lead a span {
-  font-size: 12px;
-  font-weight: 400;
-  display: block;
-}
-.sidebar-lead p {
-  font-size: 12px;
-  color: var(--muted);
-  margin: 3px 0 0;
-  line-height: 1.5;
-}
-.site-nav {
-  padding: 13px 0 7px;
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-.site-nav a {
-  padding: 6px 12px;
-  margin-left: 0;
-  color: var(--muted);
-  font-size: 14px;
-  border-left: 2px solid transparent;
-}
-.site-nav a[aria-current=page] {
-  color: var(--accent);
-  border-color: var(--accent);
-  font-weight: 700;
-  background: var(--blue-soft);
-}
 .local-nav {
   display: flex;
   flex-wrap: wrap;
@@ -173,15 +86,6 @@ img {
 }
 .local-nav a {
   color: var(--muted);
-}
-.sidebar-links {
-  border-top: 1px solid var(--line);
-  padding-top: 15px;
-  display: flex;
-  flex-direction: column;
-  gap: 9px;
-  font-size: 13px;
-  font-weight: 550;
 }
 .side-note {
   padding: 17px 0 0;
@@ -607,10 +511,6 @@ footer>a:last-child {
     gap: 38px;
     width: calc(100% - 48px);
   }
-  .lab-logo {
-    width: 130px;
-    height: 130px;
-  }
   .research-row {
     grid-template-columns: 180px 1fr;
     gap: 15px;
@@ -642,37 +542,6 @@ footer>a:last-child {
     gap: 28px;
     width: calc(100% - 36px);
     padding-top: 28px;
-  }
-  .lab-logo {
-    width: 112px;
-    height: 112px;
-  }
-  .lab-name {
-    font-size: 21px;
-  }
-  .lab-name span {
-    font-size: 16px;
-  }
-  .lab-chinese {
-    font-size: 12px;
-  }
-  .sidebar {
-    top: 22px;
-    font-size: 13px;
-  }
-  .sidebar-lead {
-    gap: 8px;
-    align-items: start;
-  }
-  .sidebar-lead img {
-    width: 32px;
-    height: 32px;
-  }
-  .sidebar-lead p {
-    font-size: 12px;
-  }
-  .sidebar-links {
-    font-size: 12px;
   }
   .section-heading {
     flex-wrap: wrap;
@@ -755,77 +624,6 @@ footer>a:last-child {
     display: block;
     width: calc(100% - 36px);
     padding-top: 20px;
-  }
-  .sidebar {
-    position: static;
-    border-bottom: 1px solid var(--line);
-    padding-bottom: 14px;
-    margin-bottom: 24px;
-  }
-  .lab-identity {
-    display: flex;
-    gap: 16px;
-    align-items: center;
-  }
-  .lab-logo {
-    width: 87px;
-    height: 87px;
-    margin: 0;
-    flex-shrink: 0;
-  }
-  .lab-name {
-    font-size: 24px;
-  }
-  .lab-name span {
-    font-size: 19px;
-  }
-  .lab-chinese {
-    font-size: 13px;
-    margin: 4px 0 5px;
-  }
-  .affiliation {
-    font-size: 12px;
-    line-height: 1.5;
-    margin: 0;
-  }
-  .affiliation br {
-    display: none;
-  }
-  .location {
-    display: none;
-  }
-  .sidebar-lead {
-    display: none;
-  }
-  .site-nav {
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 3px 15px;
-    padding: 13px 0 0;
-  }
-  .site-nav a {
-    font-size: 13px;
-    padding: 5px 0;
-    margin: 0;
-    border: 0;
-    border-bottom: 2px solid transparent;
-  }
-  .site-nav a[aria-current=page] {
-    background: none;
-    border-bottom-color: var(--accent);
-  }
-  .sidebar-links {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 6px 16px;
-    border: 0;
-    padding-top: 9px;
-    font-size: 12px;
-    font-weight: 400;
-  }
-  .sidebar-links a:first-child,.sidebar-links a:last-child {
-    display: none;
   }
   .side-note,.local-nav {
     display: none;
@@ -1008,14 +806,6 @@ footer>a:last-child {
 }
 .member-group:target {
   scroll-margin-top: 20px;
-}
-@media (min-width:601px) {
-  .sidebar {
-    max-height: calc(100dvh - 62px);
-    overflow-y: auto;
-    scrollbar-width: thin;
-    padding-right: 8px;
-  }
 }
 @media (max-width:600px) {
   .topic-index>div {

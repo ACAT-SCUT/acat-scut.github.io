@@ -1,0 +1,132 @@
+[
+  {
+    "month": "2026-11",
+    "parts": [
+      {
+        "text": "林伟伟教授的论文在 "
+      },
+      {
+        "text": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=IWsha94AAAAJ"
+      },
+      {
+        "text": " 上累计被引超过 10,000 次。"
+      }
+    ]
+  },
+  {
+    "month": "2026-11",
+    "parts": [
+      {
+        "text": "SparseTSF",
+        "url": "publications.html?q=SparseTSF"
+      },
+      {
+        "text": " 和 "
+      },
+      {
+        "text": "SegRNN",
+        "url": "publications.html#paper-segrnn-2026"
+      },
+      {
+        "text": " 入选 ESI 高被引论文（Top 1%）。"
+      }
+    ]
+  },
+  {
+    "month": "2026-07",
+    "parts": [
+      {
+        "text": "Surgery",
+        "url": "publications.html#paper-surgery-2026"
+      },
+      {
+        "text": " 入选 ICML 2026 Spotlight，研究如何缓解大模型有害微调。"
+      }
+    ]
+  },
+  {
+    "month": "2026-04",
+    "parts": [
+      {
+        "text": "TEVP",
+        "url": "publications.html#paper-tevp-2024"
+      },
+      {
+        "text": " 获 FGCS Editor’s Choice。"
+      }
+    ]
+  },
+  {
+    "month": "2025-08",
+    "parts": [
+      {
+        "text": "SparseTSF 的期刊扩展版",
+        "url": "publications.html#paper-sparsetsf-2026"
+      },
+      {
+        "text": " 获 IEEE TPAMI 接收。"
+      }
+    ]
+  },
+  {
+    "month": "2025-05",
+    "parts": [
+      {
+        "text": "TQNet",
+        "url": "publications.html#paper-tqnet-2025"
+      },
+      {
+        "text": " 获 ICML 2025 录用，研究高效多元时间序列预测。"
+      }
+    ]
+  },
+  {
+    "month": "2024-10",
+    "parts": [
+      {
+        "text": "《集群算力能效的基准设计与优化方法》",
+        "url": "https://news.scut.edu.cn/2024/1017/c160a55989/page.htm"
+      },
+      {
+        "text": " 获中国国际大学生创新大赛（2024）全国总决赛产业命题赛道金奖。项目负责人钟浩城，第一指导教师林伟伟。"
+      }
+    ]
+  },
+  {
+    "month": "2024-09",
+    "parts": [
+      {
+        "text": "CycleNet",
+        "url": "publications.html#paper-cyclenet-2024"
+      },
+      {
+        "text": " 获 NeurIPS 2024 录用并入选 Spotlight。"
+      }
+    ]
+  },
+  {
+    "month": "2024-06",
+    "parts": [
+      {
+        "text": "SparseTSF",
+        "url": "publications.html#paper-sparsetsf-2024"
+      },
+      {
+        "text": " 获 ICML 2024 录用并入选 Oral。"
+      }
+    ]
+  },
+  {
+    "month": "2023-12",
+    "parts": [
+      {
+        "text": "《集群超算能效基准设计方法和基准选型方案》",
+        "url": "https://www.moe.gov.cn/srcsite/A08/s5672/202404/W020240429313052029606.pdf"
+      },
+      {
+        "text": " 获中国国际大学生创新大赛（2023）全国总决赛产业命题赛道金奖。项目负责人黄惠康，第一指导教师林伟伟。"
+      }
+    ]
+  }
+]
