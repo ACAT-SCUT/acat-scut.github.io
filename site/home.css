@@ -119,6 +119,11 @@
   }
 }
 
+.homepage-visit-count {
+  margin-inline-start: auto;
+  align-self: center;
+}
+
 .join-page #graduate-admissions {
   margin-top: 0;
   padding-top: 0;

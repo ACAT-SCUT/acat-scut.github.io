@@ -13,7 +13,7 @@
 <link rel="icon" href="assets/acat-logo.png">
 <link rel="stylesheet" href="styles.css?v=ba83d1d6ee">
 <link rel="stylesheet" href="pages.css?v=d1b7051040">
-<link rel="stylesheet" href="home.css?v=52e2e634e7">
+<link rel="stylesheet" href="home.css?v=0a40096fa5">
 <link rel="stylesheet" href="sidebar.css?v=d7eed27a1a">
 <link rel="stylesheet" href="layout.css?v=a8a45fa4ff">
 </head>
@@ -70,7 +70,7 @@
   <div class="section-heading"><h2 id="news-title">最新动态</h2></div>
   <ul class="news-list">
 <li><time datetime="2026-11">2026.11</time><p>林伟伟教授的论文在 <a href="https://scholar.google.com/citations?user=IWsha94AAAAJ">Google Scholar</a> 上累计被引超过 10,000 次。</p></li>
-<li><time datetime="2026-11">2026.11</time><p><a href="publications.html?q=SparseTSF">SparseTSF</a> 和 <a href="publications.html#paper-segrnn-2026">SegRNN</a> 入选 ESI 高被引论文（Top 1%）。</p></li>
+<li><time datetime="2026-09">2026.09</time><p><a href="publications.html?q=SparseTSF">SparseTSF</a> 和 <a href="publications.html#paper-segrnn-2026">SegRNN</a> 入选 ESI 高被引论文（Top 1%）。</p></li>
 <li><time datetime="2026-07">2026.07</time><p><a href="publications.html#paper-surgery-2026">Surgery</a> 入选 ICML 2026 Spotlight，研究如何缓解大模型有害微调。</p></li>
 <li><time datetime="2026-04">2026.04</time><p><a href="publications.html#paper-tevp-2024">TEVP</a> 获 FGCS Editor’s Choice。</p></li>
 <li><time datetime="2025-08">2025.08</time><p><a href="publications.html#paper-sparsetsf-2026">SparseTSF 的期刊扩展版</a> 获 IEEE TPAMI 接收。</p></li>
@@ -117,8 +117,21 @@
   <p><a href="mailto:linww@scut.edu.cn">linww@scut.edu.cn</a><br>华南理工大学大学城校区 · 计算机学院 B3 栋 336</p>
 </section>
 </main>
-<footer><span>© 2026 ACAT @ SCUT</span></footer>
+<footer>
+  <span>© 2026 ACAT @ SCUT</span>
+  <img id="homepage-visit-count" class="homepage-visit-count" alt="首页累计访问次数" height="20" referrerpolicy="no-referrer" hidden>
+</footer>
 </div>
 </div>
+<script>
+  if (location.origin === 'https://acat-scut.github.io') {
+    const counter = document.getElementById('homepage-visit-count');
+    counter.addEventListener('load', () => {
+      counter.hidden = false;
+    }, { once: true });
+    counter.src = 'https://hits.sh/acat-scut.github.io/index.html.svg?style=flat-square&label='
+      + encodeURIComponent('累计访问') + '&labelColor=59616a&color=0f3d75';
+  }
+</script>
 </body>
 </html>
