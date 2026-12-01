@@ -29,7 +29,7 @@
 | 团队成员 | [site/people.html](site/people.html)。院系、导师资料及在校、往届名录在此维护。每个入学年级内按博士、硕士分行，有成员的类别才展示。毕业后移到往届相同年级和类别。 |
 | 加入与联系 | [site/join.html](site/join.html)。维护招生与应聘信息，核对学院公告和首页联系入口。 |
 | 侧边栏与公众号 | 侧边栏在各个 `site/*.html` 中。改导师入口、公众号名称或二维码时，搜索对应文案或文件名逐页更新，包含 404 页面。二维码位于 [site/assets/abc-wechat-qrcode.png](site/assets/abc-wechat-qrcode.png)。 |
-| 首页访问计数 | [site/index.html](site/index.html) 的页脚接入 Hits.sh。正式域名加载首页时累计，统一使用同一计数地址，故改样式时保留计数地址的路径。 |
+| 累计访问 | [site/site-visit-counter.js](site/site-visit-counter.js) 为正式站的各内容页加载同一个 Hits.sh 计数。新增页面时沿用 `<footer>` 并引入该脚本，保留现有服务地址的路径以沿用历史累计值。 |
 
 首页 `NEWS` 和 `RESEARCH` 标记内的片段，以及 [研究方向页](site/research.html) 和 [论文成果页](site/publications.html) 的 `<main>` 正文由 [scripts/build_catalog.py](scripts/build_catalog.py) 生成。更新这些内容时先改源数据，再运行生成脚本。页面外层的侧边栏和页脚可直接编辑。
 

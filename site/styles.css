@@ -501,6 +501,10 @@ footer {
   color: var(--muted);
   font-size: 12px;
 }
+.site-visit-count {
+  margin-inline-start: auto;
+  align-self: center;
+}
 footer>a:last-child {
   margin-left: auto;
   color: var(--muted);
