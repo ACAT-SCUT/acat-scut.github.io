@@ -5,13 +5,13 @@
 ## 团队与成员
 
 - 首页团队规模、经费、项目、论文、专利及奖项数字采用团队概况与导师介绍 PPT 的口径。项目、经费和论文数量对应材料中的近五年范围。更新数字时须与团队确认统计区间，团队统计与导师个人统计分别维护。
-- 五个方向和课题依据林伟伟教授的「主要研究课题与方向」PPT。算电协同技术与平台研究标为预研，后续以实际进展更新。可对照[学院博士后导师介绍](https://www2.scut.edu.cn/cs/2026/0411/c39840a624209/page.htm)。
+- 五个方向和课题依据林伟伟教授的「主要研究课题与方向」PPT 及 2026 年 12 月 1 日的团队网站审阅意见。算电协同技术与平台研究标为预研，后续以实际进展更新。可对照[学院博士后导师介绍](https://www2.scut.edu.cn/cs/2026/0411/c39840a624209/page.htm)。
 - 导师履历、项目与联系信息参考[学院主页](https://www2.scut.edu.cn/cs/2017/0629/c22284a328098/page.htm)和[学者网主页](https://www.scholat.com/linweiwei)。
-- 成员分类与入学年级沿用 2026 年 11 月团队评审稿。9 位往届成员的去向来自团队提供的毕业生介绍。换届时核对身份和去向，再调整名单。
+- 成员分类与入学年级沿用 2026 年 11 月团队评审稿。9 位往届成员的去向来自团队提供的毕业生介绍。博士和硕士按在团队就读阶段归类。学位类别主要沿用[团队评审名录](https://github.com/ACAT-SCUT/acat-preview/blob/main/people.html)，李董东的博士类别见[论文作者简介](https://crad.ict.ac.cn/cn/article/pdf/preview/10.7544/issn1000-1239.202220148.pdf#page=30)，吴文泰的硕士阶段见[暨南大学教师主页](https://faculty.jnu.edu.cn/xxkxjsxy/wwt/list.htm)。换届时核对身份和去向，再调整名单。
 
 ## 论文目录
 
-- [林伟伟教授的 Google Scholar 档案](https://scholar.google.com/citations?user=IWsha94AAAAJ&hl=en)于 2026-11-29 逐页取得 342 条公开记录。当前目录为 283 条。处理时合并已识别的译名重复及部分预印本，留出专著、更正和归属存疑条目，并补入可核实的漏收成果。
+- [林伟伟教授的 Google Scholar 档案](https://scholar.google.com/citations?user=IWsha94AAAAJ&hl=en)于 2026-11-29 逐页取得 342 条公开记录。当前目录为 284 条。处理时合并已识别的译名重复及部分预印本，留出专著、更正和归属存疑条目，并补入可核实的漏收成果。
 - [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/)可按 ORCID `0000-0001-6876-1795` 校对书目。匹配题名时同时检查作者和出处。已核实卷期的记录优先采用正式年份，已在线公开但编入未来卷期的记录标注卷期年份。
 - 下次核对同名条目时，优先看原文署名与机构。2017 年保险大数据随机森林的同题记录分别来自期刊及会议目录，会议记录待核对 DOI 和版本关系。历史条目可能保留 Scholar 作者缩写或缺少年份。
 - SparseTSF 的[会议版](https://proceedings.mlr.press/v235/lin24n.html)与[期刊扩展版](https://doi.org/10.1109/TPAMI.2025.3602445)分开保留。Surgery 使用 [ICML 正式论文集](https://proceedings.mlr.press/v306/liu26cf.html)。

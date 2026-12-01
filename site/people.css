@@ -43,6 +43,25 @@
   font-variant-numeric: tabular-nums;
 }
 
+.roster-degrees {
+  display: grid;
+  gap: 4px;
+}
+
+.roster-degree {
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr);
+  align-items: start;
+  gap: 8px;
+}
+
+.roster-degree h5 {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: .875rem;
+  font-weight: 600;
+}
+
 #former .roster-names {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr));
 }

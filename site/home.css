@@ -46,6 +46,17 @@
   line-height: 1.65;
 }
 
+.home-page .research-row .research-projects {
+  margin-top: 4px;
+  font-size: .875rem;
+}
+
+.home-page .research-projects strong {
+  color: var(--text);
+  font-weight: 650;
+  margin-inline-end: .25em;
+}
+
 .home-page .research-row h3 a {
   color: var(--text);
   text-decoration: underline;

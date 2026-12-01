@@ -1,4 +1,4 @@
-"""Render the publication archive and research page from the checked-in data."""
+"""Render homepage sections, research directions, and the publication archive."""
 
 from collections import defaultdict
 from datetime import date
@@ -150,23 +150,43 @@ def render_publications(catalog, directions):
 </div>'''
 
 
+def render_project(project):
+    title = text(project["name"])
+    if project.get("anchor"):
+        title = link(f'projects.html#{project["anchor"]}', project["name"])
+    note = project.get("note")
+    if note:
+        title += f'<span class="research-project-note">{text(note)}</span>'
+    return title
+
+
+def render_home_research(directions):
+    rows = []
+    for direction in directions:
+        heading = link(f'research.html#{direction["id"]}', direction["title"])
+        projects = "、".join(render_project(project) for project in direction["projects"])
+        rows.append(f'''    <div class="research-row">
+      <h3>{heading}</h3>
+      <div>
+        <p>{text(direction["summary"])}</p>
+        <p class="research-projects"><strong>相关课题</strong> {projects}</p>
+      </div>
+    </div>''')
+    return f'''<section class="section" id="research" aria-labelledby="research-title">
+  <div class="section-heading"><h2 id="research-title">研究方向</h2></div>
+  <div class="research-overview">
+{chr(10).join(rows)}
+  </div>
+</section>'''
+
+
 def render_research(directions, papers):
     by_id = {p["id"]: p for p in papers}
     navigation = " ".join(link(f'#{d["id"]}', d["short"]) for d in directions)
     sections = []
     for direction in directions:
         key = direction["id"]
-        topics = "\n".join(
-            f'<li><strong>{text(t["title"])}。</strong>{text(t["text"])}</li>'
-            for t in direction["topics"]
-        )
-        projects = []
-        for project in direction.get("projects", []):
-            title = text(project["name"])
-            if project.get("anchor"):
-                title = link(f'projects.html#{project["anchor"]}', project["name"])
-            note = f'<span class="research-project-note">（{text(project["note"])}）</span>' if project.get("note") else ""
-            projects.append(f'<li>{title}{note}</li>')
+        projects = [f'<li>{render_project(project)}</li>' for project in direction["projects"]]
         projects_html = (
             f'<div class="research-evidence"><h3>相关课题</h3><ul>{"".join(projects)}</ul></div>'
             if projects else ""
@@ -179,7 +199,6 @@ def render_research(directions, papers):
         sections.append(f'''<section class="section research-area" id="{key}">
   <div class="section-heading"><h2>{text(direction["title"])}</h2></div>
   <p>{text(direction["summary"])}</p>
-  <ul class="research-topics">{topics}</ul>
   {projects_html}
   <div class="research-evidence">
     <h3>代表论文</h3>
@@ -230,17 +249,17 @@ def render_news(items):
 </section>'''
 
 
-def update_home_news(items):
+def update_home_section(section, fragment):
     home = SITE / "index.html"
     html = home.read_text(encoding="utf-8")
     html, count = re.subn(
-        r"(<!-- NEWS:BEGIN -->).*?(<!-- NEWS:END -->)",
-        lambda match: f"{match[1]}\n{render_news(items)}\n{match[2]}",
+        rf"(<!-- {section}:BEGIN -->).*?(<!-- {section}:END -->)",
+        lambda match: f"{match[1]}\n{fragment}\n{match[2]}",
         html,
         flags=re.S,
     )
     if count != 1:
-        raise ValueError("index.html: expected one news section marker")
+        raise ValueError(f"index.html: expected one {section} section marker")
     home.write_text(html, encoding="utf-8")
 
 
@@ -255,7 +274,8 @@ def version_asset(page, asset):
 def main():
     directions = load("research.json")
     catalog = load("publications.json")
-    update_home_news(load("news.json"))
+    update_home_section("NEWS", render_news(load("news.json")))
+    update_home_section("RESEARCH", render_home_research(directions))
     render_page("publications.html", render_publications(catalog, directions))
     render_page("research.html", render_research(directions, catalog["records"]))
     for page, assets in {
