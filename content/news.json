@@ -1,5 +1,17 @@
 [
   {
+    "month": "2026-12",
+    "parts": [
+      {
+        "text": "GAS-MARL",
+        "url": "publications.html#scholar-qmtmRrLr0tkC"
+      },
+      {
+        "text": " 入选 Future Generation Computer Systems（FGCS）2026 年秋季 Editor’s Choice Paper。论文研究高性能计算集群的节能作业调度。"
+      }
+    ]
+  },
+  {
     "month": "2026-11",
     "parts": [
       {
