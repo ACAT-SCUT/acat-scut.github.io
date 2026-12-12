@@ -10,6 +10,17 @@
   },
   "records": [
     {
+      "id": "paper-personalized-safety-2027",
+      "title": "Benchmarking and Improving Dynamic Personalized Safety Calibration from Evolving Conversation Histories",
+      "authors": "Xiangxi Xiao, Duanyang Du, Wenxuan Shen, Guozhi Liu, Jiayue Dai, Huiling Zhu, Zhuangxin Lin, Weiwei Lin",
+      "venue": "AAAI",
+      "year": 2027,
+      "topics": [
+        "llm"
+      ],
+      "publication_detail": "已录用 · 肖湘玺、都端阳为共同第一作者"
+    },
+    {
       "id": "paper-interfacerca-2026",
       "title": "InterfaceRCA: fault root cause analysis of microservice system based on interface multimodal data",
       "authors": "Yongxiang Wang, Zhengyang Hu, Huikang Huang, Weiwei Lin, Keqin Li",

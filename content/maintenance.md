@@ -11,7 +11,7 @@
 
 ## 论文目录
 
-- [林伟伟教授的 Google Scholar 档案](https://scholar.google.com/citations?user=IWsha94AAAAJ&hl=en)于 2026-11-29 逐页取得 342 条公开记录。当前目录为 284 条。处理时合并已识别的译名重复及部分预印本，留出专著、更正和归属存疑条目，并补入可核实的漏收成果。
+- [林伟伟教授的 Google Scholar 档案](https://scholar.google.com/citations?user=IWsha94AAAAJ&hl=en)于 2026-11-29 逐页取得 342 条公开记录。该次整理收录 284 条。处理时合并已识别的译名重复及部分预印本，留出专著、更正和归属存疑条目，并补入可核实的漏收成果。
 - [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/)可按 ORCID `0000-0001-6876-1795` 校对书目。匹配题名时同时检查作者和出处。已核实卷期的记录优先采用正式年份，已在线公开但编入未来卷期的记录标注卷期年份。
 - 下次核对同名条目时，优先看原文署名与机构。2017 年保险大数据随机森林的同题记录分别来自期刊及会议目录，会议记录待核对 DOI 和版本关系。历史条目可能保留 Scholar 作者缩写或缺少年份。
 - SparseTSF 的[会议版](https://proceedings.mlr.press/v235/lin24n.html)与[期刊扩展版](https://doi.org/10.1109/TPAMI.2025.3602445)分开保留。Surgery 使用 [ICML 正式论文集](https://proceedings.mlr.press/v306/liu26cf.html)。
@@ -39,3 +39,5 @@
 | `cyclenet-overview.png` | [CycleNet 团队官方仓库方法图](https://github.com/ACAT-SCUT/CycleNet/blob/main/Figures/Figure2.png) |
 
 论文入口图标使用 Lucide，许可见 [lucide-LICENSE.txt](../site/assets/lucide-LICENSE.txt)。
+
+- 2026-12-12 根据林老师提供的消息补录吴海杰项目获资助、肖湘玺与都端阳论文获 AAAI 2027 录用两条动态。论文按会议年份列入 2027 年，待刊出后补正式链接。此次未重新同步 Scholar。

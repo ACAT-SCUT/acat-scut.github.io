@@ -27,15 +27,6 @@ h1 {font-weight:720;letter-spacing:.025em}
  z-index:-1
 }
 .home-page .english-name {font:20px/1.45 Georgia,serif;color:#456585;margin:0 0 16px}
-.numbers,.metrics {display:flex;align-items:center}
-.numbers {padding:13px 0;margin:17px 0;border-block:1px solid var(--line);color:var(--muted);font-size:14px}
-.numbers>span {padding-right:4%;letter-spacing:.08em}
-.metrics {flex:1;margin:0}
-.metrics div {display:flex;flex-direction:column-reverse;flex:1;padding-left:6%;border-left:1px solid var(--line)}
-.metrics dd {margin:0;font:600 29px/1.18 Georgia,serif;color:#144f82}
-.metrics small {font:500 13px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;margin-left:5px}
-.metrics dt {margin-top:4px;font-size:13px}
-.metrics a {color:inherit}
 summary {cursor:pointer;color:var(--accent);font-weight:550;font-size:14px;width:fit-content}
 .profile p {margin:8px 0}
 .section-heading h2,.roster-group h3 {letter-spacing:.035em}
@@ -88,16 +79,9 @@ summary {cursor:pointer;color:var(--accent);font-weight:550;font-size:14px;width
  .about:before {width:30%}
  .direction-body {display:block}
  .scheme img {max-width:272px;margin:12px auto}
- .metrics div {padding-left:3%}
- .numbers>span {padding-right:2%}
 }
 @media(max-width:850px){
  .about:before {display:none}
- .metrics dd {font-size:23px}
- .metrics dt,.metrics small {font-size:12px}
- .numbers {display:block;padding-top:8px}
- .numbers>span {display:block;margin-bottom:6px;font-size:12px}
- .metrics div:first-child {padding:0;border:none}
  .catalog-tools {gap:8px}
  .catalog-tools label:first-child {flex-basis:100%}
  .catalog-tools input {width:100%}
@@ -125,14 +109,10 @@ summary {cursor:pointer;color:var(--accent);font-weight:550;font-size:14px;width
  .catalog-filters button {font-size:13px;padding:5px 4px}
  .catalog-tools input,.catalog-tools select {font-size:16px}
  .catalog-title {font-size:16px}
- .metrics div {flex:auto}
- .metrics small {margin-left:2px}
- .metrics dd {font-size:21px}
- .metrics dt {font-size:11px}
  .catalog-record {padding-block:13px}
  .jump,.research-index {gap:6px 14px;font-size:14px}
 }
-.metrics dd,.catalog-year h2 {font-family:"Helvetica Neue",Arial,sans-serif;font-variant-numeric:lining-nums tabular-nums}
+.catalog-year h2 {font-family:"Helvetica Neue",Arial,sans-serif;font-variant-numeric:lining-nums tabular-nums}
 .research-evidence .works {list-style:none;padding:0;margin:7px 0}
 .works li {display:grid;grid-template-columns:minmax(190px,30%) 1fr;gap:12px;border-top:1px solid var(--line-soft);padding:7px 0;margin:0;line-height:1.6}
 .works li span {display:inline-block;margin-left:3px}

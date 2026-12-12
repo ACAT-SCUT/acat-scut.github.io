@@ -3,6 +3,36 @@
     "month": "2026-12",
     "parts": [
       {
+        "text": "热烈祝贺 2025 级博士生"
+      },
+      {
+        "text": "吴海杰",
+        "url": "people.html#member-m019"
+      },
+      {
+        "text": "的研究项目“面向算力网的资源碎片整合策略与协同调度研究”获国家自然科学基金资助！"
+      }
+    ]
+  },
+  {
+    "month": "2026-12",
+    "parts": [
+      {
+        "text": "热烈祝贺本科生肖湘玺、都端阳以共同第一作者身份撰写的"
+      },
+      {
+        "text": "动态个性化安全校准论文",
+        "url": "publications.html#paper-personalized-safety-2027"
+      },
+      {
+        "text": "被人工智能顶会 AAAI 2027 录用！"
+      }
+    ]
+  },
+  {
+    "month": "2026-12",
+    "parts": [
+      {
         "text": "GAS-MARL",
         "url": "publications.html#scholar-qmtmRrLr0tkC"
       },
