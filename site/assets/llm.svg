@@ -1,1 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 160" width="300" height="160"><g fill="none" stroke="#4072a4" stroke-linejoin="round" stroke-linecap="round"><text x="43" y="140" text-anchor="middle" fill="#274868" font-size="12" font-family="Arial, PingFang SC, sans-serif" stroke="none">行业数据</text><text x="144" y="140" text-anchor="middle" fill="#274868" font-size="12" font-family="Arial, PingFang SC, sans-serif" stroke="none">模型微调</text><text x="250" y="140" text-anchor="middle" fill="#274868" font-size="12" font-family="Arial, PingFang SC, sans-serif" stroke="none">智能体</text><rect x="17" y="40" width="43" height="54" rx="2" fill="#e3eff9"/><path d="M36 68h25" stroke="#467fb0" stroke-width="1.3" fill="none"/><rect x="22" y="46" width="43" height="54" rx="2" fill="#e3eff9"/><path d="M36 78h25" stroke="#467fb0" stroke-width="1.3" fill="none"/><rect x="27" y="52" width="43" height="54" rx="2" fill="#e3eff9"/><path d="M36 88h25" stroke="#467fb0" stroke-width="1.3" fill="none"/><path d="M112 52.0L144 32" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M112 52.0L144 52" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M112 52.0L144 72" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M112 52.0L144 92" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M112 52.0L144 112" stroke="#accde6" stroke-width="0.85" fill="none"/><circle cx="112" cy="52.0" r="5" fill="#19548b" stroke="white"/><path d="M112 72.0L144 32" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M112 72.0L144 52" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M112 72.0L144 72" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M112 72.0L144 92" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M112 72.0L144 112" stroke="#accde6" stroke-width="0.85" fill="none"/><circle cx="112" cy="72.0" r="5" fill="#19548b" stroke="white"/><path d="M112 92.0L144 32" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M112 92.0L144 52" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M112 92.0L144 72" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M112 92.0L144 92" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M112 92.0L144 112" stroke="#accde6" stroke-width="0.85" fill="none"/><circle cx="112" cy="92.0" r="5" fill="#19548b" stroke="white"/><path d="M144 32.0L176 52" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M144 32.0L176 72" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M144 32.0L176 92" stroke="#accde6" stroke-width="0.85" fill="none"/><circle cx="144" cy="32.0" r="5" fill="#158f90" stroke="white"/><path d="M144 52.0L176 52" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M144 52.0L176 72" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M144 52.0L176 92" stroke="#accde6" stroke-width="0.85" fill="none"/><circle cx="144" cy="52.0" r="5" fill="#158f90" stroke="white"/><path d="M144 72.0L176 52" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M144 72.0L176 72" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M144 72.0L176 92" stroke="#accde6" stroke-width="0.85" fill="none"/><circle cx="144" cy="72.0" r="5" fill="#158f90" stroke="white"/><path d="M144 92.0L176 52" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M144 92.0L176 72" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M144 92.0L176 92" stroke="#accde6" stroke-width="0.85" fill="none"/><circle cx="144" cy="92.0" r="5" fill="#158f90" stroke="white"/><path d="M144 112.0L176 52" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M144 112.0L176 72" stroke="#accde6" stroke-width="0.85" fill="none"/><path d="M144 112.0L176 92" stroke="#accde6" stroke-width="0.85" fill="none"/><circle cx="144" cy="112.0" r="5" fill="#158f90" stroke="white"/><circle cx="176" cy="52.0" r="5" fill="#19548b" stroke="white"/><circle cx="176" cy="72.0" r="5" fill="#19548b" stroke="white"/><circle cx="176" cy="92.0" r="5" fill="#19548b" stroke="white"/><path d="M79 72h20l-5 -4m5 4l-5 4" stroke="#19548b" stroke-width="1.3" fill="none"/><path d="M189 72h20l-5 -4m5 4l-5 4" stroke="#19548b" stroke-width="1.3" fill="none"/><rect x="224" y="22" width="52" height="27" rx="2" fill="#e3eff9"/><text x="250" y="40" text-anchor="middle" fill="#274868" font-size="12" font-family="Arial, PingFang SC, sans-serif" stroke="none">治理</text><rect x="224" y="58" width="52" height="27" rx="2" fill="#e3eff9"/><text x="250" y="76" text-anchor="middle" fill="#274868" font-size="12" font-family="Arial, PingFang SC, sans-serif" stroke="none">检测</text><rect x="224" y="94" width="52" height="27" rx="2" fill="#e3eff9"/><text x="250" y="112" text-anchor="middle" fill="#274868" font-size="12" font-family="Arial, PingFang SC, sans-serif" stroke="none">问答</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 500 230">
+<title>Surgery 抑制正向偏移的机制示意，圆点代表注意力头</title>
+<rect width="500" height="230" fill="#f6f9fc"/>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" text-anchor="middle" stroke-linecap="round" stroke-linejoin="round">
+<text x="250" y="26" font-size="16" font-weight="650" fill="#163958">按 Sink Divergence 的正负区分注意力头</text>
+<path d="M35 150h200" fill="none" stroke="#b6cada" stroke-width="1.4" stroke-dasharray="none"/>
+<path d="M135 45V157" fill="none" stroke="#536d81" stroke-width="1.2" stroke-dasharray="3 4"/>
+<path d="M55 147v6" fill="none" stroke="#536d81" stroke-width="1.4" stroke-dasharray="none"/>
+<path d="M95 147v6" fill="none" stroke="#536d81" stroke-width="1.4" stroke-dasharray="none"/>
+<path d="M135 147v6" fill="none" stroke="#536d81" stroke-width="1.4" stroke-dasharray="none"/>
+<path d="M175 147v6" fill="none" stroke="#536d81" stroke-width="1.4" stroke-dasharray="none"/>
+<path d="M215 147v6" fill="none" stroke="#536d81" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="49" y="170" font-size="14" font-weight="500" fill="#00847f">负</text>
+<text x="135" y="170" font-size="14" font-weight="500" fill="#536d81">0</text>
+<text x="221" y="170" font-size="14" font-weight="500" fill="#bc5426">正</text>
+<path d="M265 150h200" fill="none" stroke="#b6cada" stroke-width="1.4" stroke-dasharray="none"/>
+<path d="M365 45V157" fill="none" stroke="#536d81" stroke-width="1.2" stroke-dasharray="3 4"/>
+<path d="M285 147v6" fill="none" stroke="#536d81" stroke-width="1.4" stroke-dasharray="none"/>
+<path d="M325 147v6" fill="none" stroke="#536d81" stroke-width="1.4" stroke-dasharray="none"/>
+<path d="M365 147v6" fill="none" stroke="#536d81" stroke-width="1.4" stroke-dasharray="none"/>
+<path d="M405 147v6" fill="none" stroke="#536d81" stroke-width="1.4" stroke-dasharray="none"/>
+<path d="M445 147v6" fill="none" stroke="#536d81" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="279" y="170" font-size="14" font-weight="500" fill="#00847f">负</text>
+<text x="365" y="170" font-size="14" font-weight="500" fill="#536d81">0</text>
+<text x="451" y="170" font-size="14" font-weight="500" fill="#bc5426">正</text>
+<circle cx="45" cy="139" r="6.5" fill="#00847f"/>
+<circle cx="65" cy="139" r="6.5" fill="#00847f"/>
+<circle cx="65" cy="123" r="6.5" fill="#00847f"/>
+<circle cx="65" cy="107" r="6.5" fill="#00847f"/>
+<circle cx="85" cy="139" r="6.5" fill="#00847f"/>
+<circle cx="85" cy="123" r="6.5" fill="#00847f"/>
+<circle cx="85" cy="107" r="6.5" fill="#00847f"/>
+<circle cx="85" cy="91" r="6.5" fill="#00847f"/>
+<circle cx="105" cy="139" r="6.5" fill="#00847f"/>
+<circle cx="105" cy="123" r="6.5" fill="#00847f"/>
+<circle cx="105" cy="107" r="6.5" fill="#00847f"/>
+<circle cx="125" cy="139" r="6.5" fill="#00847f"/>
+<circle cx="145" cy="139" r="6.5" fill="#bc5426"/>
+<circle cx="145" cy="123" r="6.5" fill="#bc5426"/>
+<circle cx="165" cy="139" r="6.5" fill="#bc5426"/>
+<circle cx="165" cy="123" r="6.5" fill="#bc5426"/>
+<circle cx="165" cy="107" r="6.5" fill="#bc5426"/>
+<circle cx="165" cy="91" r="6.5" fill="#bc5426"/>
+<circle cx="185" cy="139" r="6.5" fill="#bc5426"/>
+<circle cx="185" cy="123" r="6.5" fill="#bc5426"/>
+<circle cx="185" cy="107" r="6.5" fill="#bc5426"/>
+<circle cx="185" cy="91" r="6.5" fill="#bc5426"/>
+<circle cx="185" cy="75" r="6.5" fill="#bc5426"/>
+<circle cx="205" cy="139" r="6.5" fill="#bc5426"/>
+<circle cx="205" cy="123" r="6.5" fill="#bc5426"/>
+<circle cx="205" cy="107" r="6.5" fill="#bc5426"/>
+<circle cx="225" cy="139" r="6.5" fill="#bc5426"/>
+<circle cx="275" cy="139" r="6.5" fill="#00847f"/>
+<circle cx="275" cy="123" r="6.5" fill="#00847f"/>
+<circle cx="295" cy="139" r="6.5" fill="#00847f"/>
+<circle cx="295" cy="123" r="6.5" fill="#00847f"/>
+<circle cx="295" cy="107" r="6.5" fill="#00847f"/>
+<circle cx="295" cy="91" r="6.5" fill="#00847f"/>
+<circle cx="315" cy="139" r="6.5" fill="#00847f"/>
+<circle cx="315" cy="123" r="6.5" fill="#00847f"/>
+<circle cx="315" cy="107" r="6.5" fill="#00847f"/>
+<circle cx="315" cy="91" r="6.5" fill="#00847f"/>
+<circle cx="315" cy="75" r="6.5" fill="#00847f"/>
+<circle cx="315" cy="59" r="6.5" fill="#00847f"/>
+<circle cx="335" cy="139" r="6.5" fill="#00847f"/>
+<circle cx="335" cy="123" r="6.5" fill="#00847f"/>
+<circle cx="335" cy="107" r="6.5" fill="#00847f"/>
+<circle cx="335" cy="91" r="6.5" fill="#00847f"/>
+<circle cx="335" cy="75" r="6.5" fill="#00847f"/>
+<circle cx="335" cy="59" r="6.5" fill="#00847f"/>
+<circle cx="355" cy="139" r="6.5" fill="#00847f"/>
+<circle cx="355" cy="123" r="6.5" fill="#00847f"/>
+<circle cx="355" cy="107" r="6.5" fill="#00847f"/>
+<circle cx="355" cy="91" r="6.5" fill="#00847f"/>
+<circle cx="375" cy="139" r="6.5" fill="#bc5426"/>
+<circle cx="375" cy="123" r="6.5" fill="#bc5426"/>
+<circle cx="395" cy="139" r="6.5" fill="#bc5426"/>
+<circle cx="415" cy="139" r="6.5" fill="#bc5426"/>
+<circle cx="435" cy="139" r="6.5" fill="#bc5426"/>
+<path d="M439 46L383 46" fill="none" stroke="#00847f" stroke-width="1.7" stroke-dasharray="none"/>
+<path transform="translate(383 46) rotate(180.0)" d="M0 0L-8 -4V4Z" fill="#00847f"/>
+<text x="135" y="204" font-size="16" font-weight="650" fill="#163958">有害微调</text>
+<text x="365" y="204" font-size="16" font-weight="650" fill="#163958">加入 Surgery 正则项</text></g></svg>

@@ -196,6 +196,7 @@ def render_home_research(directions):
 
 def render_research(directions, papers):
     by_id = {p["id"]: p for p in papers}
+    diagrams = load("diagrams.json")
     navigation = " ".join(link(f'#{d["id"]}', d["short"]) for d in directions)
     sections = []
     for direction in directions:
@@ -212,11 +213,19 @@ def render_research(directions, papers):
             name = link(f"publications.html#{paper_id}", paper.get("short") or paper["title"])
             summary = text(paper.get("summary", ""))
             featured.append(f'<li><div>{name} <span>{text(venue)}</span></div><div>{summary}</div></li>')
+        diagram = diagrams[key]
+        record = by_id[diagram["paper"]]
+        asset = f"assets/{key}.svg"
+        src = f"{asset}?v={sha256((SITE / asset).read_bytes()).hexdigest()[:10]}"
+        citation = link("publications.html#" + record["id"], diagram["label"])
         sections.append(f'''<section class="section research-area" id="{key}">
   <div class="section-heading"><h2>{text(direction["title"])}</h2></div>
   <div class="direction-body"><div><p>{text(direction["summary"])}</p>
   {projects_html}</div>
-  <a class="scheme" href="assets/{key}.svg"><img src="assets/{key}.svg" alt="{text(direction["title"])}研究示意图" width="300" height="160"></a></div>
+  <figure class="study">
+    <a class="enlarge" href="{src}" aria-label="放大查看 {text(diagram["label"])} 方法示意图"><img src="{src}" alt="{text(diagram["alt"])}" width="500" height="230"></a>
+    <figcaption>{citation}<span>{text(diagram["caption"])}</span></figcaption>
+  </figure></div>
   <div class="research-evidence">
     <h3>代表论文</h3>
     <ul class="works">{"".join(featured)}</ul>
@@ -297,7 +306,7 @@ def main():
     render_page("research.html", render_research(directions, catalog["records"]))
     for page, assets in {
         "publications.html": ("publication-layout.css", "publication-navigation.js"),
-        "research.html": ("publication-layout.css",),
+        "research.html": ("publication-layout.css", "studies.css", "studies.js"),
         "index.html": ("home.css",),
         "join.html": ("home.css",),
     }.items():

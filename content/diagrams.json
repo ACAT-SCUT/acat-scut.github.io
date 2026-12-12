@@ -1,0 +1,32 @@
+{
+  "power": {
+    "paper": "paper-tevp-2024",
+    "label": "TEVP · FGCS 2024",
+    "caption": "计算与制冷联合优化",
+    "alt": "虚拟机放置改变机架的热分布，进而影响制冷能耗。"
+  },
+  "scheduling": {
+    "paper": "paper-concord-2026",
+    "label": "Concord · FGCS 2026",
+    "caption": "GPU 作业共享示例",
+    "alt": "评估作业间的干扰后，单卡作业 B 和 C 分别与多卡作业 A 共享部分 GPU。"
+  },
+  "llm": {
+    "paper": "paper-surgery-2026",
+    "label": "Surgery · ICML 2026 Spotlight",
+    "caption": "注意力头分布示意",
+    "alt": "Surgery 通过正则项引导注意力头向负 Sink Divergence 组移动。"
+  },
+  "ts": {
+    "paper": "paper-sparsetsf-2024",
+    "label": "SparseTSF · ICML 2024 Oral",
+    "caption": "跨周期稀疏预测",
+    "alt": "提取各周期相同位置的观测值，分别预测未来周期对应位置的值。"
+  },
+  "fl": {
+    "paper": "paper-adaptivefl-2025",
+    "label": "AdaptiveFL · IEEE TNNLS 2025",
+    "caption": "按带宽选择子模型",
+    "alt": "可用带宽越低，设备选择越稀疏的子模型进行通信。"
+  }
+}

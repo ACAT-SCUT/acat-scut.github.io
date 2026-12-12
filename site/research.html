@@ -19,6 +19,8 @@
 <script src="site-visit-counter.js" defer></script>
 <link rel="stylesheet" href="edition.css?v=91791356c7">
 <script defer src="edition.js?v=e64b79a6fc"></script>
+<link rel="stylesheet" href="studies.css?v=35e831fa6e">
+<script defer src="studies.js?v=0fadc57b4f"></script>
 </head>
 <body class="back-to-top-page">
 <div id="page-top" tabindex="-1" role="region" aria-label="页首"></div>
@@ -69,7 +71,10 @@
   <div class="section-heading"><h2>数据中心节能与绿色计算</h2></div>
   <div class="direction-body"><div><p>服务器算力和集群能效建模优化与节能、集群和AI算力能效基准、数据中心PUE建模仿真优化、数据中心散热建模与制冷优化、数据中心供电管理优化</p>
   <div class="research-evidence"><h3>相关课题</h3><ul><li>面向数据中心实际应用场景的服务器能效建模与优化研究项目</li><li><a href="projects.html#project-001">异构算力系统能效模型及仿真系统研究项目</a></li></ul></div></div>
-  <a class="scheme" href="assets/power.svg"><img src="assets/power.svg" alt="数据中心节能与绿色计算研究示意图" width="300" height="160"></a></div>
+  <figure class="study">
+    <a class="enlarge" href="assets/power.svg?v=13ec9fcd6a" aria-label="放大查看 TEVP · FGCS 2024 方法示意图"><img src="assets/power.svg?v=13ec9fcd6a" alt="虚拟机放置改变机架的热分布，进而影响制冷能耗。" width="500" height="230"></a>
+    <figcaption><a href="publications.html#paper-tevp-2024">TEVP · FGCS 2024</a><span>计算与制冷联合优化</span></figcaption>
+  </figure></div>
   <div class="research-evidence">
     <h3>代表论文</h3>
     <ul class="works"><li><div><a href="publications.html#paper-nospf-2026">NoSPF</a> <span>IEEE TC 2026</span></div><div>以分层优化刻画功耗序列中的平稳与非平稳成分，研究服务器长期功耗预测。</div></li><li><div><a href="publications.html#paper-tevp-2024">TEVP</a> <span>FGCS 2024</span></div><div>结合整体热模型研究虚拟机放置，联合考虑计算与制冷能耗。</div></li><li><div><a href="publications.html#paper-tspt-2026">TSPT</a> <span>FGCS 2026</span></div><div>以两阶段调参优化 HPL-MxP 基准的能效。</div></li></ul>
@@ -80,7 +85,10 @@
   <div class="section-heading"><h2>算力优化和算电协同</h2></div>
   <div class="direction-body"><div><p>异构算力(CPU、GPU、NPU等AI算力)调度优化、面向AI大模型和HPC等应用场景的算力优化、算电协同(分散绿电算力纳管、调度和算电协同优化)。</p>
   <div class="research-evidence"><h3>相关课题</h3><ul><li><a href="projects.html#project-002">智算中心AI算力综合管理平台项目</a></li><li>华为云昇腾AI集群任务调度优化项目</li><li>算电协同技术与平台研究<span class="research-project-note">(预研)</span></li></ul></div></div>
-  <a class="scheme" href="assets/scheduling.svg"><img src="assets/scheduling.svg" alt="算力优化和算电协同研究示意图" width="300" height="160"></a></div>
+  <figure class="study">
+    <a class="enlarge" href="assets/scheduling.svg?v=c179931bb5" aria-label="放大查看 Concord · FGCS 2026 方法示意图"><img src="assets/scheduling.svg?v=c179931bb5" alt="评估作业间的干扰后，单卡作业 B 和 C 分别与多卡作业 A 共享部分 GPU。" width="500" height="230"></a>
+    <figcaption><a href="publications.html#paper-concord-2026">Concord · FGCS 2026</a><span>GPU 作业共享示例</span></figcaption>
+  </figure></div>
   <div class="research-evidence">
     <h3>代表论文</h3>
     <ul class="works"><li><div><a href="publications.html#paper-concord-2026">Concord</a> <span>FGCS 2026</span></div><div>通过干扰建模与非对称作业组合，优化 GPU 集群中的资源共享与调度。正式卷期为 2026 年 10 月。</div></li><li><div><a href="publications.html#paper-kairos-2025">Kairos</a> <span>IEEE TPDS 2025</span></div><div>结合用户协作与抢占式调度，改善深度学习作业排队时间的可预测性。</div></li><li><div><a href="publications.html#paper-cloud-datasets-survey-2025">云计算数据集综述</a> <span>ACM Computing Surveys 2025</span></div><div>系统梳理云计算公开数据集，为资源管理、调度与系统研究提供数据参考。</div></li></ul>
@@ -91,7 +99,10 @@
   <div class="section-heading"><h2>大模型与智能体技术</h2></div>
   <div class="direction-body"><div><p>大模型资源安全高效的微调技术、大模型性能能效安全评测和优化技术、垂直大模型、智能体优化和应用技术（数据治理、内容审查检测、智能问答等）。</p>
   <div class="research-evidence"><h3>相关课题</h3><ul><li>基于多模态大模型的社区公共安全设施智能评估与选址布局方法研究项目</li><li>基于智能体的数据治理技术</li></ul></div></div>
-  <a class="scheme" href="assets/llm.svg"><img src="assets/llm.svg" alt="大模型与智能体技术研究示意图" width="300" height="160"></a></div>
+  <figure class="study">
+    <a class="enlarge" href="assets/llm.svg?v=ed3b6866f4" aria-label="放大查看 Surgery · ICML 2026 Spotlight 方法示意图"><img src="assets/llm.svg?v=ed3b6866f4" alt="Surgery 通过正则项引导注意力头向负 Sink Divergence 组移动。" width="500" height="230"></a>
+    <figcaption><a href="publications.html#paper-surgery-2026">Surgery · ICML 2026 Spotlight</a><span>注意力头分布示意</span></figcaption>
+  </figure></div>
   <div class="research-evidence">
     <h3>代表论文</h3>
     <ul class="works"><li><div><a href="publications.html#paper-surgery-2026">Surgery</a> <span>ICML 2026 · Spotlight</span></div><div>通过注意力沉降机制分析有害微调，并利用正则化抑制大模型学习有害模式。</div></li><li><div><a href="publications.html#paper-exfairs-2026">ExFairS</a> <span>AAAI 2026</span></div><div>从用户体验出发重新定义大模型服务公平性，并设计轻量级推理调度框架。</div></li><li><div><a href="publications.html#paper-double-bench-2026">Double-Bench</a> <span>AAAI 2026 · Poster</span></div><div>围绕文档检索增强生成构建评测基准，检查文档 RAG 系统的评估方式。</div></li></ul>
@@ -102,7 +113,10 @@
   <div class="section-heading"><h2>时序预测模型与应用</h2></div>
   <div class="direction-body"><div><p>轻量化时序预测模型、高效多元时间序列预测模型、面向具体应用场景的预测算法（异常检测、功耗预测、股票预测、交通预测等）、工业时序大模型</p>
   <div class="research-evidence"><h3>相关课题</h3><ul><li>滴滴网约车复杂时序数据集构建与算法研究项目</li><li>基于AI的供水用户行为分析画像</li></ul></div></div>
-  <a class="scheme" href="assets/ts.svg"><img src="assets/ts.svg" alt="时序预测模型与应用研究示意图" width="300" height="160"></a></div>
+  <figure class="study">
+    <a class="enlarge" href="assets/ts.svg?v=e6cc80944b" aria-label="放大查看 SparseTSF · ICML 2024 Oral 方法示意图"><img src="assets/ts.svg?v=e6cc80944b" alt="提取各周期相同位置的观测值，分别预测未来周期对应位置的值。" width="500" height="230"></a>
+    <figcaption><a href="publications.html#paper-sparsetsf-2024">SparseTSF · ICML 2024 Oral</a><span>跨周期稀疏预测</span></figcaption>
+  </figure></div>
   <div class="research-evidence">
     <h3>代表论文</h3>
     <ul class="works"><li><div><a href="publications.html#paper-sparsetsf-2026">SparseTSF 期刊扩展版</a> <span>IEEE TPAMI 2026</span></div><div>在稀疏时序建模框架中进一步研究轻量化与鲁棒性；为 ICML 2024 工作的期刊扩展版。</div></li><li><div><a href="publications.html#paper-cyclenet-2024">CycleNet</a> <span>NeurIPS 2024 · Spotlight</span></div><div>显式建模周期模式，通过周期与残差分解增强时序预测。</div></li><li><div><a href="publications.html#paper-tqnet-2025">TQNet</a> <span>ICML 2025</span></div><div>以时间查询捕获全局周期模式，学习多元时间序列中的依赖关系。</div></li></ul>
@@ -113,7 +127,10 @@
   <div class="section-heading"><h2>边缘智能与联邦学习</h2></div>
   <div class="direction-body"><div><p>分布式边缘推理、基于Atlas计算平台创新协同技术、动态异构设备的统一管理与融合调度、跨端智能协同技术、联邦学习优化算法、联邦学习框架与应用</p>
   <div class="research-evidence"><h3>相关课题</h3><ul><li>基于北斗和AI的道路运输服务优化关键技术研发及应用</li><li>南网输电变电智能检测</li></ul></div></div>
-  <a class="scheme" href="assets/fl.svg"><img src="assets/fl.svg" alt="边缘智能与联邦学习研究示意图" width="300" height="160"></a></div>
+  <figure class="study">
+    <a class="enlarge" href="assets/fl.svg?v=8dd4902f6c" aria-label="放大查看 AdaptiveFL · IEEE TNNLS 2025 方法示意图"><img src="assets/fl.svg?v=8dd4902f6c" alt="可用带宽越低，设备选择越稀疏的子模型进行通信。" width="500" height="230"></a>
+    <figcaption><a href="publications.html#paper-adaptivefl-2025">AdaptiveFL · IEEE TNNLS 2025</a><span>按带宽选择子模型</span></figcaption>
+  </figure></div>
   <div class="research-evidence">
     <h3>代表论文</h3>
     <ul class="works"><li><div><a href="publications.html#paper-pawssp-2026">PAWSSP</a> <span>IEEE TSC 2026</span></div><div>利用任务并行性联合优化边缘服务放置与工作流调度，减少应用完成时间。</div></li><li><div><a href="publications.html#paper-adaptivefl-2025">AdaptiveFL</a> <span>IEEE TNNLS 2025</span></div><div>面向动态带宽环境研究通信自适应联邦学习。</div></li><li><div><a href="publications.html#paper-synflowfl-2025">SynFlowFL</a> <span>IEEE TETCI 2025</span></div><div>研究资源受限条件下的高效个性化联邦学习。</div></li></ul>
