@@ -5,6 +5,7 @@
 
   const buttons = [...controls.querySelectorAll("[data-topic]")];
   const input = controls.querySelector("#catalog-query");
+  const selected = controls.querySelector("#featured");
   const yearControl = controls.querySelector("#catalog-year");
   const status = document.querySelector(".catalog-count");
   const empty = document.querySelector(".catalog-empty");
@@ -33,7 +34,7 @@
         const topics = record.dataset.topics.split(" ").filter(Boolean);
         const matchesTopic = !activeTopic
           || (activeTopic === "other" ? !topics.length : topics.includes(activeTopic));
-        const match = matchesTopic
+        const match = matchesTopic && (!selected.checked || record.hasAttribute("data-selected"))
           && (!yearControl.value || yearControl.value === section.dataset.year)
           && words.every(word => text.includes(word));
         record.hidden = !match;
@@ -55,6 +56,7 @@
 
   function readLocation() {
     const params = new URLSearchParams(location.search);
+    selected.checked = params.get("featured") === "1";
     const legacy = location.hash.match(/^#papers-(power|scheduling|llm|ts|fl)(?:-(\d{4}))?$/);
     const topic = params.get("topic") || legacy?.[1] || "";
     const year = params.get("year") || legacy?.[2] || "";
@@ -66,6 +68,7 @@
     if (fragment?.matches(".catalog-record") && fragment.hidden) {
       activeTopic = "";
       yearControl.value = "";
+      selected.checked = false;
       input.value = "";
       refresh();
     }
@@ -74,7 +77,7 @@
   function writeLocation() {
     const url = new URL(location.href);
     url.hash = "";
-    for (const [key, value] of [["topic", activeTopic], ["year", yearControl.value], ["q", input.value.trim()]]) {
+    for (const [key, value] of [["featured", selected.checked ? "1" : ""], ["topic", activeTopic], ["year", yearControl.value], ["q", input.value.trim()]]) {
       if (value) url.searchParams.set(key, value);
       else url.searchParams.delete(key);
     }
@@ -86,6 +89,7 @@
     activeTopic = button.dataset.topic;
     writeLocation();
   }));
+  selected.addEventListener("change", writeLocation);
   input.addEventListener("input", writeLocation);
   yearControl.addEventListener("change", writeLocation);
   window.addEventListener("popstate", readLocation);

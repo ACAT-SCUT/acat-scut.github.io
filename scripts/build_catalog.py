@@ -43,7 +43,7 @@ def render_page(name, fragment):
     path.write_text(result, encoding="utf-8")
 
 
-def render_record(paper, labels):
+def render_record(paper, labels, selected):
     metadata = paper.get("venue") or ""
     authors = paper.get("authors") or ""
     archive_url = paper.get("url") or paper.get("scholar")
@@ -58,6 +58,8 @@ def render_record(paper, labels):
     actions.extend(
         link(resource["url"], resource["label"]) for resource in paper.get("links", [])
     )
+    if archive_url and archive_url.startswith("https://arxiv.org/abs/"):
+        actions.insert(0, link(archive_url.replace("/abs/", "/pdf/"), "PDF"))
     note = paper.get("publication_detail")
     if note:
         metadata += f" · {note}"
@@ -67,21 +69,30 @@ def render_record(paper, labels):
     alias = " ".join(filter(None, [paper.get("short"), paper.get("alternate_title")]))
     if alias:
         attrs += f' data-alias="{text(alias)}"'
+    if paper["id"] in selected or paper.get("honor"):
+        attrs += ' data-selected="1"'
+    if paper.get("honor"):
+        meta_line = meta_line.replace("</p>", f' <strong class="honor">{text(paper["honor"])}</strong></p>')
+    for honor in ("Oral", "Spotlight"):
+        meta_line = meta_line.replace("· " + honor, f'<strong class="honor">{honor}</strong>')
+    authors_line = authors_line.replace("Weiwei Lin", "<b>Weiwei Lin</b>")
     details = ""
     if paper.get("figure") or paper.get("series"):
         extra = ""
         if paper.get("summary"):
             extra += f'<p>{text(paper["summary"])}</p>'
-        if paper.get("figure"):
-            figure = paper["figure"]
-            extra += f'<a href="{text(figure)}"><img src="{text(figure)}" alt="论文方法示意图" loading="lazy"></a>'
+
         if paper.get("series"):
             related = paper["series"]
             extra += link(f'#{related["id"]}', related["label"])
         details = f'<details class="catalog-detail"><summary>论文说明</summary>{extra}</details>'
+    preview = ""
+    if paper.get("figure"):
+        preview = f'<a class="method" href="{text(paper["figure"])}"><img alt="{text(paper.get("short", "论文"))}方法图" src="{text(paper["figure"])}" loading="lazy"></a>'
     action_html = f'<span class="catalog-actions">{" ".join(actions)}</span>' if actions else ""
     return "\n".join(line for line in [
         f'<article class="catalog-record" id="{text(paper["id"])}" {attrs}>',
+        preview,
         f'<h3 class="catalog-title">{title}</h3>',
         authors_line, meta_line,
         f'<div class="catalog-meta">{tags}{action_html}</div>',
@@ -111,7 +122,7 @@ def render_publications(catalog, directions):
         )
         for direction in labels if direction != "other"
     )
-    selector = '<button type="button" data-topic="" aria-pressed="true">全部论文</button>'
+    selector = '<button type="button" data-topic="" aria-pressed="true">全部方向</button>'
     selector += "".join(
         f'<button type="button" data-topic="{key}" aria-pressed="false">{text(label)}</button>'
         for key, label in labels.items()
@@ -124,10 +135,11 @@ def render_publications(catalog, directions):
     total = len(papers)
     cutoff = date.fromisoformat(catalog["source"]["date"])
     cutoff_label = f"{cutoff.year} 年 {cutoff.month} 月 {cutoff.day} 日"
+    selected = {key for d in directions for key in d["featured"]}
     sections = []
     for year in year_keys:
         heading = str(year) if year else "年份未载"
-        records = "\n".join(render_record(p, labels) for p in years[year])
+        records = "\n".join(render_record(p, labels, selected) for p in years[year])
         sections.append(f'<section class="catalog-year" data-year="{year}" id="year-{year}"><h2>{heading}</h2>\n{records}\n</section>')
     return f'''<header class="page-head">
   <h1>论文成果</h1>
@@ -135,13 +147,15 @@ def render_publications(catalog, directions):
 </header>
 {legacy}
 <div class="catalog-controls" hidden>
+  <div class="catalog-tools">
+    <label><input aria-label="搜索论文" type="search" id="catalog-query" placeholder="题名、作者或期刊"></label>
+    <label><select aria-label="年份" id="catalog-year"><option value="">全部年份</option>{year_options}</select></label>
+    <label><input type="checkbox" id="featured">精选论文</label>
+  </div>
   <div class="catalog-filters" role="group" aria-label="按研究方向筛选">
     {selector}
   </div>
-  <div class="catalog-tools">
-    <label>搜索论文<input type="search" id="catalog-query" placeholder="题名、作者或期刊"></label>
-    <label>年份<select id="catalog-year"><option value="">全部年份</option>{year_options}</select></label>
-  </div>
+
 </div>
 <p class="catalog-count" role="status" data-total="{total}">共 {total} 条</p>
 <p class="catalog-empty" hidden>没有符合条件的记录。可切换方向或清除关键词。</p>
@@ -164,16 +178,16 @@ def render_home_research(directions):
     rows = []
     for direction in directions:
         heading = link(f'research.html#{direction["id"]}', direction["title"])
-        projects = "、".join(render_project(project) for project in direction["projects"])
+        projects = "".join(f"<li>{render_project(project)}</li>" for project in direction["projects"])
         rows.append(f'''    <div class="research-row">
       <h3>{heading}</h3>
       <div>
         <p>{text(direction["summary"])}</p>
-        <p class="research-projects"><strong>相关课题</strong> {projects}</p>
+        <details class="research-projects"><summary>相关课题（{len(direction["projects"])}）</summary><ul>{projects}</ul></details>
       </div>
     </div>''')
     return f'''<section class="section" id="research" aria-labelledby="research-title">
-  <div class="section-heading"><h2 id="research-title">研究方向</h2></div>
+  <div class="section-heading"><h2 id="research-title">研究方向</h2><a class="section-link" href="research.html">课题与论文 →</a></div>
   <div class="research-overview">
 {chr(10).join(rows)}
   </div>
@@ -194,15 +208,18 @@ def render_research(directions, papers):
         featured = []
         for paper_id in direction["featured"]:
             paper = by_id[paper_id]
-            summary = f'｜{text(paper["summary"])}' if paper.get("summary") else ""
-            featured.append(f'<li>{link(f"publications.html#{paper_id}", paper.get("short") or paper["title"])}{summary}</li>')
+            venue = paper["venue"].replace(" · ", f' {paper["year"]} · ', 1) if " · " in paper["venue"] else f'{paper["venue"]} {paper["year"]}'
+            name = link(f"publications.html#{paper_id}", paper.get("short") or paper["title"])
+            summary = text(paper.get("summary", ""))
+            featured.append(f'<li><div>{name} <span>{text(venue)}</span></div><div>{summary}</div></li>')
         sections.append(f'''<section class="section research-area" id="{key}">
   <div class="section-heading"><h2>{text(direction["title"])}</h2></div>
-  <p>{text(direction["summary"])}</p>
-  {projects_html}
+  <div class="direction-body"><div><p>{text(direction["summary"])}</p>
+  {projects_html}</div>
+  <a class="scheme" href="assets/{key}.svg"><img src="assets/{key}.svg" alt="{text(direction["title"])}研究示意图" width="300" height="160"></a></div>
   <div class="research-evidence">
     <h3>代表论文</h3>
-    <ul>{"".join(featured)}</ul>
+    <ul class="works">{"".join(featured)}</ul>
     {link(f"publications.html?topic={key}", "查看本方向论文", "research-filter-link")}
   </div>
 </section>''')
@@ -286,6 +303,9 @@ def main():
     }.items():
         for asset in assets:
             version_asset(page, asset)
+    for page in SITE.glob("*.html"):
+        for asset in ("edition.css", "edition.js"):
+            version_asset(page.name, asset)
     print(f'Built {len(directions)} research sections and {len(catalog["records"])} publication records.')
 
 

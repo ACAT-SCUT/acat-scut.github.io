@@ -16,8 +16,10 @@
 <link rel="stylesheet" href="sidebar.css?v=d7eed27a1a">
 <link rel="stylesheet" href="layout.css?v=a8a45fa4ff">
 <link rel="stylesheet" href="publication-layout.css?v=7112abb340">
-<script src="publication-navigation.js?v=3b602d4416" defer></script>
+<script src="publication-navigation.js?v=ff1c7964e1" defer></script>
 <script src="site-visit-counter.js" defer></script>
+<link rel="stylesheet" href="edition.css?v=c0a1b4cc46">
+<script defer src="edition.js?v=e64b79a6fc"></script>
 </head>
 <body class="back-to-top-page catalog-page">
 <div id="page-top" tabindex="-1" role="region" aria-label="页首"></div>
@@ -46,7 +48,8 @@
       <p><span>团队负责人</span><span>教授、博士生导师</span></p>
     </div>
   </div>
-  <nav class="sidebar-resources" aria-label="常用链接">
+  <button hidden class="more" aria-controls="links" aria-expanded="false">常用链接</button>
+  <div id="links"><nav class="sidebar-resources" aria-label="常用链接">
     <a href="https://www.scholat.com/linweiwei">学者网</a>
     <a href="https://www2.scut.edu.cn/cs/2017/0629/c22284a328098/page.htm">学院主页</a>
     <a href="https://scholar.google.com/citations?user=IWsha94AAAAJ">谷歌学术</a>
@@ -57,7 +60,7 @@
     <a href="assets/abc-wechat-qrcode.png" aria-label="查看团队微信公众号二维码原图">
       <img src="assets/abc-wechat-qrcode.png" width="430" height="430" alt="ABC学术技术分享微信公众号二维码">
     </a>
-  </figure>
+  </figure></div>
 </aside>
 <div class="page-content">
 <main id="main" tabindex="-1">
@@ -67,13 +70,15 @@
 </header>
 <span id="papers-power" class="preserved-anchor"></span><span id="papers-power-2024" class="preserved-anchor"></span><span id="papers-power-2025" class="preserved-anchor"></span><span id="papers-power-2026" class="preserved-anchor"></span><span id="papers-scheduling" class="preserved-anchor"></span><span id="papers-scheduling-2024" class="preserved-anchor"></span><span id="papers-scheduling-2025" class="preserved-anchor"></span><span id="papers-scheduling-2026" class="preserved-anchor"></span><span id="papers-llm" class="preserved-anchor"></span><span id="papers-llm-2024" class="preserved-anchor"></span><span id="papers-llm-2025" class="preserved-anchor"></span><span id="papers-llm-2026" class="preserved-anchor"></span><span id="papers-ts" class="preserved-anchor"></span><span id="papers-ts-2024" class="preserved-anchor"></span><span id="papers-ts-2025" class="preserved-anchor"></span><span id="papers-ts-2026" class="preserved-anchor"></span><span id="papers-fl" class="preserved-anchor"></span><span id="papers-fl-2024" class="preserved-anchor"></span><span id="papers-fl-2025" class="preserved-anchor"></span><span id="papers-fl-2026" class="preserved-anchor"></span>
 <div class="catalog-controls" hidden>
-  <div class="catalog-filters" role="group" aria-label="按研究方向筛选">
-    <button type="button" data-topic="" aria-pressed="true">全部论文</button><button type="button" data-topic="power" aria-pressed="false">绿色计算</button><button type="button" data-topic="scheduling" aria-pressed="false">算力与算电</button><button type="button" data-topic="llm" aria-pressed="false">大模型与智能体技术</button><button type="button" data-topic="ts" aria-pressed="false">时间序列</button><button type="button" data-topic="fl" aria-pressed="false">边缘智能与联邦学习</button><button type="button" data-topic="other" aria-pressed="false">其他成果</button>
-  </div>
   <div class="catalog-tools">
-    <label>搜索论文<input type="search" id="catalog-query" placeholder="题名、作者或期刊"></label>
-    <label>年份<select id="catalog-year"><option value="">全部年份</option><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2021">2021</option><option value="2020">2020</option><option value="2019">2019</option><option value="2018">2018</option><option value="2017">2017</option><option value="2016">2016</option><option value="2015">2015</option><option value="2014">2014</option><option value="2013">2013</option><option value="2012">2012</option><option value="2011">2011</option><option value="2010">2010</option><option value="2009">2009</option><option value="2008">2008</option><option value="2007">2007</option><option value="2006">2006</option><option value="2005">2005</option><option value="2004">2004</option><option value="2003">2003</option><option value="0">年份未载</option></select></label>
+    <label><input aria-label="搜索论文" type="search" id="catalog-query" placeholder="题名、作者或期刊"></label>
+    <label><select aria-label="年份" id="catalog-year"><option value="">全部年份</option><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option><option value="2023">2023</option><option value="2022">2022</option><option value="2021">2021</option><option value="2020">2020</option><option value="2019">2019</option><option value="2018">2018</option><option value="2017">2017</option><option value="2016">2016</option><option value="2015">2015</option><option value="2014">2014</option><option value="2013">2013</option><option value="2012">2012</option><option value="2011">2011</option><option value="2010">2010</option><option value="2009">2009</option><option value="2008">2008</option><option value="2007">2007</option><option value="2006">2006</option><option value="2005">2005</option><option value="2004">2004</option><option value="2003">2003</option><option value="0">年份未载</option></select></label>
+    <label><input type="checkbox" id="featured">精选论文</label>
   </div>
+  <div class="catalog-filters" role="group" aria-label="按研究方向筛选">
+    <button type="button" data-topic="" aria-pressed="true">全部方向</button><button type="button" data-topic="power" aria-pressed="false">绿色计算</button><button type="button" data-topic="scheduling" aria-pressed="false">算力与算电</button><button type="button" data-topic="llm" aria-pressed="false">大模型与智能体技术</button><button type="button" data-topic="ts" aria-pressed="false">时间序列</button><button type="button" data-topic="fl" aria-pressed="false">边缘智能与联邦学习</button><button type="button" data-topic="other" aria-pressed="false">其他成果</button>
+  </div>
+
 </div>
 <p class="catalog-count" role="status" data-total="284">共 284 条</p>
 <p class="catalog-empty" hidden>没有符合条件的记录。可切换方向或清除关键词。</p>
@@ -81,230 +86,231 @@
 <section class="catalog-year" data-year="2026" id="year-2026"><h2>2026</h2>
 <article class="catalog-record" id="paper-interfacerca-2026" data-topics="" data-alias="InterfaceRCA">
 <h3 class="catalog-title"><a href="https://doi.org/10.1007/s10586-026-06819-x">InterfaceRCA: fault root cause analysis of microservice system based on interface multimodal data</a></h3>
-<p class="catalog-authors">Yongxiang Wang, Zhengyang Hu, Huikang Huang, Weiwei Lin, Keqin Li</p>
+<p class="catalog-authors">Yongxiang Wang, Zhengyang Hu, Huikang Huang, <b>Weiwei Lin</b>, Keqin Li</p>
 <p class="catalog-venue">Cluster Computing · 30 · 16 · 2026 年 11 月在线发表 · 正式卷期为 2027 年</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span></div>
 </article>
 <article class="catalog-record" id="scholar-g8uWPOAv7ggC" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.future.2025.108012">Adaptive multi-objective swarm intelligence for containerized microservice deployment</a></h3>
-<p class="catalog-authors">Jiaxian Zhu, Weihua Bai, Huibing Zhang, Weiwei Lin, Teng Zhou, Keqin Li</p>
+<p class="catalog-authors">Jiaxian Zhu, Weihua Bai, Huibing Zhang, <b>Weiwei Lin</b>, Teng Zhou, Keqin Li</p>
 <p class="catalog-venue">Future Generation Computer Systems · 174 · 108012</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:g8uWPOAv7ggC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-cBPnxVikjH8C" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1145/3769679">An Extensible Thread Throttling Method for Multiple OpenMP Parallel Programs</a></h3>
-<p class="catalog-authors">Xiaoxuan Luo, Weiwei Lin, Jiachun Li, Fan Chen, Haocheng Zhong, Keqin Li</p>
+<p class="catalog-authors">Xiaoxuan Luo, <b>Weiwei Lin</b>, Jiachun Li, Fan Chen, Haocheng Zhong, Keqin Li</p>
 <p class="catalog-venue">ACM Transactions on Embedded Computing Systems · 25(5) · 1-22</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:cBPnxVikjH8C">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-W2uZP3ddy8sC" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.future.2025.108174">AQESF: An adaptive QoS-enhanced scheduling framework for online batch of task scheduling</a></h3>
-<p class="catalog-authors">Huikang Huang, Weiwei Lin, Minxian Xu, Keqin Li</p>
+<p class="catalog-authors">Huikang Huang, <b>Weiwei Lin</b>, Minxian Xu, Keqin Li</p>
 <p class="catalog-venue">Future Generation Computer Systems · 176 · 108174</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:W2uZP3ddy8sC">Scholar</a></span></div>
 </article>
-<article class="catalog-record" id="paper-double-bench-2026" data-topics="llm" data-alias="Double-Bench">
+<article class="catalog-record" id="paper-double-bench-2026" data-topics="llm" data-alias="Double-Bench" data-selected="1">
 <h3 class="catalog-title"><a href="https://doi.org/10.1609/aaai.v40i39.40574">Are We on the Right Way to Assess Document Retrieval-Augmented Generation?</a></h3>
-<p class="catalog-authors">Wenxuan Shen, Mingjia Wang, Yaochen Wang, Dongping Chen, Junjie Yang, Yao Wan, Weiwei Lin</p>
+<p class="catalog-authors">Wenxuan Shen, Mingjia Wang, Yaochen Wang, Dongping Chen, Junjie Yang, Yao Wan, <b>Weiwei Lin</b></p>
 <p class="catalog-venue">AAAI · Poster</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=llm">大模型与智能体技术</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:R22Rs3tN8aoC">Scholar</a> <a href="https://github.com/ACAT-SCUT/Double-Bench">代码</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-3A3nxV7CjKIC" data-topics="scheduling llm">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.future.2026.108415">AWTO: A latency-optimized task offloading scheme for LLM-driven agentic workflows on heterogeneous edge</a></h3>
-<p class="catalog-authors">Peng Yu, Bo Liu, Shaomin Tang, Dongdong Li, Weiwei Lin</p>
+<p class="catalog-authors">Peng Yu, Bo Liu, Shaomin Tang, Dongdong Li, <b>Weiwei Lin</b></p>
 <p class="catalog-venue">Future Generation Computer Systems · 180 · 108415</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a> <a class="catalog-tag" href="?topic=llm">大模型与智能体技术</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:3A3nxV7CjKIC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-orDZ08hpP44C" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1145/3747349">BlockEdge: A Hybrid Blockchain Framework for Secure and Efficient Collaboration in EEC Environments</a></h3>
-<p class="catalog-authors">Wangbo Shen, Weiwei Lin, Tiansheng Huang, Xinyi Hu, Mian Guo, Haijie Wu</p>
+<p class="catalog-authors">Wangbo Shen, <b>Weiwei Lin</b>, Tiansheng Huang, Xinyi Hu, Mian Guo, Haijie Wu</p>
 <p class="catalog-venue">ACM Transactions on Internet Technology · 26(1) · 1-29</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:orDZ08hpP44C">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-vnF2_uLGgtgC" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tsc.2026.3709898">BOTVPA: An SLO-Aware and Efficient Resource Scheduling Method for Microservice</a></h3>
-<p class="catalog-authors">Xiaoming Ye, Weiwei Lin, Xiaoxuan Luo, Mengheng Li, Qi Mu</p>
+<p class="catalog-authors">Xiaoming Ye, <b>Weiwei Lin</b>, Xiaoxuan Luo, Mengheng Li, Qi Mu</p>
 <p class="catalog-venue">IEEE Transactions on Services Computing · 19(4) · 2716-2729</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:vnF2_uLGgtgC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-_tF6a-HnqWAC" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.future.2025.108021">CAGO-ECIL: Cloud-Assisted Genetic Optimization for Edge-Class Incremental Learning with training acceleration</a></h3>
-<p class="catalog-authors">Huayue Zeng, Wangbo Shen, Haijie Wu, Min Dong, Weiwei Lin, C.L. Philip Chen</p>
+<p class="catalog-authors">Huayue Zeng, Wangbo Shen, Haijie Wu, Min Dong, <b>Weiwei Lin</b>, C.L. Philip Chen</p>
 <p class="catalog-venue">Future Generation Computer Systems · 174 · 108021</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:_tF6a-HnqWAC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-U0iAMwwPxtsC" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/ton.2026.3680829">Clover: Workload Verification for Real-Time Detection of Contention-Induced Slowdowns in Serverless Platforms</a></h3>
-<p class="catalog-authors">Junxian Shen, Han Zhang, Weiwei Lin, Yantao Geng, Jiawei Li, Jilong Wang, Mingwei Xu</p>
+<p class="catalog-authors">Junxian Shen, Han Zhang, <b>Weiwei Lin</b>, Yantao Geng, Jiawei Li, Jilong Wang, Mingwei Xu</p>
 <p class="catalog-venue">IEEE Transactions on Networking · 34 · 4700-4715</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:U0iAMwwPxtsC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-RMgMIBzvq-4C" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tc.2025.3628026">ComHA: Cloud-Edge-Device Cooperative Model Building Based on Hierarchical Automated Machine Learning</a></h3>
-<p class="catalog-authors">Weiwei Lin, Wangbo Shen, Wentai Wu, Keqin Li</p>
+<p class="catalog-authors"><b>Weiwei Lin</b>, Wangbo Shen, Wentai Wu, Keqin Li</p>
 <p class="catalog-venue">IEEE Transactions on Computers · 75(8) · 2673-2686</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:RMgMIBzvq-4C">Scholar</a></span></div>
 </article>
-<article class="catalog-record" id="paper-concord-2026" data-topics="scheduling" data-alias="Concord">
+<article class="catalog-record" id="paper-concord-2026" data-topics="scheduling" data-alias="Concord" data-selected="1">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.future.2026.108596">Concord: A GPU cluster scheduler with enhanced interference profiling and asymmetric job packing</a></h3>
-<p class="catalog-authors">Xinhua Wang, Weiwei Lin, Haijie Wu, Jidong Zhai, Keqin Li</p>
+<p class="catalog-authors">Xinhua Wang, <b>Weiwei Lin</b>, Haijie Wu, Jidong Zhai, Keqin Li</p>
 <p class="catalog-venue">FGCS</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:ifOnle78iJkC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="paper-crowdselect-2026" data-topics="llm" data-alias="CrowdSelect">
 <h3 class="catalog-title"><a href="https://aclanthology.org/2026.findings-eacl.79/">CrowdSelect: Synthetic Instruction Data Selection with Multi-LLM Wisdom</a></h3>
-<p class="catalog-authors">Yisen Li, Lingfeng Yang, Wenxuan Shen, Pan Zhou, Yao Wan, Weiwei Lin, Dongping Chen</p>
+<p class="catalog-authors">Yisen Li, Lingfeng Yang, Wenxuan Shen, Pan Zhou, Yao Wan, <b>Weiwei Lin</b>, Dongping Chen</p>
 <p class="catalog-venue">Findings of EACL</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=llm">大模型与智能体技术</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:9DLIHnF0jcYC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-XDrR66g3YHsC" data-topics="">
 <h3 class="catalog-title"><a href="https://doi.org/10.3390/s26030803">Deformable Pyramid Sparse Transformer for Semi-Supervised Driver Distraction Detection</a></h3>
-<p class="catalog-authors">Qiang Zhao, Zhichao Yu, Jiahui Yu, Simon James Fong, Yuchu Lin, Rui Wang, Weiwei Lin</p>
+<p class="catalog-authors">Qiang Zhao, Zhichao Yu, Jiahui Yu, Simon James Fong, Yuchu Lin, Rui Wang, <b>Weiwei Lin</b></p>
 <p class="catalog-venue">Sensors · 26(3) · 803</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:XDrR66g3YHsC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-aDl3D7KC1E4C" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tce.2026.3723788">Distributed Open-Set Human Activity Recognition for IoMT via Federated Data Stream Mining With Lightweight Auxiliary Novelty Detection on Wi-Fi CSI Edge Devices</a></h3>
-<p class="catalog-authors">Kexing Liu, Jiahui Yu, Rong Fu, Simon James Fong, Wei Luo, Weiwei Lin, Richard Charles Millham, Nilanjan Dey, Andrea Sciarrone</p>
+<p class="catalog-authors">Kexing Liu, Jiahui Yu, Rong Fu, Simon James Fong, Wei Luo, <b>Weiwei Lin</b>, Richard Charles Millham, Nilanjan Dey, Andrea Sciarrone</p>
 <p class="catalog-venue">IEEE Transactions on Consumer Electronics · 72(4) · 8186-8198</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:aDl3D7KC1E4C">Scholar</a></span></div>
 </article>
-<article class="catalog-record" id="paper-exfairs-2026" data-topics="llm" data-alias="ExFairS">
+<article class="catalog-record" id="paper-exfairs-2026" data-topics="llm" data-alias="ExFairS" data-selected="1">
 <h3 class="catalog-title"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/40946">Experiential Fairness: Bridging the Gap Between User Experience and Resource-Centric Fairness in Online LLM Services</a></h3>
-<p class="catalog-authors">Jiahua Huang, Wentai Wu, Yongheng Liu, Guozhi Liu, Yang Wang, Weiwei Lin</p>
+<p class="catalog-authors">Jiahua Huang, Wentai Wu, Yongheng Liu, Guozhi Liu, Yang Wang, <b>Weiwei Lin</b></p>
 <p class="catalog-venue">AAAI</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=llm">大模型与智能体技术</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:aEW5N-EHWIMC">Scholar</a> <a href="https://github.com/dadiaokua/ExFairS">代码</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-I858iXPj1OkC" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.knosys.2026.116014">FLEX: Robust client selection for dynamic federated learning environments</a></h3>
-<p class="catalog-authors">Mao Li, Hao Li, Weiwei Lin, Dongdong Li, Li Zhang, James Z. Wang</p>
+<p class="catalog-authors">Mao Li, Hao Li, <b>Weiwei Lin</b>, Dongdong Li, Li Zhang, James Z. Wang</p>
 <p class="catalog-venue">Knowledge-Based Systems · 344 · 116014</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:I858iXPj1OkC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-KTwcwpFFj4wC" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.future.2025.108355">Interference modeling and scheduling for compute-intensive batch applications</a></h3>
-<p class="catalog-authors">Chennian Xiong, Weiwei Lin, Huikang Huang, Jianpeng Lin, Keqin Li</p>
+<p class="catalog-authors">Chennian Xiong, <b>Weiwei Lin</b>, Huikang Huang, Jianpeng Lin, Keqin Li</p>
 <p class="catalog-venue">Future Generation Computer Systems · 179 · 108355</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:KTwcwpFFj4wC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-yeL6HyUMUGUC" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1145/3779131">Layer-Reused Collaborative Scheduling for Container-Dependent Tasks in Industrial Real-Time Systems</a></h3>
-<p class="catalog-authors">Haotong Zhang, Weiwei Lin, Yuebin Huang, Haijie Wu, Chenjieting Wu, Keqin Li</p>
+<p class="catalog-authors">Haotong Zhang, <b>Weiwei Lin</b>, Yuebin Huang, Haijie Wu, Chenjieting Wu, Keqin Li</p>
 <p class="catalog-venue">ACM Transactions on Embedded Computing Systems · 25(5) · 1-25</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:yeL6HyUMUGUC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-xyvS_IvSCKsC" data-topics="">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/jiot.2026.3750216">maxVSTAR: Maximally Adaptive Vision-Guided CSI Sensing with Closed-Loop Edge Model Adaptation for Robust Human Activity Recognition</a></h3>
-<p class="catalog-authors">Kexing Liu, Simon James Fong, Joao Alexandre Lobo Marques, Weiwei Lin, Richard Charles Millham, Nilanjan Dey, Rui Wang, Andrea Sciarrone, Huafeng Qin</p>
+<p class="catalog-authors">Kexing Liu, Simon James Fong, Joao Alexandre Lobo Marques, <b>Weiwei Lin</b>, Richard Charles Millham, Nilanjan Dey, Rui Wang, Andrea Sciarrone, Huafeng Qin</p>
 <p class="catalog-venue">IEEE Internet of Things Journal · 1-1</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:xyvS_IvSCKsC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-BAanoTsO0WEC" data-topics="power scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.future.2026.108677">MixloadSched: An interference aware and energy efficient scheduling method for mixed workloads in cloud data centers</a></h3>
-<p class="catalog-authors">Jianzhuo Li, Weiwei Lin, Haijie Wu, JiaHe Chen, Duanyang Du, Keqin Li</p>
+<p class="catalog-authors">Jianzhuo Li, <b>Weiwei Lin</b>, Haijie Wu, JiaHe Chen, Duanyang Du, Keqin Li</p>
 <p class="catalog-venue">Future Generation Computer Systems · 185 · 108677</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a> <a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:BAanoTsO0WEC">Scholar</a></span></div>
 </article>
-<article class="catalog-record" id="paper-nospf-2026" data-topics="power ts" data-alias="NoSPF">
+<article class="catalog-record" id="paper-nospf-2026" data-topics="power ts" data-alias="NoSPF" data-selected="1">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/TC.2025.3624486">NoSPF: Non-Stationary Long-Term Power Consumption Forecasting for Servers in Cloud Data Centers</a></h3>
-<p class="catalog-authors">Ruichao Mo, Weiwei Lin, Shengsheng Lin, Simon Fong, Keqin Li</p>
+<p class="catalog-authors">Ruichao Mo, <b>Weiwei Lin</b>, Shengsheng Lin, Simon Fong, Keqin Li</p>
 <p class="catalog-venue">IEEE TC</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a> <a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:Y0-TYkg6YM4C">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-TGkaJS32XoUC" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tmc.2026.3683668">One Size Fits All: Achieving Generic and Communication-Efficient Federated Multi-Task Learning via Bi-Level Sparsification</a></h3>
-<p class="catalog-authors">Wentai Wu, Chiyuan Tan, Zhetao Li, Saiqin Long, Pengpeng Qiao, Zhirun Zheng, Weiwei Lin, Yang Cao</p>
+<p class="catalog-authors">Wentai Wu, Chiyuan Tan, Zhetao Li, Saiqin Long, Pengpeng Qiao, Zhirun Zheng, <b>Weiwei Lin</b>, Yang Cao</p>
 <p class="catalog-venue">IEEE Transactions on Mobile Computing · 25(10) · 16494-16506</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:TGkaJS32XoUC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-eH23hyXCXa4C" data-topics="ts">
 <h3 class="catalog-title"><a href="https://doi.org/10.1145/3816437">PaTGen: Temporal Similarity-Driven Proxy Benchmark Generation Method for Cloud Workloads</a></h3>
-<p class="catalog-authors">Haolang Yin, Weiwei Lin, Huikang Huang, Xiaoxuan Luo, Haocheng Zhong, Keqin Li</p>
+<p class="catalog-authors">Haolang Yin, <b>Weiwei Lin</b>, Huikang Huang, Xiaoxuan Luo, Haocheng Zhong, Keqin Li</p>
 <p class="catalog-venue">ACM Transactions on Architecture and Code Optimization · 23(2) · 1-25</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:eH23hyXCXa4C">Scholar</a></span></div>
 </article>
-<article class="catalog-record" id="paper-pawssp-2026" data-topics="scheduling fl" data-alias="PAWSSP">
+<article class="catalog-record" id="paper-pawssp-2026" data-topics="scheduling fl" data-alias="PAWSSP" data-selected="1">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/TSC.2025.3643326">PAWSSP: A Two-Stage Parallelism-Aware Algorithm for Joint Workflow Scheduling and Service Placement in Edge Computing</a></h3>
-<p class="catalog-authors">Guanyu Chen, Weiwei Lin, Fang Shi, Haotong Zhang, Bin Wang</p>
+<p class="catalog-authors">Guanyu Chen, <b>Weiwei Lin</b>, Fang Shi, Haotong Zhang, Bin Wang</p>
 <p class="catalog-venue">IEEE TSC · IEEE Transactions on Services Computing 19(1), 572–588, January 2026.</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a> <a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a></div>
 </article>
 <article class="catalog-record" id="scholar-L24QuVWYgZ0C" data-topics="llm">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tifs.2026.3744640">Pharmacist: Safety Alignment Data Curation for Large Language Models Against Harmful Fine-Tuning</a></h3>
-<p class="catalog-authors">Guozhi Liu, Qi Mu, Tiansheng Huang, Xinhua Wang, Li Shen, Weiwei Lin, Li Zhang</p>
+<p class="catalog-authors">Guozhi Liu, Qi Mu, Tiansheng Huang, Xinhua Wang, Li Shen, <b>Weiwei Lin</b>, Li Zhang</p>
 <p class="catalog-venue">IEEE Transactions on Information Forensics and Security · 21 · 9425-9439</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=llm">大模型与智能体技术</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:L24QuVWYgZ0C">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="paper-prodigal-2026" data-topics="fl" data-alias="Prodigal">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.knosys.2025.114903">Prodigal: Backdoor defense for federated learning beyond robust aggregation</a></h3>
-<p class="catalog-authors">Guozhi Liu, Weiwei Lin, Tiansheng Huang, Fang Shi, Xiumin Wang, Li Shen</p>
+<p class="catalog-authors">Guozhi Liu, <b>Weiwei Lin</b>, Tiansheng Huang, Fang Shi, Xiumin Wang, Li Shen</p>
 <p class="catalog-venue">Knowledge-Based Systems · Knowledge-Based Systems 333, article 114903, 30 January 2026.</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:yTLRzDEmwhEC">Scholar</a> <a href="https://github.com/Lslland/Prodigal">代码</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-PuOEWVtPfzwC" data-topics="">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tits.2026.3708270">ReSO: A Real-Time Scalable Offloading Approach for Dynamic Vehicle-to-Everything Systems</a></h3>
-<p class="catalog-authors">Peng Peng, Weiwei Lin, Wentai Wu, Fang Shi, Mian Guo, Keqin Li</p>
+<p class="catalog-authors">Peng Peng, <b>Weiwei Lin</b>, Wentai Wu, Fang Shi, Mian Guo, Keqin Li</p>
 <p class="catalog-venue">IEEE Transactions on Intelligent Transportation Systems · 27(10) · 12531-12543</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:PuOEWVtPfzwC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="paper-ruler-2026" data-topics="power" data-alias="Ruler">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/TC.2026.3733233">Ruler: Extremely Efficient Power-Aware Optimization for Latency-Critical Systems</a></h3>
-<p class="catalog-authors">Huikang Huang, Weiwei Lin, Xiaoxuan Luo, Xiumin Wang, Keqin Li</p>
+<p class="catalog-authors">Huikang Huang, <b>Weiwei Lin</b>, Xiaoxuan Luo, Xiumin Wang, Keqin Li</p>
 <p class="catalog-venue">IEEE TC · 75(12), 4419–4432 · 卷期为 2026 年 12 月</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:0sTkTiv_uMkC">Scholar</a></span></div>
 </article>
-<article class="catalog-record" id="paper-segrnn-2026" data-topics="ts" data-alias="SegRNN">
+<article class="catalog-record" id="paper-segrnn-2026" data-topics="ts" data-alias="SegRNN" data-selected="1">
 <h3 class="catalog-title"><a href="https://ieeexplore.ieee.org/document/11313095">SegRNN: Segment Recurrent Neural Network for Long-Term Time Series Forecasting</a></h3>
-<p class="catalog-authors">Shengsheng Lin, Weiwei Lin, Wentai Wu, Feiyu Zhao, Ruichao Mo, Haotong Zhang</p>
-<p class="catalog-venue">IEEE IoT-J</p>
+<p class="catalog-authors">Shengsheng Lin, <b>Weiwei Lin</b>, Wentai Wu, Feiyu Zhao, Ruichao Mo, Haotong Zhang</p>
+<p class="catalog-venue">IEEE IoT-J <strong class="honor">ESI 高被引论文</strong></p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:-DxkuPiZhfEC">Scholar</a> <a href="https://github.com/lss-1138/SegRNN">代码</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-J3LtWjKFLicC" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.future.2026.108820">SensaScale: A deadline-aware scheduler for DNN training tasks based on resource sensitivity</a></h3>
-<p class="catalog-authors">Kaimin Wu, Xinhua Wang, Zhiping Peng, Rong Xie, Weiwei Lin, Keqin Li</p>
+<p class="catalog-authors">Kaimin Wu, Xinhua Wang, Zhiping Peng, Rong Xie, <b>Weiwei Lin</b>, Keqin Li</p>
 <p class="catalog-venue">Future Generation Computer Systems · 188 · 108820 · 正式卷期为 2027 年</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:J3LtWjKFLicC">Scholar</a></span></div>
 </article>
-<article class="catalog-record" id="paper-sparsetsf-2026" data-topics="ts" data-alias="SparseTSF 期刊扩展版">
+<article class="catalog-record" id="paper-sparsetsf-2026" data-topics="ts" data-alias="SparseTSF 期刊扩展版" data-selected="1">
+<a class="method" href="assets/sparsetsf-model.png"><img alt="SparseTSF 期刊扩展版方法图" src="assets/sparsetsf-model.png" loading="lazy"></a>
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/TPAMI.2025.3602445">SparseTSF: Lightweight and Robust Time Series Forecasting via Sparse Modeling</a></h3>
-<p class="catalog-authors">Shengsheng Lin, Weiwei Lin, Wentai Wu, Haojun Chen, C. L. Philip Chen</p>
+<p class="catalog-authors">Shengsheng Lin, <b>Weiwei Lin</b>, Wentai Wu, Haojun Chen, C. L. Philip Chen</p>
 <p class="catalog-venue">IEEE TPAMI</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:Azgs6IHzeyYC">Scholar</a> <a href="https://github.com/lss-1138/SparseTSF">代码</a> <a href="https://mp.weixin.qq.com/s?__biz=MzkyMTY1MTEzNg==&amp;mid=2247491744&amp;idx=1&amp;sn=42402180154eef68ca0ea1664a7911db&amp;chksm=c182f20ff6f57b198d93abfea2ba1e9b276cd5bf795e961e733024578f2630435711b2a000f0#rd">推文</a></span></div>
-<details class="catalog-detail"><summary>论文说明</summary><p>在稀疏时序建模框架中进一步研究轻量化与鲁棒性；为 ICML 2024 工作的期刊扩展版。</p><a href="assets/sparsetsf-model.png"><img src="assets/sparsetsf-model.png" alt="论文方法示意图" loading="lazy"></a><a href="#paper-sparsetsf-2024">查看 ICML 会议版</a></details>
+<details class="catalog-detail"><summary>论文说明</summary><p>在稀疏时序建模框架中进一步研究轻量化与鲁棒性；为 ICML 2024 工作的期刊扩展版。</p><a href="#paper-sparsetsf-2024">查看 ICML 会议版</a></details>
 </article>
-<article class="catalog-record" id="paper-surgery-2026" data-topics="llm" data-alias="Surgery">
+<article class="catalog-record" id="paper-surgery-2026" data-topics="llm" data-alias="Surgery" data-selected="1">
 <h3 class="catalog-title"><a href="https://proceedings.mlr.press/v306/liu26cf.html">Surgery: Mitigating Harmful Fine-Tuning for Large Language Models via Attention Sink</a></h3>
-<p class="catalog-authors">Guozhi Liu, Weiwei Lin, Tiansheng Huang, Ruichao Mo, Qi Mu, Xiumin Wang, Li Shen</p>
-<p class="catalog-venue">ICML · Spotlight · PMLR 306, 77402–77437</p>
+<p class="catalog-authors">Guozhi Liu, <b>Weiwei Lin</b>, Tiansheng Huang, Ruichao Mo, Qi Mu, Xiumin Wang, Li Shen</p>
+<p class="catalog-venue">ICML <strong class="honor">Spotlight</strong> · PMLR 306, 77402–77437</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=llm">大模型与智能体技术</a><span class="catalog-actions"><a href="https://github.com/Lslland/Surgery">代码</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-Y9VhQm-5nPIC" data-topics="power ts">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.asoc.2026.115789">TFCG: A time-frequency enhanced deep learning model for temperature prediction in air-liquid cooled data centers</a></h3>
-<p class="catalog-authors">Yu Li, Weiwei Lin, Jianpeng Lin, Zhiyu Yan, Junxian Shen, Xiumin Wang</p>
+<p class="catalog-authors">Yu Li, <b>Weiwei Lin</b>, Jianpeng Lin, Zhiyu Yan, Junxian Shen, Xiumin Wang</p>
 <p class="catalog-venue">Applied Soft Computing · 202 · 115789</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a> <a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:Y9VhQm-5nPIC">Scholar</a></span></div>
 </article>
-<article class="catalog-record" id="paper-tspt-2026" data-topics="power" data-alias="TSPT">
+<article class="catalog-record" id="paper-tspt-2026" data-topics="power" data-alias="TSPT" data-selected="1">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.future.2026.108501">TSPT: A two-stage parameter tuning method for HPL-MxP benchmark energy efficiency optimization</a></h3>
-<p class="catalog-authors">Zhiyu Yan, Weiwei Lin, Qi Mu, Jianpeng Lin, Zhihao Li</p>
+<p class="catalog-authors">Zhiyu Yan, <b>Weiwei Lin</b>, Qi Mu, Jianpeng Lin, Zhihao Li</p>
 <p class="catalog-venue">FGCS</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:lbI08cpqPnQC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-KI9T_ytC6pkC" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.future.2026.108855">Unified task profiling and performance interference-aware Makespan and energy scheduling for cloud robotics tasks driven by an improved genetic algorithm</a></h3>
-<p class="catalog-authors">Chennian Xiong, Weiwei Lin, Huikang Huang, Qi Mu, Keqin Li</p>
+<p class="catalog-authors">Chennian Xiong, <b>Weiwei Lin</b>, Huikang Huang, Qi Mu, Keqin Li</p>
 <p class="catalog-venue">Future Generation Computer Systems · 188 · 108855 · 正式卷期为 2027 年</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:KI9T_ytC6pkC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-6ZzL7HXColQC" data-topics="ts">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.asoc.2026.115735">Wave-CompNet: A hybrid wavelet network with an asymmetric architecture for long-term multivariate time series forecasting</a></h3>
-<p class="catalog-authors">Jiapeng Fu, Bo Liu, Shengsheng Lin, Shaomin Tang, Weiwei Lin, Li Zhang</p>
+<p class="catalog-authors">Jiapeng Fu, Bo Liu, Shengsheng Lin, Shaomin Tang, <b>Weiwei Lin</b>, Li Zhang</p>
 <p class="catalog-venue">Applied Soft Computing · 201 · 115735</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:6ZzL7HXColQC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-kUhpeDhEZMUC" data-topics="scheduling fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tmc.2025.3647689">WSDBS: Workflow Scheduling With Dynamic Bandwidth Slicing in Resource-Constrained Edge Computing Environment</a></h3>
-<p class="catalog-authors">Yuebin Huang, Weiwei Lin, Fang Shi, Haotong Zhang, Simon Fong, Bin Wang</p>
+<p class="catalog-authors">Yuebin Huang, <b>Weiwei Lin</b>, Fang Shi, Haotong Zhang, Simon Fong, Bin Wang</p>
 <p class="catalog-venue">IEEE Transactions on Mobile Computing · 25(6) · 8144-8160</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a> <a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:kUhpeDhEZMUC">Scholar</a></span></div>
 </article>
@@ -318,181 +324,181 @@
 <section class="catalog-year" data-year="2025" id="year-2025"><h2>2025</h2>
 <article class="catalog-record" id="scholar-Vr2j17o0sqMC" data-topics="power ts">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tcc.2025.3575790">A Cross-Workload Power Prediction Method Based on Transfer Gaussian Process Regression in Cloud Data Centers</a></h3>
-<p class="catalog-authors">Ruichao Mo, Weiwei Lin, Haocheng Zhong, Minxian Xu, Keqin Li</p>
+<p class="catalog-authors">Ruichao Mo, <b>Weiwei Lin</b>, Haocheng Zhong, Minxian Xu, Keqin Li</p>
 <p class="catalog-venue">IEEE Transactions on Cloud Computing · 13(3) · 910-921</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a> <a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:Vr2j17o0sqMC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-ymY9cBF3mdcC" data-topics="power">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.jobe.2025.112811">A multi-agent reinforcement learning-based method for cooling control optimization in hybrid cooling data centers</a></h3>
-<p class="catalog-authors">Wenjun Lin, Weiwei Lin, Jianpeng Lin, Ligang He, Jiangtao Wang, Hongliang Jiang</p>
+<p class="catalog-authors">Wenjun Lin, <b>Weiwei Lin</b>, Jianpeng Lin, Ligang He, Jiangtao Wang, Hongliang Jiang</p>
 <p class="catalog-venue">Journal of Building Engineering · 108 · 112811</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:ymY9cBF3mdcC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-eI34FqJmdUoC" data-topics="">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tfuzz.2025.3530458">Adaptive Incremental Broad Learning System Based on Interval Type-2 Fuzzy Set With Automatic Determination of Hyperparameters</a></h3>
-<p class="catalog-authors">Haijie Wu, Weiwei Lin, Yuehong Chen, Fang Shi, Wangbo Shen, C. L. Philip Chen</p>
+<p class="catalog-authors">Haijie Wu, <b>Weiwei Lin</b>, Yuehong Chen, Fang Shi, Wangbo Shen, C. L. Philip Chen</p>
 <p class="catalog-venue">IEEE Transactions on Fuzzy Systems · 33(6) · 1713-1725</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:eI34FqJmdUoC">Scholar</a></span></div>
 </article>
-<article class="catalog-record" id="paper-adaptivefl-2025" data-topics="fl" data-alias="AdaptiveFL">
+<article class="catalog-record" id="paper-adaptivefl-2025" data-topics="fl" data-alias="AdaptiveFL" data-selected="1">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/TNNLS.2025.3560656">AdaptiveFL: Communication-Adaptive Federated Learning Under Dynamic Bandwidth</a></h3>
-<p class="catalog-authors">Guozhi Liu, Weiwei Lin, Tiansheng Huang, Fang Shi, Wentai Wu, Li Shen</p>
+<p class="catalog-authors">Guozhi Liu, <b>Weiwei Lin</b>, Tiansheng Huang, Fang Shi, Wentai Wu, Li Shen</p>
 <p class="catalog-venue">IEEE TNNLS</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:pYKElYtJMmwC">Scholar</a> <a href="https://github.com/Lslland/AdaptiveFL">代码</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-N4u4nq0IxgcC" data-topics="scheduling fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tc.2025.3569132">Cacomp: A Cloud-Assisted Collaborative Deep Learning Compiler Framework for DNN Tasks on Edge</a></h3>
-<p class="catalog-authors">Weiwei Lin, Jinhui Lin, Haotong Zhang, Wentai Wu, Weizheng Wu, Zhetao Li, Keqin Li</p>
+<p class="catalog-authors"><b>Weiwei Lin</b>, Jinhui Lin, Haotong Zhang, Wentai Wu, Weizheng Wu, Zhetao Li, Keqin Li</p>
 <p class="catalog-venue">IEEE Transactions on Computers · 74(8) · 2663-2674</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a> <a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:N4u4nq0IxgcC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-M0leSnx2MbUC" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.future.2025.107851">CASR: Optimizing cold start and resources utilization in serverless computing</a></h3>
-<p class="catalog-authors">Yu Chen, Bo Liu, Weiwei Lin, Yulin Guo, Zhiping Peng</p>
+<p class="catalog-authors">Yu Chen, Bo Liu, <b>Weiwei Lin</b>, Yulin Guo, Zhiping Peng</p>
 <p class="catalog-venue">Future Generation Computer Systems · 170 · 107851</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:M0leSnx2MbUC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-n3vGvpFsckwC" data-topics="scheduling fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tmc.2025.3557160">Container Scheduling Strategy Based on Image Layer Reuse and Sequential Arrangement in Mobile Edge Computing</a></h3>
-<p class="catalog-authors">Haijie Wu, Weiwei Lin, Haotong Zhang, Fang Shi, Wangbo Shen, Keqin Li, Albert Y. Zomaya</p>
+<p class="catalog-authors">Haijie Wu, <b>Weiwei Lin</b>, Haotong Zhang, Fang Shi, Wangbo Shen, Keqin Li, Albert Y. Zomaya</p>
 <p class="catalog-venue">IEEE Transactions on Mobile Computing · 24(9) · 8700-8713</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a> <a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:n3vGvpFsckwC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-ji7lAbPyDbYC" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/jiot.2024.3523947">Dynamic Client Selection for Over-the-Air Federated Learning Network</a></h3>
-<p class="catalog-authors">Fang Shi, Weiwei Lin, Chaoda Peng, Cankun Zhong, Dong Wang, Mingyue Cheng</p>
+<p class="catalog-authors">Fang Shi, <b>Weiwei Lin</b>, Chaoda Peng, Cankun Zhong, Dong Wang, Mingyue Cheng</p>
 <p class="catalog-venue">IEEE Internet of Things Journal · 12(12) · 18508-18519</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:ji7lAbPyDbYC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-wSy_KLzO7YEC" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.future.2024.107633">Dynamic neighborhood grouping-based multi-objective scheduling algorithm for workflow in hybrid cloud</a></h3>
-<p class="catalog-authors">Yulin Guo, Bo Liu, Weiwei Lin, Xiaoying Ye, James Z. Wang</p>
+<p class="catalog-authors">Yulin Guo, Bo Liu, <b>Weiwei Lin</b>, Xiaoying Ye, James Z. Wang</p>
 <p class="catalog-venue">Future Generation Computer Systems · 166 · 107633</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:wSy_KLzO7YEC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-Og1tA8FjbJAC" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tetci.2024.3500009">EarlyBirdFL: Leveraging Early Bird Ticket Networks for Enhanced Personalized Learning</a></h3>
-<p class="catalog-authors">Dongdong Li, Weiwei Lin, Wenying Duan, Bo Liu, Victor Chang</p>
+<p class="catalog-authors">Dongdong Li, <b>Weiwei Lin</b>, Wenying Duan, Bo Liu, Victor Chang</p>
 <p class="catalog-venue">IEEE Transactions on Emerging Topics in Computational Intelligence · 9(4) · 2879-2893</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:Og1tA8FjbJAC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-yY3RG6sOEgwC" data-topics="scheduling fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tnsm.2024.3507017">End-Edge-Cloud Heterogeneous Resources Scheduling Method Based on RNN and Particle Swarm Optimization</a></h3>
-<p class="catalog-authors">Haijie Wu, Wangbo Shen, Weiwei Lin, Wei Li, Keqin Li</p>
+<p class="catalog-authors">Haijie Wu, Wangbo Shen, <b>Weiwei Lin</b>, Wei Li, Keqin Li</p>
 <p class="catalog-venue">IEEE Transactions on Network and Service Management · 22(2) · 1664-1676</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a> <a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:yY3RG6sOEgwC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-EaFouW7jFu4C" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tifs.2025.3610241">Fairness-Aware Client Selection and Payment Determination for Differentially Private Federated Learning</a></h3>
-<p class="catalog-authors">Xin Zhao, Xiumin Wang, Weiwei Lin, Wing W. Y. Ng, Kai Liu</p>
+<p class="catalog-authors">Xin Zhao, Xiumin Wang, <b>Weiwei Lin</b>, Wing W. Y. Ng, Kai Liu</p>
 <p class="catalog-venue">IEEE Transactions on Information Forensics and Security · 20 · 9818-9831</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:EaFouW7jFu4C">Scholar</a></span></div>
 </article>
-<article class="catalog-record" id="scholar-qmtmRrLr0tkC" data-topics="power scheduling">
+<article class="catalog-record" id="scholar-qmtmRrLr0tkC" data-topics="power scheduling" data-alias="GAS-MARL" data-selected="1">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.future.2025.107760">GAS-MARL: Green-Aware job Scheduling algorithm for HPC clusters based on Multi-Action Deep Reinforcement Learning</a></h3>
-<p class="catalog-authors">Rui Chen, Weiwei Lin, Huikang Huang, Xiaoying Ye, Zhiping Peng</p>
-<p class="catalog-venue">Future Generation Computer Systems · 167 · 107760</p>
+<p class="catalog-authors">Rui Chen, <b>Weiwei Lin</b>, Huikang Huang, Xiaoying Ye, Zhiping Peng</p>
+<p class="catalog-venue">Future Generation Computer Systems · 167 · 107760 <strong class="honor">Editor’s Choice</strong></p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a> <a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:qmtmRrLr0tkC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-aIdbFUkbNIkC" data-topics="">
 <h3 class="catalog-title"><a href="https://doi.org/10.1089/big.2022.0260">Generic User Behavior: A User Behavior Similarity-Based Recommendation Method</a></h3>
-<p class="catalog-authors">Zhengyang Hu, Weiwei Lin, Xiaoying Ye, Haojun Xu, Haocheng Zhong, Huikang Huang, Xinyang Wang</p>
+<p class="catalog-authors">Zhengyang Hu, <b>Weiwei Lin</b>, Xiaoying Ye, Haojun Xu, Haocheng Zhong, Huikang Huang, Xinyang Wang</p>
 <p class="catalog-venue">Big Data · 13(1) · 3-15</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:aIdbFUkbNIkC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-m4fbC6XIj1kC" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tetci.2025.3526278">K-Core Structure Feature Encoding-Based Enhanced Federated Graph Learning Framework</a></h3>
-<p class="catalog-authors">Dongdong Li, Bo Liu, Chunqiao Yang, Fang Shi, Yunfei Peng, Weiwei Lin</p>
+<p class="catalog-authors">Dongdong Li, Bo Liu, Chunqiao Yang, Fang Shi, Yunfei Peng, <b>Weiwei Lin</b></p>
 <p class="catalog-venue">IEEE Transactions on Emerging Topics in Computational Intelligence · 9(4) · 3097-3111</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:m4fbC6XIj1kC">Scholar</a></span></div>
 </article>
-<article class="catalog-record" id="paper-kairos-2025" data-topics="scheduling" data-alias="Kairos">
+<article class="catalog-record" id="paper-kairos-2025" data-topics="scheduling" data-alias="Kairos" data-selected="1">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/TPDS.2025.3624245">Kairos: Deterministic Scheduling Enhanced by User Collaboration for Deep Learning Workloads</a></h3>
-<p class="catalog-authors">Xinhua Wang, Weiwei Lin, Ruichao Mo, Guozhi Liu, Haijie Wu, Shengjun Tang</p>
+<p class="catalog-authors">Xinhua Wang, <b>Weiwei Lin</b>, Ruichao Mo, Guozhi Liu, Haijie Wu, Shengjun Tang</p>
 <p class="catalog-venue">IEEE TPDS</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:tz746QTLzJkC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-PQEM9vzQD9gC" data-topics="power ts">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.eswa.2025.127845">Learning from imbalance: Cross-server power prediction in large data centers via domain adaptation regression</a></h3>
-<p class="catalog-authors">Ruichao Mo, Weiwei Lin, Guozhi Liu, Haolin Liu, Ligang He</p>
+<p class="catalog-authors">Ruichao Mo, <b>Weiwei Lin</b>, Guozhi Liu, Haolin Liu, Ligang He</p>
 <p class="catalog-venue">Expert Systems with Applications · 287 · 127845</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a> <a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:PQEM9vzQD9gC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-jlhcAiayVhoC" data-topics="power ts">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tsc.2025.3541555">Li-MSA: Power Consumption Prediction of Servers Based on Few-Shot Learning</a></h3>
-<p class="catalog-authors">Saiqin Long, Yuan Li, Zhetao Li, Guoqi Xie, Weiwei Lin, Kenli Li</p>
+<p class="catalog-authors">Saiqin Long, Yuan Li, Zhetao Li, Guoqi Xie, <b>Weiwei Lin</b>, Kenli Li</p>
 <p class="catalog-venue">IEEE Transactions on Services Computing · 18(2) · 926-939</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a> <a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:jlhcAiayVhoC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-I8rxH6phXEkC" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tpds.2025.3626153">MCG-Sched: Multi-Cluster GPU Scheduling for Resource Fragmentation Reduction and Load Balancing</a></h3>
-<p class="catalog-authors">Haijie Wu, Xinhua Wang, Xiaoxuan Luo, Wangbo Shen, Weiwei Lin</p>
+<p class="catalog-authors">Haijie Wu, Xinhua Wang, Xiaoxuan Luo, Wangbo Shen, <b>Weiwei Lin</b></p>
 <p class="catalog-venue">IEEE Transactions on Parallel and Distributed Systems · 36(12) · 2789-2800</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:I8rxH6phXEkC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="paper-mscnet-2025" data-topics="ts" data-alias="MSCNet">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/TSC.2025.3536313">MSCNet: Multi-Scale Network with Convolutions for Long-term Cloud Workload Prediction</a></h3>
-<p class="catalog-authors">Feiyu Zhao, Weiwei Lin, Shengsheng Lin, Shaomin Tang, Keqin Li</p>
+<p class="catalog-authors">Feiyu Zhao, <b>Weiwei Lin</b>, Shengsheng Lin, Shaomin Tang, Keqin Li</p>
 <p class="catalog-venue">IEEE TSC</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:iyewoVqAXLQC">Scholar</a> <a href="https://github.com/ACAT-SCUT/MSCNet">代码</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-nPTYJWkExTIC" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1145/3721427">On Efficiency, Fairness and Security in AI Accelerator Resource Sharing: A Survey</a></h3>
-<p class="catalog-authors">Jiahua Huang, Weiwei Lin, Wentai Wu, Yang Wang, Haocheng Zhong, Xinhua Wang, Keqin Li</p>
+<p class="catalog-authors">Jiahua Huang, <b>Weiwei Lin</b>, Wentai Wu, Yang Wang, Haocheng Zhong, Xinhua Wang, Keqin Li</p>
 <p class="catalog-venue">ACM Computing Surveys · 57(9) · 1-35</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:nPTYJWkExTIC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-hSRAE-fF4OAC" data-topics="ts">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tetci.2024.3502437">PETformer: Long-Term Time Series Forecasting via Placeholder-Enhanced Transformer</a></h3>
-<p class="catalog-authors">Shengsheng Lin, Weiwei Lin, Wentai Wu, Songbo Wang, Yongxiang Wang</p>
+<p class="catalog-authors">Shengsheng Lin, <b>Weiwei Lin</b>, Wentai Wu, Songbo Wang, Yongxiang Wang</p>
 <p class="catalog-venue">IEEE Transactions on Emerging Topics in Computational Intelligence · 9(2) · 1189-1201</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:hSRAE-fF4OAC">Scholar</a> <a href="https://arxiv.org/abs/2308.04791">预印本</a></span></div>
 </article>
 <article class="catalog-record" id="paper-power-supply-survey-2025" data-topics="power" data-alias="数据中心供电管理综述">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/TSUSC.2025.3542779">Power Management Optimization for Data Centers: A Power Supply Perspective</a></h3>
-<p class="catalog-authors">Huikang Huang, Weiwei Lin, Jianpeng Lin, Keqin Li</p>
+<p class="catalog-authors">Huikang Huang, <b>Weiwei Lin</b>, Jianpeng Lin, Keqin Li</p>
 <p class="catalog-venue">IEEE TSUSC · IEEE Transactions on Sustainable Computing 10(4), 784–803, July/August 2025. Online publication: 18 February 2025; current version: 8 August 2025.</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:4Yq6kJLCcecC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="paper-device-runtime-prediction-2025" data-topics="fl" data-alias="异构设备运行时间预测">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/TSC.2024.3520869">Prediction of Heterogeneous Device Task Runtime Based on Edge Server-Oriented Deep Neuro-Fuzzy System</a></h3>
-<p class="catalog-authors">Haijie Wu, Weiwei Lin, Wangbo Shen, Xiumin Wang, C. L. Philip Chen, Keqin Li</p>
+<p class="catalog-authors">Haijie Wu, <b>Weiwei Lin</b>, Wangbo Shen, Xiumin Wang, C. L. Philip Chen, Keqin Li</p>
 <p class="catalog-venue">IEEE TSC</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:2vr6o8x5NLkC">Scholar</a></span></div>
 </article>
-<article class="catalog-record" id="paper-cloud-datasets-survey-2025" data-topics="scheduling" data-alias="云计算数据集综述">
+<article class="catalog-record" id="paper-cloud-datasets-survey-2025" data-topics="scheduling" data-alias="云计算数据集综述" data-selected="1">
 <h3 class="catalog-title"><a href="https://doi.org/10.1145/3719003">Public Datasets for Cloud Computing: A Comprehensive Survey</a></h3>
-<p class="catalog-authors">Guozhi Liu, Weiwei Lin, Haotong Zhang, Jianpeng Lin, Shaoliang Peng, Keqin Li</p>
+<p class="catalog-authors">Guozhi Liu, <b>Weiwei Lin</b>, Haotong Zhang, Jianpeng Lin, Shaoliang Peng, Keqin Li</p>
 <p class="catalog-venue">ACM Computing Surveys</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:R-LXmdHK_14C">Scholar</a> <a href="https://github.com/ACAT-SCUT/Awesome-CloudComputing-Datasets">代码</a></span></div>
 </article>
-<article class="catalog-record" id="paper-synflowfl-2025" data-topics="fl" data-alias="SynFlowFL">
+<article class="catalog-record" id="paper-synflowfl-2025" data-topics="fl" data-alias="SynFlowFL" data-selected="1">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/TETCI.2025.3526941">SynFlowFL: A Dynamic Synaptic Flow Framework for Efficient, Personalized Federated Learning</a></h3>
-<p class="catalog-authors">Dongdong Li, Weiwei Lin, Wentai Wu, Haotong Zhang, Xiumin Wang</p>
+<p class="catalog-authors">Dongdong Li, <b>Weiwei Lin</b>, Wentai Wu, Haotong Zhang, Xiumin Wang</p>
 <p class="catalog-venue">IEEE TETCI</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:wUn16MOA3RoC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="paper-t-vaccine-2025" data-topics="llm" data-alias="T-Vaccine">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/TIFS.2025.3615412">Targeted Vaccine: Safety Alignment for Large Language Models Against Harmful Fine-Tuning via Layer-Wise Perturbation</a></h3>
-<p class="catalog-authors">Guozhi Liu, Weiwei Lin, Qi Mu, Tiansheng Huang, Ruichao Mo, Yuren Tao, Li Shen</p>
+<p class="catalog-authors">Guozhi Liu, <b>Weiwei Lin</b>, Qi Mu, Tiansheng Huang, Ruichao Mo, Yuren Tao, Li Shen</p>
 <p class="catalog-venue">IEEE TIFS</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=llm">大模型与智能体技术</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:wLxue7F8ec0C">Scholar</a> <a href="https://github.com/Lslland/T-Vaccine">代码</a></span></div>
 </article>
-<article class="catalog-record" id="paper-tqnet-2025" data-topics="ts" data-alias="TQNet">
+<article class="catalog-record" id="paper-tqnet-2025" data-topics="ts" data-alias="TQNet" data-selected="1">
 <h3 class="catalog-title"><a href="https://proceedings.mlr.press/v267/lin25e.html">Temporal Query Network for Efficient Multivariate Time Series Forecasting</a></h3>
-<p class="catalog-authors">Shengsheng Lin, Haojun Chen, Haijie Wu, Chunyun Qiu, Weiwei Lin</p>
+<p class="catalog-authors">Shengsheng Lin, Haojun Chen, Haijie Wu, Chunyun Qiu, <b>Weiwei Lin</b></p>
 <p class="catalog-venue">ICML</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:WwIwg2wKZ0QC">Scholar</a> <a href="https://github.com/ACAT-SCUT/TQNet">代码</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-AZju0d2GQJ0C" data-topics="ts">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tsc.2024.3517324">TFEGRU: Time-Frequency Enhanced Gated Recurrent Unit With Attention for Cloud Workload Prediction</a></h3>
-<p class="catalog-authors">Feiyu Zhao, Weiwei Lin, Shengsheng Lin, Haocheng Zhong, Keqin Li</p>
+<p class="catalog-authors">Feiyu Zhao, <b>Weiwei Lin</b>, Shengsheng Lin, Haocheng Zhong, Keqin Li</p>
 <p class="catalog-venue">IEEE Transactions on Services Computing · 18(1) · 467-478</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:AZju0d2GQJ0C">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-rCNdntzdTkkC" data-topics="">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.infsof.2025.107897">Towards imbalanced regression over distributionally biased data: A fast static approach</a></h3>
-<p class="catalog-authors">Wentai Wu, Ligang He, Weiwei Lin, Jinyi Long, Zhiquan Liu, C.L. Philip Chen</p>
+<p class="catalog-authors">Wentai Wu, Ligang He, <b>Weiwei Lin</b>, Jinyi Long, Zhiquan Liu, C.L. Philip Chen</p>
 <p class="catalog-venue">Information and Software Technology · 188 · 107897</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:rCNdntzdTkkC">Scholar</a></span></div>
 </article>
@@ -572,93 +578,94 @@
 <section class="catalog-year" data-year="2024" id="year-2024"><h2>2024</h2>
 <article class="catalog-record" id="scholar-RtRctb2lSbAC" data-topics="power">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.suscom.2024.100977">A multi-agent reinforcement learning-based method for server energy efficiency optimization combining DVFS and dynamic fan control</a></h3>
-<p class="catalog-authors">Wenjun Lin, Weiwei Lin, Jianpeng Lin, Haocheng Zhong, Jiangtao Wang, Ligang He</p>
+<p class="catalog-authors">Wenjun Lin, <b>Weiwei Lin</b>, Jianpeng Lin, Haocheng Zhong, Jiangtao Wang, Ligang He</p>
 <p class="catalog-venue">Sustainable Computing: Informatics and Systems · 42 · 100977</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:RtRctb2lSbAC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-oPLKW5k6eA4C" data-topics="power">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.suscom.2024.100989">A systematic review of green-aware management techniques for sustainable data center</a></h3>
-<p class="catalog-authors">Weiwei Lin, Jianpeng Lin, Zhiping Peng, Huikang Huang, Wenjun Lin, Keqin Li</p>
+<p class="catalog-authors"><b>Weiwei Lin</b>, Jianpeng Lin, Zhiping Peng, Huikang Huang, Wenjun Lin, Keqin Li</p>
 <p class="catalog-venue">Sustainable Computing: Informatics and Systems · 42 · 100989</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:oPLKW5k6eA4C">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-BOlwja0KXvYC" data-topics="">
 <h3 class="catalog-title"><a href="https://doi.org/10.1002/spe.3382">AMORA: An Advanced Malleable and Operational Framework for Performance Prediction of Big Data Systems</a></h3>
-<p class="catalog-authors">Weiwei Lin, Haojun Xu, Haocheng Zhong, Fan Chen, Zhengyang Hu</p>
+<p class="catalog-authors"><b>Weiwei Lin</b>, Haojun Xu, Haocheng Zhong, Fan Chen, Zhengyang Hu</p>
 <p class="catalog-venue">Software: Practice and Experience · 55(3) · 491-523</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:BOlwja0KXvYC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-X9ykpCP0fEIC" data-topics="ts">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.eswa.2023.121520">Attention-based CNN–LSTM for high-frequency multiple cryptocurrency trend prediction</a></h3>
-<p class="catalog-authors">Peng Peng, Yuehong Chen, Weiwei Lin, James Z. Wang</p>
+<p class="catalog-authors">Peng Peng, Yuehong Chen, <b>Weiwei Lin</b>, James Z. Wang</p>
 <p class="catalog-venue">Expert Systems with Applications · 237 · 121520</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:X9ykpCP0fEIC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-mel-f30kHHgC" data-topics="ts">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.iot.2023.101049">Cocv: A compression algorithm for time-series data with continuous constant values in IoT-based monitoring systems</a></h3>
-<p class="catalog-authors">Shengsheng Lin, Weiwei Lin, Keyi Wu, Songbo Wang, Minxian Xu, James Z. Wang</p>
+<p class="catalog-authors">Shengsheng Lin, <b>Weiwei Lin</b>, Keyi Wu, Songbo Wang, Minxian Xu, James Z. Wang</p>
 <p class="catalog-venue">Internet of Things · 25 · 101049</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:mel-f30kHHgC">Scholar</a></span></div>
 </article>
-<article class="catalog-record" id="paper-cyclenet-2024" data-topics="ts" data-alias="CycleNet">
+<article class="catalog-record" id="paper-cyclenet-2024" data-topics="ts" data-alias="CycleNet" data-selected="1">
+<a class="method" href="assets/cyclenet-overview.png"><img alt="CycleNet方法图" src="assets/cyclenet-overview.png" loading="lazy"></a>
 <h3 class="catalog-title"><a href="https://arxiv.org/abs/2409.18479">CycleNet: Enhancing Time Series Forecasting through Modeling Periodic Patterns</a></h3>
-<p class="catalog-authors">Shengsheng Lin, Weiwei Lin, Xinyi Hu, Wentai Wu, Ruichao Mo, Haocheng Zhong</p>
-<p class="catalog-venue">NeurIPS · Spotlight</p>
-<div class="catalog-meta"><a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:OzeSX8-yOCQC">Scholar</a> <a href="https://github.com/ACAT-SCUT/CycleNet">代码</a> <a href="https://mp.weixin.qq.com/s/dQwAWjqS-eQsSn_kRweZLA">推文</a></span></div>
-<details class="catalog-detail"><summary>论文说明</summary><p>显式建模周期模式，通过周期与残差分解增强时序预测。</p><a href="assets/cyclenet-overview.png"><img src="assets/cyclenet-overview.png" alt="论文方法示意图" loading="lazy"></a></details>
+<p class="catalog-authors">Shengsheng Lin, <b>Weiwei Lin</b>, Xinyi Hu, Wentai Wu, Ruichao Mo, Haocheng Zhong</p>
+<p class="catalog-venue">NeurIPS <strong class="honor">Spotlight</strong></p>
+<div class="catalog-meta"><a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://arxiv.org/pdf/2409.18479">PDF</a> <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:OzeSX8-yOCQC">Scholar</a> <a href="https://github.com/ACAT-SCUT/CycleNet">代码</a> <a href="https://mp.weixin.qq.com/s/dQwAWjqS-eQsSn_kRweZLA">推文</a></span></div>
+<details class="catalog-detail"><summary>论文说明</summary><p>显式建模周期模式，通过周期与残差分解增强时序预测。</p></details>
 </article>
-<article class="catalog-record" id="paper-tevp-2024" data-topics="power scheduling" data-alias="TEVP">
+<article class="catalog-record" id="paper-tevp-2024" data-topics="power scheduling" data-alias="TEVP" data-selected="1">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.future.2024.07.020">Energy-aware virtual machine placement based on a holistic thermal model for cloud data centers</a></h3>
-<p class="catalog-authors">Jianpeng Lin, Weiwei Lin, Wentai Wu, Wenjun Lin, Keqin Li</p>
-<p class="catalog-venue">FGCS</p>
+<p class="catalog-authors">Jianpeng Lin, <b>Weiwei Lin</b>, Wentai Wu, Wenjun Lin, Keqin Li</p>
+<p class="catalog-venue">FGCS <strong class="honor">Editor’s Choice</strong></p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a> <a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:jmjb1lOE9QIC">Scholar</a> <a href="https://github.com/ACAT-SCUT/TEVP">代码</a> <a href="https://www2.scut.edu.cn/cs/2026/0427/c39840a625692/page.htm">推文</a></span></div>
 </article>
 <article class="catalog-record" id="paper-hpcsight-2024" data-topics="">
 <h3 class="catalog-title"><a href="https://doi.org/10.2139/ssrn.4896637">HPCSight: Fusing Intelligence with Usability in High-Performance Computing System Monitoring</a></h3>
-<p class="catalog-authors">Xiaoxuan Luo, Weiwei Lin, Fan Chen, Haocheng Zhong</p>
+<p class="catalog-authors">Xiaoxuan Luo, <b>Weiwei Lin</b>, Fan Chen, Haocheng Zhong</p>
 <p class="catalog-venue">SSRN · 预印本</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=300&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:Vno172sVVMwC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-2v_ZtQDX9iAC" data-topics="ts">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tetci.2023.3290027">HybridAD: A Hybrid Model-Driven Anomaly Detection Approach for Multivariate Time Series</a></h3>
-<p class="catalog-authors">Weiwei Lin, Songbo Wang, Wentai Wu, Dongdong Li, Albert Y. Zomaya</p>
+<p class="catalog-authors"><b>Weiwei Lin</b>, Songbo Wang, Wentai Wu, Dongdong Li, Albert Y. Zomaya</p>
 <p class="catalog-venue">IEEE Transactions on Emerging Topics in Computational Intelligence · 8(1) · 866-878</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:2v_ZtQDX9iAC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-dAp6zn-oMfAC" data-topics="">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tce.2024.3440406">Joint AoI-Aware UAVs Trajectory Planning and Data Collection in UAV-Based IoT Systems: A Deep Reinforcement Learning Approach</a></h3>
-<p class="catalog-authors">Xiongbing Xiao, Xiumin Wang, Weiwei Lin</p>
+<p class="catalog-authors">Xiongbing Xiao, Xiumin Wang, <b>Weiwei Lin</b></p>
 <p class="catalog-venue">IEEE Transactions on Consumer Electronics · 70(4) · 6484-6495</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:dAp6zn-oMfAC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-QVtou7C4vgoC" data-topics="scheduling fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tnsm.2024.3456568">Reliable Task Offloading in Sustainable Edge Computing with Imperfect Channel State Information</a></h3>
-<p class="catalog-authors">Peng Peng, Wentai Wu, Weiwei Lin, Fan Zhang, Yongheng Liu, Keqin Li</p>
+<p class="catalog-authors">Peng Peng, Wentai Wu, <b>Weiwei Lin</b>, Fan Zhang, Yongheng Liu, Keqin Li</p>
 <p class="catalog-venue">IEEE Transactions on Network and Service Management · 21(6) · 6423-6436</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a> <a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:QVtou7C4vgoC">Scholar</a></span></div>
 </article>
-<article class="catalog-record" id="paper-sparsetsf-2024" data-topics="ts" data-alias="SparseTSF 会议版">
+<article class="catalog-record" id="paper-sparsetsf-2024" data-topics="ts" data-alias="SparseTSF 会议版" data-selected="1">
 <h3 class="catalog-title"><a href="https://proceedings.mlr.press/v235/lin24n.html">SparseTSF: Modeling Long-term Time Series Forecasting with 1k Parameters</a></h3>
-<p class="catalog-authors">Shengsheng Lin, Weiwei Lin, Wentai Wu, Haojun Chen, Junjie Yang</p>
-<p class="catalog-venue">ICML · Oral</p>
+<p class="catalog-authors">Shengsheng Lin, <b>Weiwei Lin</b>, Wentai Wu, Haojun Chen, Junjie Yang</p>
+<p class="catalog-venue">ICML <strong class="honor">Oral</strong> <strong class="honor">ESI 高被引论文</strong></p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:hQUaER0FWQ4C">Scholar</a> <a href="https://github.com/lss-1138/SparseTSF">代码</a> <a href="https://mp.weixin.qq.com/s?__biz=MzkyMTY1MTEzNg==&amp;mid=2247491744&amp;idx=1&amp;sn=42402180154eef68ca0ea1664a7911db&amp;chksm=c182f20ff6f57b198d93abfea2ba1e9b276cd5bf795e961e733024578f2630435711b2a000f0#rd">推文</a></span></div>
 <details class="catalog-detail"><summary>论文说明</summary><p>通过跨周期稀疏预测分离周期性与趋势，以极少参数完成长时间序列预测。</p><a href="#paper-sparsetsf-2026">查看 IEEE TPAMI 期刊扩展版</a></details>
 </article>
 <article class="catalog-record" id="scholar-c59VksA5Vz4C" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tmc.2024.3427709">The Analysis and Optimization of Volatile Clients in Over-the-Air Federated Learning</a></h3>
-<p class="catalog-authors">Fang Shi, Weiwei Lin, Xiumin Wang, Keqin Li, Albert Y. Zomaya</p>
+<p class="catalog-authors">Fang Shi, <b>Weiwei Lin</b>, Xiumin Wang, Keqin Li, Albert Y. Zomaya</p>
 <p class="catalog-venue">IEEE Transactions on Mobile Computing · 23(12) · 13144-13157</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:c59VksA5Vz4C">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="paper-thermal-modeling-review-2024" data-topics="power">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/TSUSC.2023.3346332">Thermal Modeling and Thermal-Aware Energy Saving Methods for Cloud Data Centers: A Review</a></h3>
-<p class="catalog-authors">Jianpeng Lin, Weiwei Lin, Huikang Huang, Wenjun Lin, Keqin Li</p>
+<p class="catalog-authors">Jianpeng Lin, <b>Weiwei Lin</b>, Huikang Huang, Wenjun Lin, Keqin Li</p>
 <p class="catalog-venue">IEEE TSUSC</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:ZqE1mSdD_DYC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-s9ia6_kGH2AC" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tetci.2023.3345366">Time-Sensitive Federated Learning With Heterogeneous Training Intensity: A Deep Reinforcement Learning Approach</a></h3>
-<p class="catalog-authors">Weijian Pan, Xiumin Wang, Pan Zhou, Weiwei Lin</p>
+<p class="catalog-authors">Weijian Pan, Xiumin Wang, Pan Zhou, <b>Weiwei Lin</b></p>
 <p class="catalog-venue">IEEE Transactions on Emerging Topics in Computational Intelligence · 8(2) · 1402-1415</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:s9ia6_kGH2AC">Scholar</a></span></div>
 </article>
@@ -696,49 +703,49 @@
 <section class="catalog-year" data-year="2023" id="year-2023"><h2>2023</h2>
 <article class="catalog-record" id="scholar-27LrP4qxOz0C" data-topics="power">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tcc.2023.3308927">An Energy-Efficient Tuning Method for Cloud Servers Combining DVFS and Parameter Optimization</a></h3>
-<p class="catalog-authors">Weiwei Lin, Xiaoxuan Luo, ChunKi Li, Jiechao Liang, Guokai Wu, Keqin Li</p>
+<p class="catalog-authors"><b>Weiwei Lin</b>, Xiaoxuan Luo, ChunKi Li, Jiechao Liang, Guokai Wu, Keqin Li</p>
 <p class="catalog-venue">IEEE Transactions on Cloud Computing · 11(4) · 3643-3655</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:27LrP4qxOz0C">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-An6A6Jpfc1oC" data-topics="ts">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.eswa.2022.118908">An interpretable intuitionistic fuzzy inference model for stock prediction</a></h3>
-<p class="catalog-authors">Weiming Wang, Weiwei Lin, Yiming Wen, Xiaozheng Lai, Peng Peng, Yi Zhang, Keqin Li</p>
+<p class="catalog-authors">Weiming Wang, <b>Weiwei Lin</b>, Yiming Wen, Xiaozheng Lai, Peng Peng, Yi Zhang, Keqin Li</p>
 <p class="catalog-venue">Expert Systems with Applications · 213 · 118908</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:An6A6Jpfc1oC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-g5Ck-dwhA_QC" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1002/spe.3232">An optimal container update method for edge‐cloud collaboration</a></h3>
-<p class="catalog-authors">Haotong Zhang, Weiwei Lin, Rong Xie, Shenghai Li, Zhiyan Dai, James Z. Wang</p>
+<p class="catalog-authors">Haotong Zhang, <b>Weiwei Lin</b>, Rong Xie, Shenghai Li, Zhiyan Dai, James Z. Wang</p>
 <p class="catalog-venue">Software: Practice and Experience · 54(4) · 617-634</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:g5Ck-dwhA_QC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-JTqpx9DYBaYC" data-topics="">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/twc.2022.3232891">Efficient Client Selection Based on Contextual Combinatorial Multi-Arm Bandits</a></h3>
-<p class="catalog-authors">Fang Shi, Weiwei Lin, Lisheng Fan, Xiazhi Lai, Xiumin Wang</p>
+<p class="catalog-authors">Fang Shi, <b>Weiwei Lin</b>, Lisheng Fan, Xiazhi Lai, Xiumin Wang</p>
 <p class="catalog-venue">IEEE Transactions on Wireless Communications · 22(8) · 5265-5277</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:JTqpx9DYBaYC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-EPG8bYD4jVwC" data-topics="">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tii.2022.3206817">Evolving Deep Multiple Kernel Learning Networks Through Genetic Algorithms</a></h3>
-<p class="catalog-authors">Wangbo Shen, Weiwei Lin, Yulei Wu, Fang Shi, Wentai Wu, Keqin Li</p>
+<p class="catalog-authors">Wangbo Shen, <b>Weiwei Lin</b>, Yulei Wu, Fang Shi, Wentai Wu, Keqin Li</p>
 <p class="catalog-venue">IEEE Transactions on Industrial Informatics · 19(2) · 1569-1580</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:EPG8bYD4jVwC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-QsaTk4IG4EwC" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tpds.2023.3265588">FedProf: Selective Federated Learning based on Distributional Representation Profiling</a></h3>
-<p class="catalog-authors">Wentai Wu, Ligang He, Weiwei Lin, Carsten Maple</p>
+<p class="catalog-authors">Wentai Wu, Ligang He, <b>Weiwei Lin</b>, Carsten Maple</p>
 <p class="catalog-venue">IEEE Transactions on Parallel and Distributed Systems · 1-12</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:QsaTk4IG4EwC">Scholar</a> <a href="https://arxiv.org/abs/2102.01733">预印本</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-Xl6nMSl579sC" data-topics="">
 <h3 class="catalog-title"><a href="https://doi.org/10.1007/s11276-023-03330-8">Generation of high-order random key matrix for Hill Cipher encryption using the modular multiplicative inverse of triangular matrices</a></h3>
-<p class="catalog-authors">Yuehong Chen, Rong Xie, Haotong Zhang, Dongdong Li, Weiwei Lin</p>
+<p class="catalog-authors">Yuehong Chen, Rong Xie, Haotong Zhang, Dongdong Li, <b>Weiwei Lin</b></p>
 <p class="catalog-venue">Wireless Networks · 30(6) · 5697-5707</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:Xl6nMSl579sC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-UuEBAcK4md4C" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1145/3573009">Performance Interference of Virtual Machines: A Survey</a></h3>
-<p class="catalog-authors">Weiwei Lin, Chennian Xiong, Wentai Wu, Fang Shi, Keqin Li, Minxian Xu</p>
+<p class="catalog-authors"><b>Weiwei Lin</b>, Chennian Xiong, Wentai Wu, Fang Shi, Keqin Li, Minxian Xu</p>
 <p class="catalog-venue">ACM Computing Surveys · 55(12) · 1-37</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:UuEBAcK4md4C">Scholar</a></span></div>
 </article>
@@ -824,55 +831,55 @@
 <section class="catalog-year" data-year="2022" id="year-2022"><h2>2022</h2>
 <article class="catalog-record" id="scholar-raTqNPD5sRQC" data-topics="">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.jpdc.2022.05.007">A GAN-based method for time-dependent cloud workload generation</a></h3>
-<p class="catalog-authors">Weiwei Lin, Kun Yao, Lan Zeng, Fagui Liu, Chun Shan, Xiaobin Hong</p>
+<p class="catalog-authors"><b>Weiwei Lin</b>, Kun Yao, Lan Zeng, Fagui Liu, Chun Shan, Xiaobin Hong</p>
 <p class="catalog-venue">Journal of Parallel and Distributed Computing · 168 · 33-44</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:raTqNPD5sRQC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-jgBuDB5drN8C" data-topics="power fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/jiot.2021.3119866">Adaptive Processor Frequency Adjustment for Mobile-Edge Computing With Intermittent Energy Supply</a></h3>
-<p class="catalog-authors">Tiansheng Huang, Weiwei Lin, Xiaobin Hong, Xiumin Wang, Qingbo Wu, Rui Li, Ching-Hsien Hsu, Albert Y. Zomaya</p>
+<p class="catalog-authors">Tiansheng Huang, <b>Weiwei Lin</b>, Xiaobin Hong, Xiumin Wang, Qingbo Wu, Rui Li, Ching-Hsien Hsu, Albert Y. Zomaya</p>
 <p class="catalog-venue">IEEE Internet of Things Journal · 9(10) · 7446-7462</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a> <a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:jgBuDB5drN8C">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-u-coK7KVo8oC" data-topics="power scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tsc.2019.2961082">An On-Line Virtual Machine Consolidation Strategy for Dual Improvement in Performance and Energy Conservation of Server Clusters in Cloud Data Centers</a></h3>
-<p class="catalog-authors">Weiwei Lin, Wentai Wu, Ligang He</p>
+<p class="catalog-authors"><b>Weiwei Lin</b>, Wentai Wu, Ligang He</p>
 <p class="catalog-venue">IEEE Transactions on Services Computing · 15(2) · 766-777</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a> <a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:u-coK7KVo8oC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-O0nohqN1r9EC" data-topics="">
 <h3 class="catalog-title"><a href="https://doi.org/10.1002/int.22791">BenchSubset: A framework for selecting benchmark subsets based on consensus clustering</a></h3>
-<p class="catalog-authors">Hongping Zhan, Weiwei Lin, Feiqiao Mao, Minxian Xu, Guangxin Wu, Guokai Wu, Jianzhuo Li</p>
+<p class="catalog-authors">Hongping Zhan, <b>Weiwei Lin</b>, Feiqiao Mao, Minxian Xu, Guangxin Wu, Guokai Wu, Jianzhuo Li</p>
 <p class="catalog-venue">International Journal of Intelligent Systems · 37(8) · 5248-5271</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:O0nohqN1r9EC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-oi2SiIJ9l4AC" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1002/int.22879">Contribution‐based Federated Learning client selection</a></h3>
-<p class="catalog-authors">Weiwei Lin, Yinhai Xu, Bo Liu, Dongdong Li, Tiansheng Huang, Fang Shi</p>
+<p class="catalog-authors"><b>Weiwei Lin</b>, Yinhai Xu, Bo Liu, Dongdong Li, Tiansheng Huang, Fang Shi</p>
 <p class="catalog-venue">International Journal of Intelligent Systems · 37(10) · 7235-7260</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:oi2SiIJ9l4AC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-PVgj2kMGcgYC" data-topics="ts">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tkde.2020.3035685">Developing an Unsupervised Real-Time Anomaly Detection Scheme for Time Series With Multi-Seasonality</a></h3>
-<p class="catalog-authors">Wentai Wu, Ligang He, Weiwei Lin, Yi Su, Yuhua Cui, Carsten Maple, Stephen Jarvis</p>
+<p class="catalog-authors">Wentai Wu, Ligang He, <b>Weiwei Lin</b>, Yi Su, Yuhua Cui, Carsten Maple, Stephen Jarvis</p>
 <p class="catalog-venue">IEEE Transactions on Knowledge and Data Engineering · 34(9) · 4147-4160</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:PVgj2kMGcgYC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-w0F2JDEymm0C" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tetci.2022.3146871">Heterogeneous Semi-Asynchronous Federated Learning in Internet of Things: A Multi-Armed Bandit Approach</a></h3>
-<p class="catalog-authors">Shuai Chen, Xiumin Wang, Pan Zhou, Weiwei Wu, Weiwei Lin, Zhenyu Wang</p>
+<p class="catalog-authors">Shuai Chen, Xiumin Wang, Pan Zhou, Weiwei Wu, <b>Weiwei Lin</b>, Zhenyu Wang</p>
 <p class="catalog-venue">IEEE Transactions on Emerging Topics in Computational Intelligence · 6(5) · 1113-1124</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:w0F2JDEymm0C">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-jL-93Qbq4QoC" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/jiot.2022.3172113">Stochastic Client Selection for Federated Learning With Volatile Clients</a></h3>
-<p class="catalog-authors">Tiansheng Huang, Weiwei Lin, Li Shen, Keqin Li, Albert Y. Zomaya</p>
+<p class="catalog-authors">Tiansheng Huang, <b>Weiwei Lin</b>, Li Shen, Keqin Li, Albert Y. Zomaya</p>
 <p class="catalog-venue">IEEE Internet of Things Journal · 9(20) · 20055-20070</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:jL-93Qbq4QoC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-kF1pexMAQbMC" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/jiot.2022.3195073">VFedCS: Optimizing Client Selection for Volatile Federated Learning</a></h3>
-<p class="catalog-authors">Fang Shi, Chunchao Hu, Weiwei Lin, Lisheng Fan, Tiansheng Huang, Wentai Wu</p>
+<p class="catalog-authors">Fang Shi, Chunchao Hu, <b>Weiwei Lin</b>, Lisheng Fan, Tiansheng Huang, Wentai Wu</p>
 <p class="catalog-venue">IEEE Internet of Things Journal · 9(24) · 24995-25010</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:kF1pexMAQbMC">Scholar</a></span></div>
 </article>
@@ -969,43 +976,43 @@
 <section class="catalog-year" data-year="2021" id="year-2021"><h2>2021</h2>
 <article class="catalog-record" id="paper-elman-server-power-2021" data-topics="power">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/TCC.2019.2922379">A Power Consumption Model for Cloud Servers Based on Elman Neural Network</a></h3>
-<p class="catalog-authors">Wentai Wu, Weiwei Lin, Ligang He, Guangxin Wu, Ching-Hsien Hsu</p>
+<p class="catalog-authors">Wentai Wu, <b>Weiwei Lin</b>, Ligang He, Guangxin Wu, Ching-Hsien Hsu</p>
 <p class="catalog-venue">IEEE TCC</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:fFSKOagxvKUC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-Dem6FJhTUoYC" data-topics="power">
 <h3 class="catalog-title"><a href="https://doi.org/10.1007/s11227-021-03805-5">A survey of energy-saving technologies in cloud data centers</a></h3>
-<p class="catalog-authors">Huiwen Cheng, Bo Liu, Weiwei Lin, Zehua Ma, Keqin Li, Ching-Hsien Hsu</p>
+<p class="catalog-authors">Huiwen Cheng, Bo Liu, <b>Weiwei Lin</b>, Zehua Ma, Keqin Li, Ching-Hsien Hsu</p>
 <p class="catalog-venue">The Journal of Supercomputing · 77(11) · 13385-13420</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:Dem6FJhTUoYC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-Ak0FvsSvgGUC" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tcyb.2020.2989309">An Ant Colony Optimization-Based Multiobjective Service Replicas Placement Strategy for Fog Computing</a></h3>
-<p class="catalog-authors">Tiansheng Huang, Weiwei Lin, Chennian Xiong, Rui Pan, Jingxuan Huang</p>
+<p class="catalog-authors">Tiansheng Huang, <b>Weiwei Lin</b>, Chennian Xiong, Rui Pan, Jingxuan Huang</p>
 <p class="catalog-venue">IEEE Transactions on Cybernetics · 51(11) · 5595-5608</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:Ak0FvsSvgGUC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-NyGDZy8z5eUC" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tpds.2020.3040887">An Efficiency-Boosting Client Selection Scheme for Federated Learning With Fairness Guarantee</a></h3>
-<p class="catalog-authors">Tiansheng Huang, Weiwei Lin, Wentai Wu, Ligang He, Keqin Li, Albert Y. Zomaya</p>
+<p class="catalog-authors">Tiansheng Huang, <b>Weiwei Lin</b>, Wentai Wu, Ligang He, Keqin Li, Albert Y. Zomaya</p>
 <p class="catalog-venue">IEEE Transactions on Parallel and Distributed Systems · 32(7) · 1552-1564</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:NyGDZy8z5eUC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-MAUkC_7iAq8C" data-topics="">
 <h3 class="catalog-title"><a href="https://doi.org/10.1007/s10586-021-03315-2">Deep-profiling: a deep neural network model for scholarly Web user profiling</a></h3>
-<p class="catalog-authors">Weiwei Lin, Haojun Xu, Jianzhuo Li, Ziming Wu, Zhengyang Hu, Victor Chang, James Z. Wang</p>
+<p class="catalog-authors"><b>Weiwei Lin</b>, Haojun Xu, Jianzhuo Li, Ziming Wu, Zhengyang Hu, Victor Chang, James Z. Wang</p>
 <p class="catalog-venue">Cluster Computing · 26(3) · 1753-1766</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:MAUkC_7iAq8C">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-ZzlSgRqYykMC" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tc.2020.2994391">SAFA: A Semi-Asynchronous Protocol for Fast Federated Learning With Low Overhead</a></h3>
-<p class="catalog-authors">Wentai Wu, Ligang He, Weiwei Lin, Rui Mao, Carsten Maple, Stephen Jarvis</p>
+<p class="catalog-authors">Wentai Wu, Ligang He, <b>Weiwei Lin</b>, Rui Mao, Carsten Maple, Stephen Jarvis</p>
 <p class="catalog-venue">IEEE Transactions on Computers · 70(5) · 655-668</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:ZzlSgRqYykMC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-LgRImbQfgY4C" data-topics="">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tmc.2020.3000234">Stable Task Assignment for Mobile Crowdsensing With Budget Constraint</a></h3>
-<p class="catalog-authors">Chenxin Dai, Xiumin Wang, Kai Liu, Deyu Qi, Weiwei Lin, Pan Zhou</p>
+<p class="catalog-authors">Chenxin Dai, Xiumin Wang, Kai Liu, Deyu Qi, <b>Weiwei Lin</b>, Pan Zhou</p>
 <p class="catalog-venue">IEEE Transactions on Mobile Computing · 20(12) · 3439-3452</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:LgRImbQfgY4C">Scholar</a></span></div>
 </article>
@@ -1079,31 +1086,31 @@
 <section class="catalog-year" data-year="2020" id="year-2020"><h2>2020</h2>
 <article class="catalog-record" id="scholar-GtLg2Ama23sC" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tcc.2017.2773078">A Reinforcement Learning-Based Mixed Job Scheduler Scheme for Grid or IaaS Cloud</a></h3>
-<p class="catalog-authors">Delong Cui, Zhiping Peng, Jianbin Xiong, Bo Xu, Weiwei Lin</p>
+<p class="catalog-authors">Delong Cui, Zhiping Peng, Jianbin Xiong, Bo Xu, <b>Weiwei Lin</b></p>
 <p class="catalog-venue">IEEE Transactions on Cloud Computing · 8(4) · 1030-1039</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:GtLg2Ama23sC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-fbc8zXXH2BUC" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/access.2019.2961786">A Virtual Machine Consolidation Algorithm Based on Ant Colony System and Extreme Learning Machine for Cloud Data Center</a></h3>
-<p class="catalog-authors">Fagui Liu, Zhenjiang Ma, Bin Wang, Weiwei Lin</p>
+<p class="catalog-authors">Fagui Liu, Zhenjiang Ma, Bin Wang, <b>Weiwei Lin</b></p>
 <p class="catalog-venue">IEEE Access · 8 · 53-67</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:fbc8zXXH2BUC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-KbBQZpvPDL4C" data-topics="power">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/tsusc.2019.2910129">An Artificial Neural Network Approach to Power Consumption Model Construction for Servers in Cloud Data Centers</a></h3>
-<p class="catalog-authors">Weiwei Lin, Guangxin Wu, Xinyang Wang, Keqin Li</p>
+<p class="catalog-authors"><b>Weiwei Lin</b>, Guangxin Wu, Xinyang Wang, Keqin Li</p>
 <p class="catalog-venue">IEEE Transactions on Sustainable Computing · 5(3) · 329-340</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:KbBQZpvPDL4C">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-2tRrZ1ZAMYUC" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1007/s10586-020-03176-1">Budget-deadline constrained approach for scientific workflows scheduling in a cloud environment</a></h3>
-<p class="catalog-authors">Naqin Zhou, Weiwei Lin, Wei Feng, Fang Shi, Xiongwen Pang</p>
+<p class="catalog-authors">Naqin Zhou, <b>Weiwei Lin</b>, Wei Feng, Fang Shi, Xiongwen Pang</p>
 <p class="catalog-venue">Cluster Computing · 26(3) · 1737-1751</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:2tRrZ1ZAMYUC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-gVv57TyPmFsC" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1002/nem.2092">K‐PSO: An improved PSO‐based container scheduling algorithm for big data applications</a></h3>
-<p class="catalog-authors">Bo Liu, Jiawei Li, Weiwei Lin, Weihua Bai, Pengfei Li, Qian Gao</p>
+<p class="catalog-authors">Bo Liu, Jiawei Li, <b>Weiwei Lin</b>, Weihua Bai, Pengfei Li, Qian Gao</p>
 <p class="catalog-venue">International Journal of Network Management · 31(2)</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:gVv57TyPmFsC">Scholar</a></span></div>
 </article>
@@ -1159,31 +1166,31 @@
 <section class="catalog-year" data-year="2019" id="year-2019"><h2>2019</h2>
 <article class="catalog-record" id="scholar-LhH-TYMQEocC" data-topics="ts">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/access.2019.2946223">A Dual-Attention-Based Stock Price Trend Prediction Model With Dual Features</a></h3>
-<p class="catalog-authors">Yingxuan Chen, Weiwei Lin, James Z. Wang</p>
+<p class="catalog-authors">Yingxuan Chen, <b>Weiwei Lin</b>, James Z. Wang</p>
 <p class="catalog-venue">IEEE Access · 7 · 148047-148058</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=ts">时间序列</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:LhH-TYMQEocC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-OcBU2YAGkTUC" data-topics="fl">
 <h3 class="catalog-title"><a href="https://doi.org/10.1007/s11265-019-1444-5">A Latency-Aware Multiple Data Replicas Placement Strategy for Fog Computing</a></h3>
-<p class="catalog-authors">Tiansheng Huang, Weiwei Lin, Yin Li, LiGang He, ShaoLiang Peng</p>
+<p class="catalog-authors">Tiansheng Huang, <b>Weiwei Lin</b>, Yin Li, LiGang He, ShaoLiang Peng</p>
 <p class="catalog-venue">Journal of Signal Processing Systems · 91(10) · 1191-1204</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=fl">边缘智能与联邦学习</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:OcBU2YAGkTUC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-yMeIxYmEMEAC" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/access.2019.2926352">A Multi-Dimensional Resource Scheduling Strategy Based on Multilateral Complementarity</a></h3>
-<p class="catalog-authors">Weihua Bai, Jiaxian Zhu, Huibing Zhang, Weiwei Lin, Jianqing Xi</p>
+<p class="catalog-authors">Weihua Bai, Jiaxian Zhu, Huibing Zhang, <b>Weiwei Lin</b>, Jianqing Xi</p>
 <p class="catalog-venue">IEEE Access · 7 · 88481-88503</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=200&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:yMeIxYmEMEAC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-GFxP56DSvIMC" data-topics="">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/access.2019.2910239">Predicting Long-Term Scientific Impact Based on Multi-Field Feature Extraction</a></h3>
-<p class="catalog-authors">Ziming Wu, Weiwei Lin, Pan Liu, Jingbang Chen, Li Mao</p>
+<p class="catalog-authors">Ziming Wu, <b>Weiwei Lin</b>, Pan Liu, Jingbang Chen, Li Mao</p>
 <p class="catalog-venue">IEEE Access · 7 · 51759-51770</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;cstart=100&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:GFxP56DSvIMC">Scholar</a></span></div>
 </article>
 <article class="catalog-record" id="scholar-OP4eGU-M3BUC" data-topics="scheduling">
 <h3 class="catalog-title"><a href="https://doi.org/10.1007/s10723-019-09499-7">Scheduling Algorithms for Heterogeneous Cloud Environment: Main Resource Load Balancing Algorithm and Time Balancing Algorithm</a></h3>
-<p class="catalog-authors">Weiwei Lin, Gaofeng Peng, Xinran Bian, Siyao Xu, Victor Chang, Yin Li</p>
+<p class="catalog-authors"><b>Weiwei Lin</b>, Gaofeng Peng, Xinran Bian, Siyao Xu, Victor Chang, Yin Li</p>
 <p class="catalog-venue">Journal of Grid Computing · 17(4) · 699-726</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=scheduling">算力与算电</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:OP4eGU-M3BUC">Scholar</a></span></div>
 </article>
@@ -1226,7 +1233,7 @@
 <section class="catalog-year" data-year="2018" id="year-2018"><h2>2018</h2>
 <article class="catalog-record" id="scholar-2VqYfGB8ITEC" data-topics="power">
 <h3 class="catalog-title"><a href="https://doi.org/10.1016/j.ins.2018.08.032">A cloud server energy consumption measurement system for heterogeneous cloud environments</a></h3>
-<p class="catalog-authors">Weiwei Lin, Haoyu Wang, Yufeng Zhang, Deyu Qi, James Z. Wang, Victor Chang</p>
+<p class="catalog-authors"><b>Weiwei Lin</b>, Haoyu Wang, Yufeng Zhang, Deyu Qi, James Z. Wang, Victor Chang</p>
 <p class="catalog-venue">Information Sciences · 468 · 47-62</p>
 <div class="catalog-meta"><a class="catalog-tag" href="?topic=power">绿色计算</a><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:2VqYfGB8ITEC">Scholar</a></span></div>
 </article>
@@ -1294,7 +1301,7 @@
 <section class="catalog-year" data-year="2017" id="year-2017"><h2>2017</h2>
 <article class="catalog-record" id="scholar-Ri6SYOTghG4C" data-topics="">
 <h3 class="catalog-title"><a href="https://doi.org/10.1109/access.2017.2738069">An Ensemble Random Forest Algorithm for Insurance Big Data Analysis</a></h3>
-<p class="catalog-authors">Weiwei Lin, Ziming Wu, Longxin Lin, Angzhan Wen, Jin Li</p>
+<p class="catalog-authors"><b>Weiwei Lin</b>, Ziming Wu, Longxin Lin, Angzhan Wen, Jin Li</p>
 <p class="catalog-venue">IEEE Access · 5 · 16568-16575</p>
 <div class="catalog-meta"><span class="catalog-tag catalog-unclassified">其他成果</span><span class="catalog-actions"><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=IWsha94AAAAJ&amp;pagesize=100&amp;citation_for_view=IWsha94AAAAJ:Ri6SYOTghG4C">Scholar</a></span></div>
 </article>

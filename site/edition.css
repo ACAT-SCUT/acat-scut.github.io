@@ -1,0 +1,159 @@
+:root {
+  --bg:#fff;
+  --accent:#12528c;
+  --text:#202e40;
+  --muted:#54677c;
+  --line:#d7e2ec;
+  --blue-soft:#edf5fc;
+  --ink:#102e4b;
+}
+body {border-top:3px solid #144e7e}
+h1,h2,h3,.lab-name {color:var(--ink)}
+h1 {font-weight:720;letter-spacing:.025em}
+.page-shell {padding-top:34px}
+.sidebar {top:37px}
+.site-nav a {min-height:38px;padding-left:14px}
+.site-nav a:hover {background:#f3f7fb;text-decoration:none}
+.sidebar-lead {margin-top:14px;padding-top:16px;padding-bottom:10px}
+.sidebar-resources {gap:3px 10px}
+.sidebar-resources a:after {content:"↗";font-size:.75em;color:#65809a;margin-left:5px}
+.sidebar-wechat {margin-top:14px;padding-top:14px}
+.sidebar-wechat a {width:112px}
+.about {position:relative;isolation:isolate}
+.about:before {
+ content:"";position:absolute;inset:0 0 auto auto;width:44%;height:84px;
+ background:url(assets/signal.svg) right center/contain no-repeat;
+ mask-image:linear-gradient(90deg,transparent,#000 45%,#000 92%,transparent);
+ z-index:-1
+}
+.home-page .english-name {font:20px/1.45 Georgia,serif;color:#456585;margin:0 0 16px}
+.numbers,.metrics {display:flex;align-items:center}
+.numbers {padding:13px 0;margin:17px 0;border-block:1px solid var(--line);color:var(--muted);font-size:14px}
+.numbers>span {padding-right:4%;letter-spacing:.08em}
+.metrics {flex:1;margin:0}
+.metrics div {display:flex;flex-direction:column-reverse;flex:1;padding-left:6%;border-left:1px solid var(--line)}
+.metrics dd {margin:0;font:600 29px/1.18 Georgia,serif;color:#144f82}
+.metrics small {font:500 13px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;margin-left:5px}
+.metrics dt {margin-top:4px;font-size:13px}
+.metrics a {color:inherit}
+summary {cursor:pointer;color:var(--accent);font-weight:550;font-size:14px;width:fit-content}
+.profile p {margin:8px 0}
+.section-heading h2,.roster-group h3 {letter-spacing:.035em}
+.home-page .section-heading,.research-area .section-heading {display:flex;align-items:center;gap:18px}
+.home-page .section-heading:after,.research-area .section-heading:after {content:"";flex:1;height:1px;background:var(--line-section)}
+.section-link {order:1;text-decoration:none}
+.home-page .section {border:0;margin-top:24px;padding-top:0}
+.home-page .news-list li {padding:5px 0}
+.news-list time {font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#536e88}
+.news-archive {margin-left:80px}
+.home-page .research-row {padding-block:14px}
+.home-page .research-row h3 a {color:var(--accent);text-decoration:none}
+.home-page .research-row h3 a:hover {text-decoration:underline}
+.home-page .research-row p {font-size:15px;color:var(--text)}
+.research-projects ul {padding-left:1.25em;margin:5px 0}
+.jump,.research-index {display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;border-block:1px solid var(--line);padding:11px 0;margin-bottom:20px}
+.research-area {border:none;padding-top:0;margin-top:28px}
+.direction-body {display:grid;grid-template-columns:minmax(0,1fr) 30%;gap:24px;align-items:center}
+.direction-body p {margin-bottom:8px}
+.scheme img {width:100%;height:auto}
+.research-evidence li {margin:4px 0}
+.research-evidence li span:not(.research-project-note) {font-size:13px;color:#446480;white-space:nowrap}
+.research-evidence a {font-weight:550}
+.research-filter-link {display:inline-block;margin-top:6px}
+.research-filter-link:after {content:" →"}
+.catalog-tools {margin:0 0 11px}
+.catalog-tools label:first-child {flex:1}
+.catalog-tools label:last-child {color:var(--accent);cursor:pointer}
+#featured {min-height:0;width:16px;height:16px;accent-color:var(--accent)}
+.catalog-filters {gap:4px 6px}
+.catalog-year h2 {font:600 26px/1.45 Georgia,serif;border-bottom:1px solid var(--line)}
+.catalog-record {padding:16px 0}
+.catalog-title {font-size:17px}
+.catalog-title a {color:var(--ink)}
+.catalog-authors b {font-weight:600;color:var(--text)}
+.catalog-venue {color:var(--accent)}
+.honor {font-weight:600;color:#9a481b;margin-left:6px}
+.catalog-tag {background:#f2f6fa;border:0;padding:2px 7px}
+.catalog-actions a+a {border-left:1px solid var(--line);padding-left:9px}
+.roster-cohort h4 {color:var(--accent)}
+.roster-group h3 {font-size:19px}
+.roster-degree h5 {font-size:13px}
+#graduate-admissions .graduate-admissions-links {display:flex;flex-wrap:wrap;gap:12px 26px}
+#postdoc h3 {color:var(--accent);margin-top:20px}
+@media(min-width:1101px){
+ .sidebar {padding-right:20px;border-right:1px solid var(--line)}
+ .page-shell {grid-template-columns:240px minmax(0,1fr);gap:40px}
+}
+@media(max-width:1000px){
+ .about:before {width:30%}
+ .direction-body {display:block}
+ .scheme img {max-width:272px;margin:12px auto}
+ .metrics div {padding-left:3%}
+ .numbers>span {padding-right:2%}
+}
+@media(max-width:850px){
+ .about:before {display:none}
+ .metrics dd {font-size:23px}
+ .metrics dt,.metrics small {font-size:12px}
+ .numbers {display:block;padding-top:8px}
+ .numbers>span {display:block;margin-bottom:6px;font-size:12px}
+ .metrics div:first-child {padding:0;border:none}
+ .catalog-tools {gap:8px}
+ .catalog-tools label:first-child {flex-basis:100%}
+ .catalog-tools input {width:100%}
+}
+@media(max-width:800px){
+ .back-to-top-page:not(.publication-page) .page-content,.catalog-page .page-content {padding-inline-end:0}
+ .back-to-top {right:6px;bottom:10px;opacity:.84}
+}
+@media(max-width:600px){
+ html {scrollbar-gutter:auto}
+ .page-shell {padding-top:12px}
+ .sidebar {position:relative;top:0;margin-bottom:16px}
+ .site-nav a {padding-left:0;min-height:41px}
+ .more {position:absolute;top:1px;right:0;border:0;background:none;color:var(--accent);font:inherit;font-size:13px;padding:10px 0 10px 8px}
+ .more:after {content:" ＋"}
+ .more[aria-expanded=true]:after {content:" －"}
+ .sidebar-wechat {margin-top:0;padding-top:6px}
+ .sidebar-wechat a {width:88px}
+ .home-page .english-name {font-size:16px;margin-bottom:12px}
+ .about p,.direction-body p {font-size:15px;line-height:1.7}
+ .home-page .section {margin-top:18px}
+ .home-page .section-heading {gap:10px}
+ .news-list time {font-size:12px}
+ .news-archive {margin-left:0}
+ .catalog-filters button {font-size:13px;padding:5px 4px}
+ .catalog-tools input,.catalog-tools select {font-size:16px}
+ .catalog-title {font-size:16px}
+ .metrics div {flex:auto}
+ .metrics small {margin-left:2px}
+ .metrics dd {font-size:21px}
+ .metrics dt {font-size:11px}
+ .catalog-record {padding-block:13px}
+ .jump,.research-index {gap:6px 14px;font-size:14px}
+}
+.metrics dd,.catalog-year h2 {font-family:"Helvetica Neue",Arial,sans-serif;font-variant-numeric:lining-nums tabular-nums}
+.research-evidence .works {list-style:none;padding:0;margin:7px 0}
+.works li {display:grid;grid-template-columns:minmax(190px,30%) 1fr;gap:12px;border-top:1px solid var(--line-soft);padding:7px 0;margin:0;line-height:1.6}
+.works li span {display:inline-block;margin-left:3px}
+.catalog-record:not([hidden]) {display:flow-root}
+.method {float:right;width:21%;margin:0 0 8px 18px}
+.method img {width:100%;height:100px;object-fit:contain}
+.catalog-page .page-head {display:flex;align-items:baseline;gap:8px 20px;flex-wrap:wrap;margin-bottom:14px}
+.catalog-page .page-head p {margin:0;font-size:14px}
+@media(max-width:1000px) {
+ .works li {display:block}
+ .works li div+div {font-size:14px;margin-top:2px}
+}
+@media(max-width:800px){
+ .back-to-top {inline-size:35px;block-size:35px}
+ .method {float:none;display:block;width:180px;margin:0 0 10px}
+ .method img {object-position:left}
+}
+@media(max-width:600px){
+ .catalog-page .page-head {gap:4px 14px}
+ .catalog-page .page-head p {font-size:12px}
+ .catalog-year {margin-top:8px}
+ .catalog-count {margin:7px 0}
+ .catalog-page .page-head h1 {margin-bottom:0}
+}
