@@ -313,7 +313,7 @@ def main():
         for asset in assets:
             version_asset(page, asset)
     for page in SITE.glob("*.html"):
-        for asset in ("edition.css", "edition.js"):
+        for asset in ("edition.css", "edition.js", "atmosphere.css", "atmosphere.js"):
             version_asset(page.name, asset)
     print(f'Built {len(directions)} research sections and {len(catalog["records"])} publication records.')
 
