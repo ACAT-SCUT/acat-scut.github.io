@@ -186,10 +186,8 @@ dialog.study,dialog.study button,.skip-link {background:var(--bg);color:var(--in
  .about h1 {font-size:33px}
 }
 
-/* Keep the live count secondary to the content and clear of the floating return link. */
+/* Keep the live count clear of the floating return link. */
 footer {align-items:center;gap:6px 12px}
-.site-visit-count {height:17px;width:auto;filter:grayscale(1);opacity:.76}
-[data-theme=dark] .site-visit-count {filter:grayscale(1) brightness(1.22);opacity:.88}
 @media(max-width:800px){
   .back-to-top-page footer {padding-bottom:56px}
 }
