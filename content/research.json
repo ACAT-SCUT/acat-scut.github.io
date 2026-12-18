@@ -76,6 +76,7 @@
       }
     ],
     "featured": [
+      "paper-ridebench-2027",
       "paper-sparsetsf-2026",
       "paper-cyclenet-2024",
       "paper-tqnet-2025"

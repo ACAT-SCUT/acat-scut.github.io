@@ -3,6 +3,42 @@
     "month": "2026-12",
     "parts": [
       {
+        "text": "团队论文 "
+      },
+      {
+        "text": "RideBench",
+        "url": "publications.html#paper-ridebench-2027"
+      },
+      {
+        "text": " 被 ICLR 2027 录用。该工作提出大规模网约车时序预测基准，评估天气、节假日和大型活动对预测的影响。"
+      },
+      {
+        "text": " "
+      },
+      {
+        "text": "论文",
+        "url": "https://arxiv.org/abs/2610.11164"
+      },
+      {
+        "text": " · "
+      },
+      {
+        "text": "数据集",
+        "url": "https://outreach.didichuxing.com/opendata/datasets"
+      },
+      {
+        "text": " · "
+      },
+      {
+        "text": "代码",
+        "url": "https://github.com/ACAT-SCUT/ridebench"
+      }
+    ]
+  },
+  {
+    "month": "2026-12",
+    "parts": [
+      {
         "text": "热烈祝贺 2025 级博士生"
       },
       {

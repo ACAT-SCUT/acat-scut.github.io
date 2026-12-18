@@ -41,3 +41,5 @@
 论文入口图标使用 Lucide，许可见 [lucide-LICENSE.txt](../site/assets/lucide-LICENSE.txt)。
 
 - 2026-12-12 根据林老师提供的消息补录吴海杰项目获资助、肖湘玺与都端阳论文获 AAAI 2027 录用两条动态。论文按会议年份列入 2027 年，待刊出后补正式链接。此次未重新同步 Scholar。
+
+- 2026-12-18 根据作者提供的 OpenReview 录用决定（2026-12-17，Accept）补录 [RideBench](https://openreview.net/forum?id=9yBpZHu6LY)，按 ICLR 2027 归档。未重新同步 Scholar。

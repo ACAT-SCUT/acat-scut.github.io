@@ -10,6 +10,34 @@
   },
   "records": [
     {
+      "id": "paper-ridebench-2027",
+      "title": "RideBench: A Large-Scale Exogenous-Aware Benchmark for Ride-Hailing Time Series Forecasting",
+      "authors": "Shengsheng Lin, Jing Hu, Zhengyang Hu, Jiazheng Sun, Zichun Cao, Siwei Sun, Zhichao Zou, Enyun Yu, Dongdong Li, Xinyi Hu, Weiwei Lin",
+      "venue": "ICLR",
+      "year": 2027,
+      "url": "https://openreview.net/forum?id=9yBpZHu6LY",
+      "topics": [
+        "ts"
+      ],
+      "short": "RideBench",
+      "publication_detail": "已录用",
+      "summary": "基于覆盖 200 个区域、历时四年的网约车合成数据，评测 30 余种方法在 1 周和 8 周预测任务中的表现。",
+      "links": [
+        {
+          "label": "论文",
+          "url": "https://arxiv.org/abs/2610.11164"
+        },
+        {
+          "label": "数据集",
+          "url": "https://outreach.didichuxing.com/opendata/datasets"
+        },
+        {
+          "label": "代码",
+          "url": "https://github.com/ACAT-SCUT/ridebench"
+        }
+      ]
+    },
+    {
       "id": "paper-personalized-safety-2027",
       "title": "Benchmarking and Improving Dynamic Personalized Safety Calibration from Evolving Conversation Histories",
       "authors": "Xiangxi Xiao, Duanyang Du, Wenxuan Shen, Guozhi Liu, Jiayue Dai, Huiling Zhu, Zhuangxin Lin, Weiwei Lin",
