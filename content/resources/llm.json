@@ -1,0 +1,300 @@
+[
+  {
+    "title": "基础教材与课程",
+    "items": [
+      [
+        "云计算与 AI 应用技术",
+        "林伟伟著，涵盖云计算、大数据平台、神经网络与云服务器能耗建模等案例。",
+        {
+          "出版社": "https://www.tup.tsinghua.edu.cn/booksCenter/book_08494101.html"
+        },
+        true
+      ],
+      [
+        "机器学习 · 南瓜书",
+        "Datawhale 对周志华《机器学习》中主要公式的推导与注释。",
+        {
+          "配套资料": "https://github.com/datawhalechina/pumpkin-book"
+        }
+      ],
+      [
+        "统计学习方法（第 2 版）",
+        "李航著，介绍感知机、支持向量机、隐马尔可夫模型等统计学习方法。",
+        {
+          "书目": "https://www.tup.com.cn/booksCenter/book_08132901.html"
+        }
+      ],
+      [
+        "Deep Learning",
+        "Goodfellow、Bengio 与 Courville 合著，覆盖优化、正则化和深度生成模型。",
+        {
+          "在线阅读": "https://www.deeplearningbook.org/"
+        }
+      ],
+      [
+        "动手学深度学习",
+        "中文交互式教材，将神经网络、注意力机制与多种框架的实现并列呈现。",
+        {
+          "中文版": "https://zh.d2l.ai/"
+        }
+      ],
+      [
+        "Machine Learning Specialization",
+        "吴恩达主讲，涵盖监督学习、神经网络、推荐系统和强化学习。",
+        {
+          "课程": "https://www.coursera.org/specializations/machine-learning-introduction"
+        }
+      ],
+      [
+        "Keras Code Examples",
+        "按自然语言处理、视觉和生成建模等主题整理的示例代码。",
+        {
+          "案例": "https://keras.io/examples/"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "语言模型架构与训练",
+    "items": [
+      [
+        "大语言模型",
+        "赵鑫等编写的中文教材，系统介绍预训练、指令微调、对齐与模型评测。",
+        {
+          "书籍": "https://llmbook-zh.github.io/"
+        }
+      ],
+      [
+        "Stanford CS336",
+        "从分词、Transformer 和优化器到训练系统、数据处理与扩展规律的课程资料。",
+        {
+          "课程": "https://cs336.stanford.edu/"
+        }
+      ],
+      [
+        "Attention Is All You Need",
+        "Transformer 原论文，介绍多头注意力、位置编码与编码器和解码器结构。",
+        {
+          "论文": "https://arxiv.org/abs/1706.03762"
+        }
+      ],
+      [
+        "Transformers",
+        "涵盖语言与多模态模型的权重加载、分词、训练与生成接口。",
+        {
+          "文档": "https://huggingface.co/docs/transformers/",
+          "代码": "https://github.com/huggingface/transformers"
+        }
+      ],
+      [
+        "AI Guide and Demos",
+        "中文示例集，覆盖 API 调用、本地模型部署与微调。",
+        {
+          "代码": "https://github.com/Hoper-J/AI-Guide-and-Demos-zh_CN"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "高效微调与偏好对齐",
+    "items": [
+      [
+        "LoRA",
+        "冻结预训练权重，用低秩矩阵表示微调过程中的权重变化。",
+        {
+          "论文": "https://arxiv.org/abs/2106.09685",
+          "代码": "https://github.com/microsoft/LoRA"
+        }
+      ],
+      [
+        "QLoRA",
+        "在量化后的基础模型上训练低秩适配器，降低微调显存需求。",
+        {
+          "论文": "https://arxiv.org/abs/2305.14314",
+          "代码": "https://github.com/artidoro/qlora"
+        }
+      ],
+      [
+        "PEFT",
+        "Hugging Face 参数高效微调库，支持训练、保存和加载适配器。",
+        {
+          "文档": "https://huggingface.co/docs/peft/quicktour",
+          "代码": "https://github.com/huggingface/peft"
+        }
+      ],
+      [
+        "TRL",
+        "提供监督微调、直接偏好优化与强化学习等训练方法。",
+        {
+          "文档": "https://huggingface.co/docs/trl/",
+          "代码": "https://github.com/huggingface/trl"
+        }
+      ],
+      [
+        "LLaMA-Factory",
+        "用统一配置管理多种语言与多模态模型的微调、量化和导出。",
+        {
+          "代码": "https://github.com/hiyouga/LlamaFactory"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "智能体与工具调用",
+    "items": [
+      [
+        "Hello-Agents",
+        "Datawhale 中文开源教材，介绍智能体架构、记忆、工具调用与多智能体协作。",
+        {
+          "教材": "https://github.com/datawhalechina/hello-agents"
+        }
+      ],
+      [
+        "Agents Course",
+        "Hugging Face 的智能体课程，以工具、动作和观测解释智能体的执行过程。",
+        {
+          "课程": "https://huggingface.co/learn/agents-course/en/unit1/introduction"
+        }
+      ],
+      [
+        "smolagents",
+        "支持用代码或结构化工具调用表达智能体动作的轻量框架。",
+        {
+          "代码": "https://github.com/huggingface/smolagents"
+        }
+      ],
+      [
+        "LangGraph",
+        "用状态图组织多步任务，支持中断、人工审核与恢复执行。",
+        {
+          "代码": "https://github.com/langchain-ai/langgraph"
+        }
+      ],
+      [
+        "Model Context Protocol",
+        "定义模型应用与外部工具、数据资源和提示模板交互的协议。",
+        {
+          "规范": "https://modelcontextprotocol.io/docs/getting-started/intro"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "数据治理与多模态应用",
+    "items": [
+      [
+        "DataFlow",
+        "用可组合的数据处理算子构建清洗、过滤、合成和质量评估流程。",
+        {
+          "代码": "https://github.com/OpenDCAI/DataFlow"
+        }
+      ],
+      [
+        "LLM Universe",
+        "面向中文知识库问答的教程，涉及文档切分、向量检索与回答生成。",
+        {
+          "教程": "https://github.com/datawhalechina/llm-universe"
+        }
+      ],
+      [
+        "Qwen3-VL",
+        "视觉语言模型系列，提供图像、文档和视频理解的推理示例。",
+        {
+          "代码": "https://github.com/QwenLM/Qwen3-VL"
+        }
+      ],
+      [
+        "Ragas",
+        "分别评估检索上下文的相关性、生成回答的忠实性与正确性。",
+        {
+          "代码": "https://github.com/vibrantlabsai/ragas"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "推理服务与能效",
+    "items": [
+      [
+        "vLLM",
+        "以分页管理键值缓存，配合连续批处理提高并发请求的吞吐量。",
+        {
+          "代码": "https://github.com/vllm-project/vllm",
+          "文档": "https://docs.vllm.ai/"
+        }
+      ],
+      [
+        "SGLang",
+        "支持前缀缓存复用、结构化输出与多模态模型推理。",
+        {
+          "代码": "https://github.com/sgl-project/sglang"
+        }
+      ],
+      [
+        "CodeCarbon",
+        "估计训练或推理过程中的能源消耗与碳排放，可记录不同硬件的用量。",
+        {
+          "代码": "https://github.com/mlco2/codecarbon"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "能力与安全评测",
+    "items": [
+      [
+        "LM Evaluation Harness",
+        "按标准化任务定义比较不同语言模型的少样本表现。",
+        {
+          "代码": "https://github.com/EleutherAI/lm-evaluation-harness"
+        }
+      ],
+      [
+        "OpenCompass",
+        "汇集多类中英文评测任务，支持推理、打分与跨模型结果汇总。",
+        {
+          "代码": "https://github.com/open-compass/opencompass"
+        }
+      ],
+      [
+        "SafetyBench",
+        "以中英文多项选择题评估语言模型对不同安全问题的判断能力。",
+        {
+          "代码": "https://github.com/thu-coai/SafetyBench"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "团队开源成果",
+    "items": [
+      [
+        "Surgery",
+        "利用注意力汇聚现象，缓解有害微调对大语言模型安全性的影响。",
+        {
+          "论文": "https://proceedings.mlr.press/v306/liu26cf.html",
+          "代码": "https://github.com/Lslland/Surgery"
+        },
+        true
+      ],
+      [
+        "Double-Bench",
+        "从文档检索与回答生成两个环节分析检索增强生成系统的评测问题。",
+        {
+          "论文": "https://doi.org/10.1609/aaai.v40i39.40574",
+          "代码": "https://github.com/ACAT-SCUT/Double-Bench"
+        },
+        true
+      ],
+      [
+        "ExFairS",
+        "从用户体验出发研究在线大模型推理服务中的资源分配公平性。",
+        {
+          "论文": "https://ojs.aaai.org/index.php/AAAI/article/view/40946",
+          "代码": "https://github.com/dadiaokua/ExFairS"
+        },
+        true
+      ]
+    ]
+  }
+]

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f3d75">
+<meta name="description" content="时序预测模型与应用相关学习资料，涵盖教材与综述、团队开源成果、经典模型与外生变量、时序基础模型、数据集与评测基准、预测框架与工具、异常检测与缺失数据。">
+<meta property="og:title" content="时序预测模型与应用 · 学习资料 · ACAT @ SCUT">
+<meta property="og:description" content="时序预测模型与应用相关学习资料，涵盖教材与综述、团队开源成果、经典模型与外生变量、时序基础模型、数据集与评测基准、预测框架与工具、异常检测与缺失数据。">
+<meta property="og:type" content="website">
+<title>时序预测模型与应用 · 学习资料 · ACAT @ SCUT</title>
+<link rel="canonical" href="https://acat-scut.github.io/resources/ts.html">
+<link rel="icon" href="../assets/acat-logo.png">
+<link rel="stylesheet" href="../styles.css?v=bd7c4815ee">
+<link rel="stylesheet" href="../pages.css?v=d1b7051040">
+<link rel="stylesheet" href="../sidebar.css?v=d7eed27a1a">
+<link rel="stylesheet" href="../layout.css?v=a8a45fa4ff">
+<link rel="stylesheet" href="../publication-layout.css?v=7112abb340">
+<script src="../site-visit-counter.js" defer></script>
+<link rel="stylesheet" href="../edition.css?v=91791356c7">
+<script defer src="../edition.js?v=e64b79a6fc"></script>
+<link rel="stylesheet" href="../atmosphere.css?v=05ce821530">
+<script src="../atmosphere.js?v=9065f8343a"></script>
+<link rel="stylesheet" href="../library.css?v=96cca362b6">
+<script defer src="../library.js?v=5847152811"></script>
+</head>
+<body class="back-to-top-page library">
+<div id="page-top" tabindex="-1" role="region" aria-label="页首"></div>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="page-shell">
+<aside class="sidebar" aria-label="ACAT 团队概览">
+  <div class="lab-identity">
+    <a class="lab-mark" href="../index.html" aria-label="ACAT 首页"><img class="lab-logo" src="../assets/acat-logo-transparent.png" width="52" height="52" alt=""></a>
+    <div>
+      <a class="lab-name" href="../index.html">ACAT <span>@ SCUT</span></a>
+      <p class="lab-chinese">先进计算体系结构团队</p>
+    </div>
+    <p class="affiliation">华南理工大学</p>
+  </div>
+  <nav class="site-nav" aria-label="网站导航">
+    <a href="../index.html">首页</a>
+    <a href="../research.html" aria-current="page">研究方向</a>
+    <a href="../publications.html">论文成果</a>
+    <a href="../people.html">团队成员</a>
+    <a href="../join.html">加入我们</a>
+  </nav>
+  <div class="sidebar-lead">
+    <img class="advisor-portrait" src="../assets/weiwei-lin.jpg" width="42" height="42" alt="">
+    <div class="advisor-identity">
+      <a class="advisor-name" href="../people.html#team-lead">林伟伟 <span lang="en">Weiwei Lin</span></a>
+      <p><span>团队负责人</span><span>教授、博士生导师</span></p>
+    </div>
+  </div>
+  <button hidden class="more" aria-controls="links" aria-expanded="false">常用链接</button>
+  <div id="links"><nav class="sidebar-resources" aria-label="常用链接">
+    <a href="https://www.scholat.com/linweiwei">学者网</a>
+    <a href="https://www2.scut.edu.cn/cs/2017/0629/c22284a328098/page.htm">学院主页</a>
+    <a href="https://scholar.google.com/citations?user=IWsha94AAAAJ">谷歌学术</a>
+    <a href="https://github.com/ACAT-SCUT">GitHub</a>
+  </nav>
+  <figure class="sidebar-wechat">
+    <figcaption><span>团队微信公众号</span><strong>ABC学术技术分享</strong></figcaption>
+    <a href="../assets/abc-wechat-qrcode.png" aria-label="查看团队微信公众号二维码原图">
+      <img src="../assets/abc-wechat-qrcode.png" width="430" height="430" alt="ABC学术技术分享微信公众号二维码">
+    </a>
+  </figure></div>
+</aside>
+<div class="page-content">
+<main id="main" tabindex="-1">
+<header class="library-head">
+<div class="crumb"><a href="../research.html#ts">研究方向</a> <span>/</span> 相关学习资料</div>
+<h1>时序预测模型与应用</h1>
+<img src="../assets/reading-ts.svg" alt="" width="240" height="80">
+</header>
+<nav class="subjects" aria-label="切换研究方向"><a href="power.html" aria-label="绿色计算"><span>绿色计算</span><span>节能</span></a><a href="scheduling.html" aria-label="算力与算电"><span>算力与算电</span><span>调度</span></a><a href="llm.html" aria-label="大模型与智能体"><span>大模型与智能体</span><span>大模型</span></a><a href="ts.html" aria-label="时序预测" aria-current="page"><span>时序预测</span><span>时序</span></a><a href="fl.html" aria-label="边缘与联邦"><span>边缘与联邦</span><span>边缘与联邦</span></a></nav>
+<div class="library-grid">
+<nav class="contents" aria-label="资料分类"><strong>本页目录</strong><a href="#part-1">教材与综述</a><a href="#part-2">团队开源成果</a><a href="#part-3">经典模型与外生变量</a><a href="#part-4">时序基础模型</a><a href="#part-5">数据集与评测基准</a><a href="#part-6">预测框架与工具</a><a href="#part-7">异常检测与缺失数据</a>
+<a class="papers" href="../publications.html?topic=ts">本方向论文 →</a></nav>
+<div class="shelf">
+<div class="find" hidden><label><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="搜索本方向资料" aria-label="搜索本方向资料"></label><output aria-live="polite"></output></div>
+<p class="empty" hidden>未找到相关资料，请更换关键词。</p>
+<section id="part-1"><h2><span>01</span>教材与综述</h2>
+<ul><li><h3>Forecasting: Principles and Practice</h3><p>Hyndman 与 Athanasopoulos 的开放教材，涵盖时序分解、指数平滑、ARIMA 和预测区间。</p><div class="destinations"><a href="https://otexts.com/fpp3/" target="_blank" rel="noopener noreferrer" aria-label="Forecasting: Principles and Practice · 英文版">英文版</a><a href="https://otexts.com/fpp3cn/" target="_blank" rel="noopener noreferrer" aria-label="Forecasting: Principles and Practice · 中文版">中文版</a></div></li>
+<li><h3>Time Series Forecasting with Deep Learning</h3><p>从单步到多步预测，梳理深度模型的结构、概率输出和可解释性。</p><div class="destinations"><a href="https://arxiv.org/abs/2004.13408" target="_blank" rel="noopener noreferrer" aria-label="Time Series Forecasting with Deep Learning · 综述">综述</a></div></li>
+<li><h3>Large Language Models for Time Series</h3><p>按任务与适配方式梳理语言模型处理时序数据的研究。</p><div class="destinations"><a href="https://arxiv.org/abs/2402.01801" target="_blank" rel="noopener noreferrer" aria-label="Large Language Models for Time Series · 综述">综述</a></div></li>
+<li><h3>TSFpaper</h3><p>按模型结构和应用领域整理时间序列与时空预测论文。</p><div class="destinations"><a href="https://github.com/ddz16/TSFpaper" target="_blank" rel="noopener noreferrer" aria-label="TSFpaper · 索引">索引</a></div></li></ul></section>
+<section id="part-2"><h2><span>02</span>团队开源成果</h2>
+<ul><li><h3>SparseTSF<small>ACAT</small></h3><p>跨周期采样将长序列拆成较短的子序列，以少量参数完成长期预测。</p><div class="destinations"><a href="https://proceedings.mlr.press/v235/lin24n.html" target="_blank" rel="noopener noreferrer" aria-label="SparseTSF · ICML">ICML</a><a href="https://doi.org/10.1109/TPAMI.2025.3602445" target="_blank" rel="noopener noreferrer" aria-label="SparseTSF · TPAMI">TPAMI</a><a href="https://github.com/lss-1138/SparseTSF" target="_blank" rel="noopener noreferrer" aria-label="SparseTSF · 代码">代码</a></div></li>
+<li><h3>CycleNet<small>ACAT</small></h3><p>用可学习的周期模板分离重复模式，预测剩余变化后再恢复周期分量。</p><div class="destinations"><a href="https://arxiv.org/abs/2409.18479" target="_blank" rel="noopener noreferrer" aria-label="CycleNet · 论文">论文</a><a href="https://github.com/ACAT-SCUT/CycleNet" target="_blank" rel="noopener noreferrer" aria-label="CycleNet · 代码">代码</a></div></li>
+<li><h3>SegRNN<small>ACAT</small></h3><p>以序列片段作为循环网络的输入单元，减少长序列预测中的递归步数。</p><div class="destinations"><a href="https://ieeexplore.ieee.org/document/11313095" target="_blank" rel="noopener noreferrer" aria-label="SegRNN · 论文">论文</a><a href="https://github.com/lss-1138/SegRNN" target="_blank" rel="noopener noreferrer" aria-label="SegRNN · 代码">代码</a></div></li>
+<li><h3>TQNet<small>ACAT</small></h3><p>借助时间查询向量建模多变量序列中的时间规律与变量依赖。</p><div class="destinations"><a href="https://proceedings.mlr.press/v267/lin25e.html" target="_blank" rel="noopener noreferrer" aria-label="TQNet · 论文">论文</a><a href="https://github.com/ACAT-SCUT/TQNet" target="_blank" rel="noopener noreferrer" aria-label="TQNet · 代码">代码</a></div></li>
+<li><h3>RideBench<small>ACAT</small></h3><p>网约车预测基准，覆盖天气、节假日与大型活动影响。合成数据由滴滴开放平台提供。</p><div class="destinations"><a href="https://arxiv.org/abs/2610.11164" target="_blank" rel="noopener noreferrer" aria-label="RideBench · 论文">论文</a><a href="https://outreach.didichuxing.com/opendata/datasets" target="_blank" rel="noopener noreferrer" aria-label="RideBench · 数据集">数据集</a><a href="https://github.com/ACAT-SCUT/ridebench" target="_blank" rel="noopener noreferrer" aria-label="RideBench · 代码">代码</a></div></li></ul></section>
+<section id="part-3"><h2><span>03</span>经典模型与外生变量</h2>
+<ul><li><h3>DLinear</h3><p>将序列分解为趋势项和剩余项，分别用线性映射预测。</p><div class="destinations"><a href="https://arxiv.org/abs/2205.13504" target="_blank" rel="noopener noreferrer" aria-label="DLinear · 论文">论文</a><a href="https://github.com/cure-lab/LTSF-Linear" target="_blank" rel="noopener noreferrer" aria-label="DLinear · 代码">代码</a></div></li>
+<li><h3>PatchTST</h3><p>将相邻时间点切成片段作为 Transformer 的输入，各通道共享模型参数。</p><div class="destinations"><a href="https://arxiv.org/abs/2211.14730" target="_blank" rel="noopener noreferrer" aria-label="PatchTST · 论文">论文</a><a href="https://github.com/yuqinie98/PatchTST" target="_blank" rel="noopener noreferrer" aria-label="PatchTST · 代码">代码</a></div></li>
+<li><h3>TimesNet</h3><p>根据多个周期将一维序列重排为二维表示，分别捕捉周期内与周期间的变化。</p><div class="destinations"><a href="https://arxiv.org/abs/2210.02186" target="_blank" rel="noopener noreferrer" aria-label="TimesNet · 论文">论文</a><a href="https://github.com/thuml/TimesNet" target="_blank" rel="noopener noreferrer" aria-label="TimesNet · 代码">代码</a></div></li>
+<li><h3>iTransformer</h3><p>将每个变量的历史序列编码为一个词元，在变量之间计算注意力。</p><div class="destinations"><a href="https://arxiv.org/abs/2310.06625" target="_blank" rel="noopener noreferrer" aria-label="iTransformer · 论文">论文</a><a href="https://github.com/thuml/iTransformer" target="_blank" rel="noopener noreferrer" aria-label="iTransformer · 代码">代码</a></div></li>
+<li><h3>TimeXer</h3><p>通过交叉注意力将外生变量信息引入目标序列的预测。</p><div class="destinations"><a href="https://arxiv.org/abs/2402.19072" target="_blank" rel="noopener noreferrer" aria-label="TimeXer · 论文">论文</a><a href="https://github.com/thuml/TimeXer" target="_blank" rel="noopener noreferrer" aria-label="TimeXer · 代码">代码</a></div></li></ul></section>
+<section id="part-4"><h2><span>04</span>时序基础模型</h2>
+<ul><li><h3>Chronos</h3><p>Amazon 的预训练预测模型系列，Chronos-2 支持多变量预测与协变量输入。</p><div class="destinations"><a href="https://github.com/amazon-science/chronos-forecasting" target="_blank" rel="noopener noreferrer" aria-label="Chronos · 代码">代码</a><a href="https://huggingface.co/amazon/chronos-2" target="_blank" rel="noopener noreferrer" aria-label="Chronos · 模型">模型</a></div></li>
+<li><h3>TimesFM</h3><p>Google Research 的解码器式预测模型，提供预训练权重、推理与分位数预测接口。</p><div class="destinations"><a href="https://github.com/google-research/timesfm" target="_blank" rel="noopener noreferrer" aria-label="TimesFM · 代码">代码</a></div></li>
+<li><h3>Moirai · Uni2TS</h3><p>面向不同采样频率、预测长度与变量数量的通用概率预测模型。</p><div class="destinations"><a href="https://arxiv.org/abs/2402.02592" target="_blank" rel="noopener noreferrer" aria-label="Moirai · Uni2TS · 论文">论文</a><a href="https://github.com/SalesforceAIResearch/uni2ts" target="_blank" rel="noopener noreferrer" aria-label="Moirai · Uni2TS · 代码">代码</a></div></li>
+<li><h3>MOMENT</h3><p>面向预测、分类、插补和异常检测的通用时序表示模型。</p><div class="destinations"><a href="https://arxiv.org/abs/2402.03885" target="_blank" rel="noopener noreferrer" aria-label="MOMENT · 论文">论文</a><a href="https://github.com/moment-timeseries-foundation-model/moment" target="_blank" rel="noopener noreferrer" aria-label="MOMENT · 代码">代码</a></div></li></ul></section>
+<section id="part-5"><h2><span>05</span>数据集与评测基准</h2>
+<ul><li><h3>ETT</h3><p>变压器油温与负载数据，包含小时级和十五分钟级序列。</p><div class="destinations"><a href="https://github.com/zhouhaoyi/ETDataset" target="_blank" rel="noopener noreferrer" aria-label="ETT · 数据集">数据集</a></div></li>
+<li><h3>Monash Forecasting Repository</h3><p>汇集不同领域、采样频率与序列长度的公开预测数据集。</p><div class="destinations"><a href="https://forecastingdata.org/" target="_blank" rel="noopener noreferrer" aria-label="Monash Forecasting Repository · 数据集">数据集</a></div></li>
+<li><h3>TFB</h3><p>提供统一的模型接口、数据划分与评测流程，覆盖单变量和多变量预测。</p><div class="destinations"><a href="https://github.com/decisionintelligence/TFB" target="_blank" rel="noopener noreferrer" aria-label="TFB · 基准">基准</a></div></li>
+<li><h3>GIFT-Eval</h3><p>面向时序基础模型的跨领域评测，涵盖多种频率与预测跨度。</p><div class="destinations"><a href="https://github.com/SalesforceAIResearch/gift-eval" target="_blank" rel="noopener noreferrer" aria-label="GIFT-Eval · 基准">基准</a></div></li>
+<li><h3>FEV</h3><p>以可复用的预测任务定义统一数据切分、滚动回测和指标计算。</p><div class="destinations"><a href="https://github.com/autogluon/fev" target="_blank" rel="noopener noreferrer" aria-label="FEV · 工具">工具</a></div></li></ul></section>
+<section id="part-6"><h2><span>06</span>预测框架与工具</h2>
+<ul><li><h3>Time-Series-Library</h3><p>清华大学 THUML 的时序模型库，涵盖长短期预测、分类、插补和异常检测。</p><div class="destinations"><a href="https://github.com/thuml/Time-Series-Library" target="_blank" rel="noopener noreferrer" aria-label="Time-Series-Library · 代码">代码</a></div></li>
+<li><h3>BasicTS</h3><p>将数据处理、模型训练和结果评测分开配置，便于复用时空预测基线。</p><div class="destinations"><a href="https://github.com/GestaltCogTeam/BasicTS" target="_blank" rel="noopener noreferrer" aria-label="BasicTS · 代码">代码</a></div></li>
+<li><h3>GluonTS</h3><p>概率预测工具包，支持生成预测分布和评估预测区间。</p><div class="destinations"><a href="https://github.com/awslabs/gluonts" target="_blank" rel="noopener noreferrer" aria-label="GluonTS · 代码">代码</a></div></li>
+<li><h3>NeuralForecast</h3><p>通过统一接口训练多种神经网络预测模型，支持历史与未来协变量。</p><div class="destinations"><a href="https://github.com/Nixtla/neuralforecast" target="_blank" rel="noopener noreferrer" aria-label="NeuralForecast · 代码">代码</a></div></li>
+<li><h3>Darts</h3><p>为统计模型和神经网络提供一致的预测、回测与异常检测接口。</p><div class="destinations"><a href="https://github.com/unit8co/darts" target="_blank" rel="noopener noreferrer" aria-label="Darts · 代码">代码</a></div></li>
+<li><h3>sktime</h3><p>以兼容 scikit-learn 的接口组合数据变换、预测器与模型选择流程。</p><div class="destinations"><a href="https://www.sktime.net/en/stable/" target="_blank" rel="noopener noreferrer" aria-label="sktime · 文档">文档</a></div></li></ul></section>
+<section id="part-7"><h2><span>07</span>异常检测与缺失数据</h2>
+<ul><li><h3>TSB-AD</h3><p>汇集时序异常检测数据集、算法实现与评价指标，支持跨数据集比较。</p><div class="destinations"><a href="https://github.com/thedatumorg/TSB-AD" target="_blank" rel="noopener noreferrer" aria-label="TSB-AD · 基准">基准</a></div></li>
+<li><h3>PyPOTS</h3><p>面向部分观测时间序列的工具库，涵盖缺失值插补、分类与聚类。</p><div class="destinations"><a href="https://github.com/WenjieDu/PyPOTS" target="_blank" rel="noopener noreferrer" aria-label="PyPOTS · 代码">代码</a></div></li></ul></section>
+</div></div>
+</main>
+<footer><span>© 2026 ACAT @ SCUT</span></footer>
+</div>
+</div>
+<a class="back-to-top" href="#page-top" aria-label="回到顶部"><svg class="site-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 3h14"/><path d="m18 13-6-6-6 6"/><path d="M12 7v14"/></svg></a>
+</body>
+</html>

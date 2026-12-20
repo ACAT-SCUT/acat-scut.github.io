@@ -1,0 +1,64 @@
+.library .field,.library [hidden] {display:none}
+.library .page-content {padding-right:0}
+.library-head {position:relative;padding:2px 0 23px}
+.library-head h1 {font-size:clamp(23px,2.2vw,32px);margin:9px 0 0;line-height:1.4;letter-spacing:.02em}
+.library-head img {width:28%;height:auto;position:absolute;right:0;bottom:16px}
+.crumb {display:flex;gap:10px;color:var(--muted);align-items:center;font-size:14px}
+.crumb span {opacity:.55}
+.subjects {display:flex;gap:clamp(12px,2.1vw,32px);border-bottom:1px solid var(--line-section);flex-wrap:wrap;row-gap:0}
+.subjects a {padding:7px 0 10px;color:var(--muted);font-size:15px;font-weight:500;white-space:nowrap}
+.subjects a[aria-current],.subjects a:hover {color:var(--accent);box-shadow:inset 0 -2px var(--accent);text-decoration:none}
+.subjects a[aria-current] {font-weight:700}
+.library-grid {display:grid;grid-template-columns:minmax(0,1fr) 174px;column-gap:38px;margin-top:23px}
+.contents {grid-column:2;grid-row:1;align-self:start;position:sticky;top:38px;border-left:1px solid var(--line);font-size:13px;line-height:1.55;max-height:85vh;overflow-y:auto}
+.contents strong {display:block;margin:3px 0 9px 15px;color:var(--ink);font-size:14px}
+.contents a {display:block;padding:6px 0 6px 13px;border-left:2px solid transparent;color:var(--muted)}
+.contents a[aria-current],.contents a:hover {color:var(--accent);border-color:currentColor;font-weight:600;text-decoration:none}
+.contents .papers {color:var(--accent);margin-top:12px}
+.shelf {grid-column:1;grid-row:1;min-width:0}
+.find {display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--tint);border:1px solid var(--line);padding:0 13px;border-radius:6px;color:var(--muted)}
+.find:focus-within {border-color:var(--accent)}
+.find label {display:flex;flex:1;gap:8px;align-items:center;min-width:0}
+.find input {background:none;border:none;color:var(--ink);font:inherit;font-size:14px;padding:9px 0;width:100%;min-width:0;outline:none}
+.find output {font-size:13px;font-variant-numeric:tabular-nums}
+.shelf section {scroll-margin-top:20px;margin:28px 0 0}
+.shelf h2 {display:flex;align-items:baseline;gap:12px;font-size:20px;letter-spacing:.01em;line-height:1.5;color:var(--ink);margin:0;padding-bottom:9px;border-bottom:1px solid var(--line-section)}
+.shelf h2 span {font:500 14px ui-monospace,monospace;color:var(--aqua)}
+.shelf ul {margin:0;padding:0;list-style:none}
+.shelf li {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;gap:3px 15px;margin:0;padding:13px 0;border-bottom:1px solid var(--line-soft);overflow-wrap:anywhere}
+.shelf li:last-child {border:none}
+.shelf h3 {font-size:16px;color:var(--ink);line-height:1.45;margin:0;font-weight:640}
+.shelf h3 small {color:var(--aqua);font:650 11px system-ui;letter-spacing:.05em;margin-left:9px;vertical-align:2px}
+.shelf li p {grid-column:1/-1;font-size:14px;color:var(--muted);margin:0;line-height:1.72}
+.destinations {grid-column:2;grid-row:1;display:flex;align-items:center;gap:13px;flex-wrap:wrap;justify-content:end;font-size:14px}
+.destinations a {white-space:nowrap;font-weight:550}
+.destinations a:after {content:"↗";font-size:11px;opacity:.68;margin-left:2px}
+@media(max-width:1130px){
+ .library-grid {display:flex;flex-direction:column;gap:18px;margin-top:16px}
+ .contents {position:static;display:flex;flex-wrap:wrap;gap:6px 18px;border:none;max-height:none}
+ .contents strong {display:none}
+ .contents a,.contents .papers {margin:0;padding:3px 0;border:none}
+ .subjects a {font-size:14px}
+}
+@media(max-width:760px){
+ .library-head img {display:none}
+ .library-head {padding-bottom:12px}
+ .subjects {gap:0 15px}
+ .subjects a {font-size:13px;padding:6px 0}
+ .contents {gap:3px 14px}
+ .shelf li {display:block;padding:12px 0 7px}
+ .shelf li p {margin-top:4px}
+ .destinations {justify-content:start;gap:16px}
+ .destinations a {padding:6px 0}
+ .shelf h2 {font-size:18px}
+ .shelf section {margin-top:21px}
+ .find input {font-size:16px}
+}
+.subjects span+span {display:none}
+@media(max-width:600px){
+ .subjects {justify-content:space-between;gap:4px}
+ .subjects span:first-child {display:none}
+ .subjects span+span {display:inline}
+ .subjects a {font-size:14px;padding:8px 0}
+ .contents {font-size:13px}
+}

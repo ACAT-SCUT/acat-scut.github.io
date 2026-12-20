@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f3d75">
+<meta name="description" content="边缘智能与联邦学习相关学习资料，涵盖边云协同与设备管理、端侧推理与模型压缩、联邦学习课程与综述、联邦优化算法、联邦训练框架、数据集与评测基准、团队研究成果。">
+<meta property="og:title" content="边缘智能与联邦学习 · 学习资料 · ACAT @ SCUT">
+<meta property="og:description" content="边缘智能与联邦学习相关学习资料，涵盖边云协同与设备管理、端侧推理与模型压缩、联邦学习课程与综述、联邦优化算法、联邦训练框架、数据集与评测基准、团队研究成果。">
+<meta property="og:type" content="website">
+<title>边缘智能与联邦学习 · 学习资料 · ACAT @ SCUT</title>
+<link rel="canonical" href="https://acat-scut.github.io/resources/fl.html">
+<link rel="icon" href="../assets/acat-logo.png">
+<link rel="stylesheet" href="../styles.css?v=bd7c4815ee">
+<link rel="stylesheet" href="../pages.css?v=d1b7051040">
+<link rel="stylesheet" href="../sidebar.css?v=d7eed27a1a">
+<link rel="stylesheet" href="../layout.css?v=a8a45fa4ff">
+<link rel="stylesheet" href="../publication-layout.css?v=7112abb340">
+<script src="../site-visit-counter.js" defer></script>
+<link rel="stylesheet" href="../edition.css?v=91791356c7">
+<script defer src="../edition.js?v=e64b79a6fc"></script>
+<link rel="stylesheet" href="../atmosphere.css?v=05ce821530">
+<script src="../atmosphere.js?v=9065f8343a"></script>
+<link rel="stylesheet" href="../library.css?v=96cca362b6">
+<script defer src="../library.js?v=5847152811"></script>
+</head>
+<body class="back-to-top-page library">
+<div id="page-top" tabindex="-1" role="region" aria-label="页首"></div>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="page-shell">
+<aside class="sidebar" aria-label="ACAT 团队概览">
+  <div class="lab-identity">
+    <a class="lab-mark" href="../index.html" aria-label="ACAT 首页"><img class="lab-logo" src="../assets/acat-logo-transparent.png" width="52" height="52" alt=""></a>
+    <div>
+      <a class="lab-name" href="../index.html">ACAT <span>@ SCUT</span></a>
+      <p class="lab-chinese">先进计算体系结构团队</p>
+    </div>
+    <p class="affiliation">华南理工大学</p>
+  </div>
+  <nav class="site-nav" aria-label="网站导航">
+    <a href="../index.html">首页</a>
+    <a href="../research.html" aria-current="page">研究方向</a>
+    <a href="../publications.html">论文成果</a>
+    <a href="../people.html">团队成员</a>
+    <a href="../join.html">加入我们</a>
+  </nav>
+  <div class="sidebar-lead">
+    <img class="advisor-portrait" src="../assets/weiwei-lin.jpg" width="42" height="42" alt="">
+    <div class="advisor-identity">
+      <a class="advisor-name" href="../people.html#team-lead">林伟伟 <span lang="en">Weiwei Lin</span></a>
+      <p><span>团队负责人</span><span>教授、博士生导师</span></p>
+    </div>
+  </div>
+  <button hidden class="more" aria-controls="links" aria-expanded="false">常用链接</button>
+  <div id="links"><nav class="sidebar-resources" aria-label="常用链接">
+    <a href="https://www.scholat.com/linweiwei">学者网</a>
+    <a href="https://www2.scut.edu.cn/cs/2017/0629/c22284a328098/page.htm">学院主页</a>
+    <a href="https://scholar.google.com/citations?user=IWsha94AAAAJ">谷歌学术</a>
+    <a href="https://github.com/ACAT-SCUT">GitHub</a>
+  </nav>
+  <figure class="sidebar-wechat">
+    <figcaption><span>团队微信公众号</span><strong>ABC学术技术分享</strong></figcaption>
+    <a href="../assets/abc-wechat-qrcode.png" aria-label="查看团队微信公众号二维码原图">
+      <img src="../assets/abc-wechat-qrcode.png" width="430" height="430" alt="ABC学术技术分享微信公众号二维码">
+    </a>
+  </figure></div>
+</aside>
+<div class="page-content">
+<main id="main" tabindex="-1">
+<header class="library-head">
+<div class="crumb"><a href="../research.html#fl">研究方向</a> <span>/</span> 相关学习资料</div>
+<h1>边缘智能与联邦学习</h1>
+<img src="../assets/reading-fl.svg" alt="" width="240" height="80">
+</header>
+<nav class="subjects" aria-label="切换研究方向"><a href="power.html" aria-label="绿色计算"><span>绿色计算</span><span>节能</span></a><a href="scheduling.html" aria-label="算力与算电"><span>算力与算电</span><span>调度</span></a><a href="llm.html" aria-label="大模型与智能体"><span>大模型与智能体</span><span>大模型</span></a><a href="ts.html" aria-label="时序预测"><span>时序预测</span><span>时序</span></a><a href="fl.html" aria-label="边缘与联邦" aria-current="page"><span>边缘与联邦</span><span>边缘与联邦</span></a></nav>
+<div class="library-grid">
+<nav class="contents" aria-label="资料分类"><strong>本页目录</strong><a href="#part-1">边云协同与设备管理</a><a href="#part-2">端侧推理与模型压缩</a><a href="#part-3">联邦学习课程与综述</a><a href="#part-4">联邦优化算法</a><a href="#part-5">联邦训练框架</a><a href="#part-6">数据集与评测基准</a><a href="#part-7">团队研究成果</a>
+<a class="papers" href="../publications.html?topic=fl">本方向论文 →</a></nav>
+<div class="shelf">
+<div class="find" hidden><label><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="搜索本方向资料" aria-label="搜索本方向资料"></label><output aria-live="polite"></output></div>
+<p class="empty" hidden>未找到相关资料，请更换关键词。</p>
+<section id="part-1"><h2><span>01</span>边云协同与设备管理</h2>
+<ul><li><h3>Docker</h3><p>介绍镜像构建、容器网络与存储卷，覆盖边缘服务打包和部署所需的基础操作。</p><div class="destinations"><a href="https://docs.docker.com/learn/" target="_blank" rel="noopener noreferrer" aria-label="Docker · 文档">文档</a></div></li>
+<li><h3>KubeEdge</h3><p>将 Kubernetes 的应用编排扩展到边缘节点，支持设备管理与断网自治。</p><div class="destinations"><a href="https://github.com/kubeedge/kubeedge/blob/master/README_zh.md" target="_blank" rel="noopener noreferrer" aria-label="KubeEdge · 中文">中文</a><a href="https://github.com/kubeedge/kubeedge" target="_blank" rel="noopener noreferrer" aria-label="KubeEdge · 代码">代码</a></div></li>
+<li><h3>Sedna</h3><p>基于 KubeEdge 的边云协同框架，提供联合推理、增量学习与联邦学习组件。</p><div class="destinations"><a href="https://github.com/kubeedge/sedna/blob/main/README_zh.md" target="_blank" rel="noopener noreferrer" aria-label="Sedna · 中文">中文</a><a href="https://github.com/kubeedge/sedna" target="_blank" rel="noopener noreferrer" aria-label="Sedna · 代码">代码</a></div></li>
+<li><h3>昇腾 CANN 样例库</h3><p>面向 Atlas 等昇腾平台，展示 AscendCL 的设备管理、模型加载、推理与媒体处理接口。</p><div class="destinations"><a href="https://github.com/Ascend/samples/blob/master/README_CN.md" target="_blank" rel="noopener noreferrer" aria-label="昇腾 CANN 样例库 · 中文">中文</a><a href="https://github.com/Ascend/samples" target="_blank" rel="noopener noreferrer" aria-label="昇腾 CANN 样例库 · 代码">代码</a></div></li>
+<li><h3>Automated Machine Learning</h3><p>涵盖超参数优化、神经架构搜索与自动建模系统，讨论如何在计算预算内选择模型。</p><div class="destinations"><a href="https://automl.org/wp-content/uploads/2019/05/AutoML_Book.pdf" target="_blank" rel="noopener noreferrer" aria-label="Automated Machine Learning · 电子书">电子书</a></div></li></ul></section>
+<section id="part-2"><h2><span>02</span>端侧推理与模型压缩</h2>
+<ul><li><h3>ExecuTorch</h3><p>将 PyTorch 模型导出为端侧程序，利用硬件后端在移动设备与嵌入式平台上执行推理。</p><div class="destinations"><a href="https://docs.pytorch.org/executorch/stable/pathway-beginner.html" target="_blank" rel="noopener noreferrer" aria-label="ExecuTorch · 文档">文档</a><a href="https://github.com/pytorch/executorch" target="_blank" rel="noopener noreferrer" aria-label="ExecuTorch · 代码">代码</a></div></li>
+<li><h3>MCUNet</h3><p>联合设计神经网络与推理引擎，在微控制器的内存和存储限制下运行视觉模型。</p><div class="destinations"><a href="https://hanlab.mit.edu/projects/mcunet" target="_blank" rel="noopener noreferrer" aria-label="MCUNet · 项目">项目</a><a href="https://github.com/mit-han-lab/mcunet" target="_blank" rel="noopener noreferrer" aria-label="MCUNet · 代码">代码</a></div></li>
+<li><h3>AWQ</h3><p>利用激活分布识别重要权重通道，降低大语言模型低比特权重量化带来的精度损失。</p><div class="destinations"><a href="https://arxiv.org/abs/2306.00978" target="_blank" rel="noopener noreferrer" aria-label="AWQ · 论文">论文</a><a href="https://github.com/mit-han-lab/llm-awq" target="_blank" rel="noopener noreferrer" aria-label="AWQ · 代码">代码</a></div></li>
+<li><h3>MLC LLM</h3><p>借助机器学习编译技术，将大语言模型部署到不同操作系统和 GPU 后端。</p><div class="destinations"><a href="https://llm.mlc.ai/docs/" target="_blank" rel="noopener noreferrer" aria-label="MLC LLM · 文档">文档</a><a href="https://github.com/mlc-ai/mlc-llm" target="_blank" rel="noopener noreferrer" aria-label="MLC LLM · 代码">代码</a></div></li>
+<li><h3>LiteRT-LM</h3><p>Google 面向本地大模型推理的跨平台运行库，提供会话管理与模型执行接口。</p><div class="destinations"><a href="https://ai.google.dev/edge/litert-lm" target="_blank" rel="noopener noreferrer" aria-label="LiteRT-LM · 官网">官网</a><a href="https://github.com/google-ai-edge/LiteRT-LM" target="_blank" rel="noopener noreferrer" aria-label="LiteRT-LM · 代码">代码</a></div></li>
+<li><h3>TensorRT Edge-LLM</h3><p>面向 NVIDIA 边缘平台的大模型推理框架，提供模型导出、引擎构建与执行工具。</p><div class="destinations"><a href="https://nvidia.github.io/TensorRT-Edge-LLM/" target="_blank" rel="noopener noreferrer" aria-label="TensorRT Edge-LLM · 文档">文档</a><a href="https://github.com/NVIDIA/TensorRT-Edge-LLM" target="_blank" rel="noopener noreferrer" aria-label="TensorRT Edge-LLM · 代码">代码</a></div></li></ul></section>
+<section id="part-3"><h2><span>03</span>联邦学习课程与综述</h2>
+<ul><li><h3>Google Research · 联邦学习</h3><p>以手机输入法为例，解释设备端训练、本地更新和服务器聚合如何协同工作。</p><div class="destinations"><a href="https://research.google/blog/federated-learning-collaborative-machine-learning-without-centralized-training-data/" target="_blank" rel="noopener noreferrer" aria-label="Google Research · 联邦学习 · 文章">文章</a></div></li>
+<li><h3>CMU 10-719</h3><p>Virginia Smith 主讲的联邦与协作学习研讨课，按主题列出每周论文与讨论材料。</p><div class="destinations"><a href="https://www.cs.cmu.edu/~smithv/10719/" target="_blank" rel="noopener noreferrer" aria-label="CMU 10-719 · 课程">课程</a></div></li>
+<li><h3>Advances and Open Problems in Federated Learning</h3><p>Kairouz 等系统梳理跨设备和跨机构联邦学习中的优化、隐私及系统问题。</p><div class="destinations"><a href="https://arxiv.org/abs/1912.04977" target="_blank" rel="noopener noreferrer" aria-label="Advances and Open Problems in Federated Learning · 综述">综述</a></div></li>
+<li><h3>Awesome Federated Learning</h3><p>FedML 按优化方法、通信效率、异构性与应用场景整理的联邦学习论文索引。</p><div class="destinations"><a href="https://github.com/FedML-AI/FedML/blob/master/research/Awesome-Federated-Learning.md" target="_blank" rel="noopener noreferrer" aria-label="Awesome Federated Learning · 索引">索引</a></div></li></ul></section>
+<section id="part-4"><h2><span>04</span>联邦优化算法</h2>
+<ul><li><h3>FedAvg</h3><p>客户端执行多步本地训练，服务器按样本量加权平均模型参数，减少通信轮次。</p><div class="destinations"><a href="https://proceedings.mlr.press/v54/mcmahan17a.html" target="_blank" rel="noopener noreferrer" aria-label="FedAvg · 论文">论文</a></div></li>
+<li><h3>FedProx</h3><p>在本地目标中加入近端项，限制局部模型偏离全局模型的程度，适应设备算力和数据差异。</p><div class="destinations"><a href="https://arxiv.org/abs/1812.06127" target="_blank" rel="noopener noreferrer" aria-label="FedProx · 论文">论文</a><a href="https://github.com/litian96/FedProx" target="_blank" rel="noopener noreferrer" aria-label="FedProx · 代码">代码</a></div></li>
+<li><h3>SCAFFOLD</h3><p>通过控制变量修正本地更新方向，缓解客户端数据分布不同引起的训练漂移。</p><div class="destinations"><a href="https://proceedings.mlr.press/v119/karimireddy20a.html" target="_blank" rel="noopener noreferrer" aria-label="SCAFFOLD · 论文">论文</a></div></li></ul></section>
+<section id="part-5"><h2><span>05</span>联邦训练框架</h2>
+<ul><li><h3>Flower</h3><p>支持多种机器学习框架，PyTorch 示例展示客户端训练、服务器聚合与本地仿真。</p><div class="destinations"><a href="https://flower.ai/docs/examples/quickstart-pytorch.html" target="_blank" rel="noopener noreferrer" aria-label="Flower · 文档">文档</a></div></li>
+<li><h3>TensorFlow Federated</h3><p>提供联邦学习接口与底层联邦计算算子，用于构建和模拟分布式训练过程。</p><div class="destinations"><a href="https://www.tensorflow.org/federated" target="_blank" rel="noopener noreferrer" aria-label="TensorFlow Federated · 文档">文档</a></div></li>
+<li><h3>FedML</h3><p>提供联邦算法、模拟训练与多设备部署组件，支持跨设备和跨机构场景。</p><div class="destinations"><a href="https://github.com/FedML-AI/FedML" target="_blank" rel="noopener noreferrer" aria-label="FedML · 代码">代码</a></div></li>
+<li><h3>FederatedScope</h3><p>用事件驱动机制组织客户端与服务器的交互，支持个性化训练及异步联邦学习。</p><div class="destinations"><a href="https://github.com/alibaba/FederatedScope" target="_blank" rel="noopener noreferrer" aria-label="FederatedScope · 代码">代码</a></div></li>
+<li><h3>FATE</h3><p>面向跨机构协作的数据建模平台，覆盖纵向联邦学习、样本对齐与隐私计算。</p><div class="destinations"><a href="https://github.com/FederatedAI/FATE" target="_blank" rel="noopener noreferrer" aria-label="FATE · 代码">代码</a></div></li></ul></section>
+<section id="part-6"><h2><span>06</span>数据集与评测基准</h2>
+<ul><li><h3>MLPerf Tiny</h3><p>以关键词识别、异常检测等任务评测微控制器的推理时延、精度与能耗。</p><div class="destinations"><a href="https://github.com/mlcommons/tiny" target="_blank" rel="noopener noreferrer" aria-label="MLPerf Tiny · 代码">代码</a></div></li>
+<li><h3>MLPerf Mobile</h3><p>在移动设备上运行统一的推理任务，对照不同硬件平台与推理后端的性能。</p><div class="destinations"><a href="https://github.com/mlcommons/mobile_app_open" target="_blank" rel="noopener noreferrer" aria-label="MLPerf Mobile · 代码">代码</a></div></li>
+<li><h3>LEAF</h3><p>提供按用户或设备划分的联邦数据集、基线模型与评测脚本，保留真实数据分布差异。</p><div class="destinations"><a href="https://arxiv.org/abs/1812.01097" target="_blank" rel="noopener noreferrer" aria-label="LEAF · 论文">论文</a><a href="https://github.com/TalwalkarLab/leaf" target="_blank" rel="noopener noreferrer" aria-label="LEAF · 代码">代码</a></div></li>
+<li><h3>NIID-Bench</h3><p>比较多种非独立同分布数据划分方式下的联邦算法，覆盖标签、特征和样本量偏斜。</p><div class="destinations"><a href="https://arxiv.org/abs/2102.02079" target="_blank" rel="noopener noreferrer" aria-label="NIID-Bench · 论文">论文</a><a href="https://github.com/Xtra-Computing/NIID-Bench" target="_blank" rel="noopener noreferrer" aria-label="NIID-Bench · 代码">代码</a></div></li>
+<li><h3>FedScale</h3><p>将设备性能和网络轨迹引入大规模联邦训练，评估模型精度、训练时间与通信开销。</p><div class="destinations"><a href="https://github.com/SymbioticLab/FedScale" target="_blank" rel="noopener noreferrer" aria-label="FedScale · 代码">代码</a></div></li></ul></section>
+<section id="part-7"><h2><span>07</span>团队研究成果</h2>
+<ul><li><h3>PAWSSP<small>ACAT</small></h3><p>利用工作流中任务之间的并行性，联合优化边缘服务放置与任务调度。</p><div class="destinations"><a href="https://doi.org/10.1109/TSC.2025.3643326" target="_blank" rel="noopener noreferrer" aria-label="PAWSSP · 论文">论文</a></div></li>
+<li><h3>AdaptiveFL<small>ACAT</small></h3><p>针对客户端可用带宽随时间变化的问题，研究联邦训练中的自适应通信策略。</p><div class="destinations"><a href="https://doi.org/10.1109/TNNLS.2025.3560656" target="_blank" rel="noopener noreferrer" aria-label="AdaptiveFL · 论文">论文</a><a href="https://github.com/Lslland/AdaptiveFL" target="_blank" rel="noopener noreferrer" aria-label="AdaptiveFL · 代码">代码</a></div></li>
+<li><h3>SynFlowFL<small>ACAT</small></h3><p>利用动态突触流衡量网络连接的重要性，在资源受限设备上构建个性化联邦模型。</p><div class="destinations"><a href="https://doi.org/10.1109/TETCI.2025.3526941" target="_blank" rel="noopener noreferrer" aria-label="SynFlowFL · 论文">论文</a></div></li>
+<li><h3>Prodigal<small>ACAT</small></h3><p>分析联邦训练中后门污染的传播过程，结合参数共识与个性化模型分发进行防御。</p><div class="destinations"><a href="https://doi.org/10.1016/j.knosys.2025.114903" target="_blank" rel="noopener noreferrer" aria-label="Prodigal · 论文">论文</a><a href="https://github.com/Lslland/Prodigal" target="_blank" rel="noopener noreferrer" aria-label="Prodigal · 代码">代码</a></div></li></ul></section>
+</div></div>
+</main>
+<footer><span>© 2026 ACAT @ SCUT</span></footer>
+</div>
+</div>
+<a class="back-to-top" href="#page-top" aria-label="回到顶部"><svg class="site-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 3h14"/><path d="m18 13-6-6-6 6"/><path d="M12 7v14"/></svg></a>
+</body>
+</html>

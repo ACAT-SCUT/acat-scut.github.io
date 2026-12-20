@@ -18,3 +18,4 @@ dialog.study button {background:white;border:none;font:24px/1 sans-serif;cursor:
 dialog.study p {margin:12px 0 0;font-size:15px}
 html:has(dialog[open]) {overflow:hidden}
 dialog.study a {display:block;cursor:zoom-in}
+.study-destinations {display:flex;flex-wrap:wrap;column-gap:24px}

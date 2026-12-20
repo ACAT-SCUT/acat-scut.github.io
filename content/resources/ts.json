@@ -1,0 +1,275 @@
+[
+  {
+    "title": "教材与综述",
+    "items": [
+      [
+        "Forecasting: Principles and Practice",
+        "Hyndman 与 Athanasopoulos 的开放教材，涵盖时序分解、指数平滑、ARIMA 和预测区间。",
+        {
+          "英文版": "https://otexts.com/fpp3/",
+          "中文版": "https://otexts.com/fpp3cn/"
+        }
+      ],
+      [
+        "Time Series Forecasting with Deep Learning",
+        "从单步到多步预测，梳理深度模型的结构、概率输出和可解释性。",
+        {
+          "综述": "https://arxiv.org/abs/2004.13408"
+        }
+      ],
+      [
+        "Large Language Models for Time Series",
+        "按任务与适配方式梳理语言模型处理时序数据的研究。",
+        {
+          "综述": "https://arxiv.org/abs/2402.01801"
+        }
+      ],
+      [
+        "TSFpaper",
+        "按模型结构和应用领域整理时间序列与时空预测论文。",
+        {
+          "索引": "https://github.com/ddz16/TSFpaper"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "团队开源成果",
+    "items": [
+      [
+        "SparseTSF",
+        "跨周期采样将长序列拆成较短的子序列，以少量参数完成长期预测。",
+        {
+          "ICML": "https://proceedings.mlr.press/v235/lin24n.html",
+          "TPAMI": "https://doi.org/10.1109/TPAMI.2025.3602445",
+          "代码": "https://github.com/lss-1138/SparseTSF"
+        },
+        true
+      ],
+      [
+        "CycleNet",
+        "用可学习的周期模板分离重复模式，预测剩余变化后再恢复周期分量。",
+        {
+          "论文": "https://arxiv.org/abs/2409.18479",
+          "代码": "https://github.com/ACAT-SCUT/CycleNet"
+        },
+        true
+      ],
+      [
+        "SegRNN",
+        "以序列片段作为循环网络的输入单元，减少长序列预测中的递归步数。",
+        {
+          "论文": "https://ieeexplore.ieee.org/document/11313095",
+          "代码": "https://github.com/lss-1138/SegRNN"
+        },
+        true
+      ],
+      [
+        "TQNet",
+        "借助时间查询向量建模多变量序列中的时间规律与变量依赖。",
+        {
+          "论文": "https://proceedings.mlr.press/v267/lin25e.html",
+          "代码": "https://github.com/ACAT-SCUT/TQNet"
+        },
+        true
+      ],
+      [
+        "RideBench",
+        "网约车预测基准，覆盖天气、节假日与大型活动影响。合成数据由滴滴开放平台提供。",
+        {
+          "论文": "https://arxiv.org/abs/2610.11164",
+          "数据集": "https://outreach.didichuxing.com/opendata/datasets",
+          "代码": "https://github.com/ACAT-SCUT/ridebench"
+        },
+        true
+      ]
+    ]
+  },
+  {
+    "title": "经典模型与外生变量",
+    "items": [
+      [
+        "DLinear",
+        "将序列分解为趋势项和剩余项，分别用线性映射预测。",
+        {
+          "论文": "https://arxiv.org/abs/2205.13504",
+          "代码": "https://github.com/cure-lab/LTSF-Linear"
+        }
+      ],
+      [
+        "PatchTST",
+        "将相邻时间点切成片段作为 Transformer 的输入，各通道共享模型参数。",
+        {
+          "论文": "https://arxiv.org/abs/2211.14730",
+          "代码": "https://github.com/yuqinie98/PatchTST"
+        }
+      ],
+      [
+        "TimesNet",
+        "根据多个周期将一维序列重排为二维表示，分别捕捉周期内与周期间的变化。",
+        {
+          "论文": "https://arxiv.org/abs/2210.02186",
+          "代码": "https://github.com/thuml/TimesNet"
+        }
+      ],
+      [
+        "iTransformer",
+        "将每个变量的历史序列编码为一个词元，在变量之间计算注意力。",
+        {
+          "论文": "https://arxiv.org/abs/2310.06625",
+          "代码": "https://github.com/thuml/iTransformer"
+        }
+      ],
+      [
+        "TimeXer",
+        "通过交叉注意力将外生变量信息引入目标序列的预测。",
+        {
+          "论文": "https://arxiv.org/abs/2402.19072",
+          "代码": "https://github.com/thuml/TimeXer"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "时序基础模型",
+    "items": [
+      [
+        "Chronos",
+        "Amazon 的预训练预测模型系列，Chronos-2 支持多变量预测与协变量输入。",
+        {
+          "代码": "https://github.com/amazon-science/chronos-forecasting",
+          "模型": "https://huggingface.co/amazon/chronos-2"
+        }
+      ],
+      [
+        "TimesFM",
+        "Google Research 的解码器式预测模型，提供预训练权重、推理与分位数预测接口。",
+        {
+          "代码": "https://github.com/google-research/timesfm"
+        }
+      ],
+      [
+        "Moirai · Uni2TS",
+        "面向不同采样频率、预测长度与变量数量的通用概率预测模型。",
+        {
+          "论文": "https://arxiv.org/abs/2402.02592",
+          "代码": "https://github.com/SalesforceAIResearch/uni2ts"
+        }
+      ],
+      [
+        "MOMENT",
+        "面向预测、分类、插补和异常检测的通用时序表示模型。",
+        {
+          "论文": "https://arxiv.org/abs/2402.03885",
+          "代码": "https://github.com/moment-timeseries-foundation-model/moment"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "数据集与评测基准",
+    "items": [
+      [
+        "ETT",
+        "变压器油温与负载数据，包含小时级和十五分钟级序列。",
+        {
+          "数据集": "https://github.com/zhouhaoyi/ETDataset"
+        }
+      ],
+      [
+        "Monash Forecasting Repository",
+        "汇集不同领域、采样频率与序列长度的公开预测数据集。",
+        {
+          "数据集": "https://forecastingdata.org/"
+        }
+      ],
+      [
+        "TFB",
+        "提供统一的模型接口、数据划分与评测流程，覆盖单变量和多变量预测。",
+        {
+          "基准": "https://github.com/decisionintelligence/TFB"
+        }
+      ],
+      [
+        "GIFT-Eval",
+        "面向时序基础模型的跨领域评测，涵盖多种频率与预测跨度。",
+        {
+          "基准": "https://github.com/SalesforceAIResearch/gift-eval"
+        }
+      ],
+      [
+        "FEV",
+        "以可复用的预测任务定义统一数据切分、滚动回测和指标计算。",
+        {
+          "工具": "https://github.com/autogluon/fev"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "预测框架与工具",
+    "items": [
+      [
+        "Time-Series-Library",
+        "清华大学 THUML 的时序模型库，涵盖长短期预测、分类、插补和异常检测。",
+        {
+          "代码": "https://github.com/thuml/Time-Series-Library"
+        }
+      ],
+      [
+        "BasicTS",
+        "将数据处理、模型训练和结果评测分开配置，便于复用时空预测基线。",
+        {
+          "代码": "https://github.com/GestaltCogTeam/BasicTS"
+        }
+      ],
+      [
+        "GluonTS",
+        "概率预测工具包，支持生成预测分布和评估预测区间。",
+        {
+          "代码": "https://github.com/awslabs/gluonts"
+        }
+      ],
+      [
+        "NeuralForecast",
+        "通过统一接口训练多种神经网络预测模型，支持历史与未来协变量。",
+        {
+          "代码": "https://github.com/Nixtla/neuralforecast"
+        }
+      ],
+      [
+        "Darts",
+        "为统计模型和神经网络提供一致的预测、回测与异常检测接口。",
+        {
+          "代码": "https://github.com/unit8co/darts"
+        }
+      ],
+      [
+        "sktime",
+        "以兼容 scikit-learn 的接口组合数据变换、预测器与模型选择流程。",
+        {
+          "文档": "https://www.sktime.net/en/stable/"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "异常检测与缺失数据",
+    "items": [
+      [
+        "TSB-AD",
+        "汇集时序异常检测数据集、算法实现与评价指标，支持跨数据集比较。",
+        {
+          "基准": "https://github.com/thedatumorg/TSB-AD"
+        }
+      ],
+      [
+        "PyPOTS",
+        "面向部分观测时间序列的工具库，涵盖缺失值插补、分类与聚类。",
+        {
+          "代码": "https://github.com/WenjieDu/PyPOTS"
+        }
+      ]
+    ]
+  }
+]

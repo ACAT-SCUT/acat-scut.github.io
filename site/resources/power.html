@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f3d75">
+<meta name="description" content="数据中心节能与绿色计算相关学习资料，涵盖专著与技术章节、能效标准与测评基准、功耗监测与控制、集群运行数据、制冷与供电系统、团队研究论文。">
+<meta property="og:title" content="数据中心节能与绿色计算 · 学习资料 · ACAT @ SCUT">
+<meta property="og:description" content="数据中心节能与绿色计算相关学习资料，涵盖专著与技术章节、能效标准与测评基准、功耗监测与控制、集群运行数据、制冷与供电系统、团队研究论文。">
+<meta property="og:type" content="website">
+<title>数据中心节能与绿色计算 · 学习资料 · ACAT @ SCUT</title>
+<link rel="canonical" href="https://acat-scut.github.io/resources/power.html">
+<link rel="icon" href="../assets/acat-logo.png">
+<link rel="stylesheet" href="../styles.css?v=bd7c4815ee">
+<link rel="stylesheet" href="../pages.css?v=d1b7051040">
+<link rel="stylesheet" href="../sidebar.css?v=d7eed27a1a">
+<link rel="stylesheet" href="../layout.css?v=a8a45fa4ff">
+<link rel="stylesheet" href="../publication-layout.css?v=7112abb340">
+<script src="../site-visit-counter.js" defer></script>
+<link rel="stylesheet" href="../edition.css?v=91791356c7">
+<script defer src="../edition.js?v=e64b79a6fc"></script>
+<link rel="stylesheet" href="../atmosphere.css?v=05ce821530">
+<script src="../atmosphere.js?v=9065f8343a"></script>
+<link rel="stylesheet" href="../library.css?v=96cca362b6">
+<script defer src="../library.js?v=5847152811"></script>
+</head>
+<body class="back-to-top-page library">
+<div id="page-top" tabindex="-1" role="region" aria-label="页首"></div>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="page-shell">
+<aside class="sidebar" aria-label="ACAT 团队概览">
+  <div class="lab-identity">
+    <a class="lab-mark" href="../index.html" aria-label="ACAT 首页"><img class="lab-logo" src="../assets/acat-logo-transparent.png" width="52" height="52" alt=""></a>
+    <div>
+      <a class="lab-name" href="../index.html">ACAT <span>@ SCUT</span></a>
+      <p class="lab-chinese">先进计算体系结构团队</p>
+    </div>
+    <p class="affiliation">华南理工大学</p>
+  </div>
+  <nav class="site-nav" aria-label="网站导航">
+    <a href="../index.html">首页</a>
+    <a href="../research.html" aria-current="page">研究方向</a>
+    <a href="../publications.html">论文成果</a>
+    <a href="../people.html">团队成员</a>
+    <a href="../join.html">加入我们</a>
+  </nav>
+  <div class="sidebar-lead">
+    <img class="advisor-portrait" src="../assets/weiwei-lin.jpg" width="42" height="42" alt="">
+    <div class="advisor-identity">
+      <a class="advisor-name" href="../people.html#team-lead">林伟伟 <span lang="en">Weiwei Lin</span></a>
+      <p><span>团队负责人</span><span>教授、博士生导师</span></p>
+    </div>
+  </div>
+  <button hidden class="more" aria-controls="links" aria-expanded="false">常用链接</button>
+  <div id="links"><nav class="sidebar-resources" aria-label="常用链接">
+    <a href="https://www.scholat.com/linweiwei">学者网</a>
+    <a href="https://www2.scut.edu.cn/cs/2017/0629/c22284a328098/page.htm">学院主页</a>
+    <a href="https://scholar.google.com/citations?user=IWsha94AAAAJ">谷歌学术</a>
+    <a href="https://github.com/ACAT-SCUT">GitHub</a>
+  </nav>
+  <figure class="sidebar-wechat">
+    <figcaption><span>团队微信公众号</span><strong>ABC学术技术分享</strong></figcaption>
+    <a href="../assets/abc-wechat-qrcode.png" aria-label="查看团队微信公众号二维码原图">
+      <img src="../assets/abc-wechat-qrcode.png" width="430" height="430" alt="ABC学术技术分享微信公众号二维码">
+    </a>
+  </figure></div>
+</aside>
+<div class="page-content">
+<main id="main" tabindex="-1">
+<header class="library-head">
+<div class="crumb"><a href="../research.html#power">研究方向</a> <span>/</span> 相关学习资料</div>
+<h1>数据中心节能与绿色计算</h1>
+<img src="../assets/reading-power.svg" alt="" width="240" height="80">
+</header>
+<nav class="subjects" aria-label="切换研究方向"><a href="power.html" aria-label="绿色计算" aria-current="page"><span>绿色计算</span><span>节能</span></a><a href="scheduling.html" aria-label="算力与算电"><span>算力与算电</span><span>调度</span></a><a href="llm.html" aria-label="大模型与智能体"><span>大模型与智能体</span><span>大模型</span></a><a href="ts.html" aria-label="时序预测"><span>时序预测</span><span>时序</span></a><a href="fl.html" aria-label="边缘与联邦"><span>边缘与联邦</span><span>边缘与联邦</span></a></nav>
+<div class="library-grid">
+<nav class="contents" aria-label="资料分类"><strong>本页目录</strong><a href="#part-1">专著与技术章节</a><a href="#part-2">能效标准与测评基准</a><a href="#part-3">功耗监测与控制</a><a href="#part-4">集群运行数据</a><a href="#part-5">制冷与供电系统</a><a href="#part-6">团队研究论文</a>
+<a class="papers" href="../publications.html?topic=power">本方向论文 →</a></nav>
+<div class="shelf">
+<div class="find" hidden><label><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="搜索本方向资料" aria-label="搜索本方向资料"></label><output aria-live="polite"></output></div>
+<p class="empty" hidden>未找到相关资料，请更换关键词。</p>
+<section id="part-1"><h2><span>01</span>专著与技术章节</h2>
+<ul><li><h3>《性能之巅》</h3><p>Brendan Gregg 从处理器、内存、文件系统和网络分析系统性能瓶颈。</p><div class="destinations"><a href="https://www.brendangregg.com/systems-performance-2nd-edition-book.html" target="_blank" rel="noopener noreferrer" aria-label="《性能之巅》 · 作者主页">作者主页</a></div></li>
+<li><h3>Energy Efficient Servers</h3><p>从处理器电源状态、平台设计到机房运行，介绍服务器节能的软硬件机制。</p><div class="destinations"><a href="https://link.springer.com/book/10.1007/978-1-4302-6638-9" target="_blank" rel="noopener noreferrer" aria-label="Energy Efficient Servers · 图书">图书</a></div></li>
+<li><h3>服务器能效分析<small>ACAT</small></h3><p>吴文泰、林伟伟、李克勤撰写的百科全书章节，介绍能效指标和服务器功耗模型。</p><div class="destinations"><a href="https://cs.newpaltz.edu/~lik/publications/chapters/Wentai-Wu-EST.pdf" target="_blank" rel="noopener noreferrer" aria-label="服务器能效分析 · 全文">全文</a></div></li>
+<li><h3>数据中心服务器节能技术<small>ACAT</small></h3><p>林伟伟、吴文泰、李克勤在《Data Center Handbook》中梳理服务器节能技术。</p><div class="destinations"><a href="https://www.cs.newpaltz.edu/~lik/publications/chapters/Weiwei-Lin-DCH-2021.pdf" target="_blank" rel="noopener noreferrer" aria-label="数据中心服务器节能技术 · 全文">全文</a></div></li></ul></section>
+<section id="part-2"><h2><span>02</span>能效标准与测评基准</h2>
+<ul><li><h3>GB 43630-2023</h3><p>《塔式和机架式服务器能效限定值及能效等级》，规定服务器能效分级与测试方法。</p><div class="destinations"><a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=0CBABD8219F6CFB2F54A520081119867" target="_blank" rel="noopener noreferrer" aria-label="GB 43630-2023 · 国家标准">国家标准</a></div></li>
+<li><h3>GB 40879-2021</h3><p>《数据中心能效限定值及能效等级》，涵盖电能利用效率（PUE）的计算与测量。</p><div class="destinations"><a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4AAF5CA9387980A1FEA1FA47ABA503BA" target="_blank" rel="noopener noreferrer" aria-label="GB 40879-2021 · 国家标准">国家标准</a></div></li>
+<li><h3>SPECpower_ssj2008</h3><p>公开测试报告列出服务器在不同负载率下的吞吐量、平均功率和每瓦性能。</p><div class="destinations"><a href="https://www.spec.org/power/" target="_blank" rel="noopener noreferrer" aria-label="SPECpower_ssj2008 · 基准">基准</a><a href="https://www.spec.org/power_ssj2008/results/power_ssj2008/" target="_blank" rel="noopener noreferrer" aria-label="SPECpower_ssj2008 · 结果">结果</a></div></li>
+<li><h3>Green500</h3><p>以每瓦浮点运算性能比较超算系统，提供历届榜单和系统配置。</p><div class="destinations"><a href="https://www.top500.org/lists/green500/" target="_blank" rel="noopener noreferrer" aria-label="Green500 · 榜单">榜单</a></div></li>
+<li><h3>MLPerf Inference: Datacenter</h3><p>覆盖多类 AI 推理负载，提供吞吐量、延迟要求及配套功耗测评结果。</p><div class="destinations"><a href="https://mlcommons.org/benchmarks/inference-datacenter/" target="_blank" rel="noopener noreferrer" aria-label="MLPerf Inference: Datacenter · 基准">基准</a></div></li>
+<li><h3>ML.ENERGY</h3><p>对比生成式模型的推理耗时与能耗，可按模型和任务查看测试结果。</p><div class="destinations"><a href="https://github.com/ml-energy/leaderboard" target="_blank" rel="noopener noreferrer" aria-label="ML.ENERGY · 代码">代码</a></div></li></ul></section>
+<section id="part-3"><h2><span>03</span>功耗监测与控制</h2>
+<ul><li><h3>Linux Power Capping</h3><p>Linux 内核的功率限制接口，说明 RAPL 能量计数器、功率上限和时间窗口。</p><div class="destinations"><a href="https://docs.kernel.org/power/powercap/powercap.html" target="_blank" rel="noopener noreferrer" aria-label="Linux Power Capping · 文档">文档</a></div></li>
+<li><h3>NVIDIA DCGM</h3><p>面向 GPU 集群的设备遥测与健康监控，支持通过 Prometheus 采集功率和温度。</p><div class="destinations"><a href="https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html" target="_blank" rel="noopener noreferrer" aria-label="NVIDIA DCGM · 文档">文档</a><a href="https://github.com/NVIDIA/dcgm-exporter" target="_blank" rel="noopener noreferrer" aria-label="NVIDIA DCGM · 代码">代码</a></div></li>
+<li><h3>Zeus</h3><p>测量机器学习任务的能耗和运行时间，支持搜索批大小及 GPU 功率上限。</p><div class="destinations"><a href="https://github.com/ml-energy/zeus" target="_blank" rel="noopener noreferrer" aria-label="Zeus · 代码">代码</a></div></li></ul></section>
+<section id="part-4"><h2><span>04</span>集群运行数据</h2>
+<ul><li><h3>Marconi100</h3><p>意大利 CINECA 超算中心的多源监控记录，涵盖节点、作业和机房环境。</p><div class="destinations"><a href="https://zenodo.org/records/7588815" target="_blank" rel="noopener noreferrer" aria-label="Marconi100 · 数据">数据</a></div></li>
+<li><h3>PM100</h3><p>基于 Marconi100 整理的作业功率数据，包含约 23 万项作业和节点功率序列。</p><div class="destinations"><a href="https://zenodo.org/records/8129258" target="_blank" rel="noopener noreferrer" aria-label="PM100 · 数据">数据</a></div></li>
+<li><h3>SURFace</h3><p>荷兰 SURF 的 Lisa 集群运行记录，附作业特征与资源使用分析脚本。</p><div class="destinations"><a href="https://github.com/sara-nl/SURFace" target="_blank" rel="noopener noreferrer" aria-label="SURFace · 代码">代码</a></div></li></ul></section>
+<section id="part-5"><h2><span>05</span>制冷与供电系统</h2>
+<ul><li><h3>数据中心节能设计指南</h3><p>美国能源部指南，从机架气流组织、冷热通道到不间断电源与配电损耗。</p><div class="destinations"><a href="https://www.energy.gov/cmei/femp/articles/best-practices-guide-energy-efficient-data-center-design" target="_blank" rel="noopener noreferrer" aria-label="数据中心节能设计指南 · 指南">指南</a></div></li>
+<li><h3>SustainDC</h3><p>在同一仿真环境中联合研究任务延迟、制冷控制与储能调度。</p><div class="destinations"><a href="https://github.com/HewlettPackard/dc-rl" target="_blank" rel="noopener noreferrer" aria-label="SustainDC · 代码">代码</a></div></li>
+<li><h3>SustainCluster</h3><p>结合不同地区的气象、电价和电网碳强度，模拟多数据中心的负载分配和制冷能耗。</p><div class="destinations"><a href="https://github.com/HewlettPackard/sustain-cluster" target="_blank" rel="noopener noreferrer" aria-label="SustainCluster · 代码">代码</a></div></li></ul></section>
+<section id="part-6"><h2><span>06</span>团队研究论文</h2>
+<ul><li><h3>NoSPF<small>ACAT</small></h3><p>针对云数据中心服务器功耗的非平稳变化，研究长期功耗预测。</p><div class="destinations"><a href="https://doi.org/10.1109/TC.2025.3624486" target="_blank" rel="noopener noreferrer" aria-label="NoSPF · 论文">论文</a></div></li>
+<li><h3>TEVP<small>ACAT</small></h3><p>将服务器热分布和制冷开销引入虚拟机放置决策，分析计算与散热的相互影响。</p><div class="destinations"><a href="https://doi.org/10.1016/j.future.2024.07.020" target="_blank" rel="noopener noreferrer" aria-label="TEVP · 论文">论文</a></div></li>
+<li><h3>TSPT<small>ACAT</small></h3><p>针对混合精度基准 HPL-MxP 的能效优化，采用两阶段参数调优方法。</p><div class="destinations"><a href="https://doi.org/10.1016/j.future.2026.108501" target="_blank" rel="noopener noreferrer" aria-label="TSPT · 论文">论文</a></div></li></ul></section>
+</div></div>
+</main>
+<footer><span>© 2026 ACAT @ SCUT</span></footer>
+</div>
+</div>
+<a class="back-to-top" href="#page-top" aria-label="回到顶部"><svg class="site-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 3h14"/><path d="m18 13-6-6-6 6"/><path d="M12 7v14"/></svg></a>
+</body>
+</html>

@@ -179,3 +179,7 @@
   margin: 0;
   overflow-wrap: anywhere;
 }
+
+.study-links {display:grid;grid-template-columns:max-content 1fr;align-items:baseline;gap:0 20px}
+.study-links > a {font-size:13px;font-weight:550}
+.study-links:has(details[open]) {display:flex;flex-direction:column}

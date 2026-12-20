@@ -23,6 +23,7 @@
 | --- | --- |
 | 首页简介与联系 | [site/index.html](site/index.html) 的 `#about` 和 `#join`。邮箱或地址调整时一并核对加入页。 |
 | 首页动态 | [content/news.json](content/news.json)。每条填写 `month`（`YYYY-MM`）和 `parts`，按阅读顺序填写 `text`，有链接的文字同时填写 `url`。 |
+| 相关学习资料 | [content/resources/](content/resources/)。每个方向一份 JSON，按分类顺序呈现。参见下文。 |
 | 研究方向 | [content/research.json](content/research.json)。`title` 和 `summary` 用于首页及方向页，`short` 用于方向目录与论文标签，`projects` 填课题名及可选的项目锚点和状态，`featured` 引用代表论文 ID。沿用既有方向 ID，例如 `llm`。 |
 | 论文目录 | [content/publications.json](content/publications.json) 的 `records`。新增条目填写稳定的 `id`、`title`、`authors`、`venue`、`year` 和 `url` 或 `scholar`。`topics` 可填多个方向 ID，也可留空数组。题名或卷期更新时沿用原 `id`，以免旧链接失效。 |
 | 科研项目 | [site/projects.html](site/projects.html)。维护纵向、横向课题条目，沿用已有 `project-*` 锚点，检查研究方向中的链接。 |
@@ -47,3 +48,15 @@ python3 -m http.server 8765 --directory site
 1. 打开 [本地预览](http://localhost:8765/)，用桌面和手机宽度查看本次改动。核对首页动态日期与折叠、各方向及相关课题、二维码和联系方式。更新论文时再试一下方向筛选、搜索和论文链接。
 2. 检查 `git diff`，一并提交源数据和生成后的 HTML。多人维护时建议通过拉取请求请另一位维护人核对。确认后合入 `main`。
 3. 在 GitHub Actions 的 [Deploy laboratory website](https://github.com/ACAT-SCUT/acat-scut.github.io/actions/workflows/pages.yml) 确认部署成功，然后打开正式网址核对改动。构建失败时先查看失败步骤并修正，必要时用 Git 的 `revert` 恢复上一版并重新部署。
+
+## 学习资料的维护
+
+五个研究方向的资料文件与方向 ID 同名。首页和研究方向页都可直达对应资料页。生成时沿用研究方向页的侧栏与页脚。只改源文件，再运行 `python3 scripts/build_catalog.py` 和 `python3 scripts/check.py`。生成的 `site/resources/*.html` 要随源文件一起提交。
+
+每个分类有 `title` 和 `items`。每项依次填写名称、中文简介、链接字典。团队自己的著作、论文或开源项目在末尾加 `true` 显示 ACAT 标记。
+
+```json
+["CycleNet", "通过可学习的周期分量建模时间序列。", {"代码": "https://github.com/ACAT-SCUT/CycleNet"}, true]
+```
+
+优先链接作者、出版方、官方项目和数据发布平台。保留经典文献，定期复核项目迁移、数据访问条件及教材新版。不要上传组内报告、受限网盘或个人账号链接。每学期请各方向维护人抽查外链，尤其检查论文、代码、数据是否分别指向正确的版本。站内检查只覆盖本地路径和锚点。上线前查看桌面目录定位、手机方向切换、资料搜索与清空搜索后的完整列表。

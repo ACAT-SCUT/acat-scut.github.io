@@ -1,0 +1,239 @@
+[
+  {
+    "title": "云计算与集群管理",
+    "items": [
+      [
+        "《分布式计算、云计算与大数据》",
+        "林伟伟、刘波、刘发贵编著，第二版介绍分布式系统、虚拟化与大数据处理。",
+        {
+          "图书": "https://www.cmpedu.com/books/book/5608230.htm"
+        },
+        true
+      ],
+      [
+        "《云计算与大数据技术理论及应用》",
+        "林伟伟、彭绍亮编著，从分布式计算原理延伸至云计算、雾计算与应用案例。",
+        {
+          "图书": "https://www.tup.com.cn/booksCenter/book_07469301.html"
+        },
+        true
+      ],
+      [
+        "Kubernetes 调度器",
+        "中文文档介绍 Pod 的调度周期、候选节点过滤与打分机制。",
+        {
+          "文档": "https://kubernetes.io/zh-cn/docs/concepts/scheduling-eviction/kube-scheduler/"
+        }
+      ],
+      [
+        "Slurm",
+        "面向高性能计算集群的调度配置指南，解释优先级、资源预留与回填调度。",
+        {
+          "文档": "https://slurm.schedmd.com/sched_config.html"
+        }
+      ],
+      [
+        "CloudSim",
+        "用数据中心、主机、虚拟机和计算任务等对象模拟资源分配策略。",
+        {
+          "代码": "https://github.com/Cloudslab/cloudsim"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "异构算力与训练调度",
+    "items": [
+      [
+        "Volcano",
+        "Kubernetes 批处理系统，提供队列管理与多任务成组调度。",
+        {
+          "代码": "https://github.com/volcano-sh/volcano"
+        }
+      ],
+      [
+        "昇腾 MindCluster",
+        "面向昇腾集群的设备发现、NPU 虚拟化、资源监测与任务调度。",
+        {
+          "代码": "https://github.com/Ascend/mind-cluster"
+        }
+      ],
+      [
+        "KAI Scheduler",
+        "面向 AI 工作负载的 Kubernetes 调度器，支持 GPU 共享与分层队列。",
+        {
+          "代码": "https://github.com/kai-scheduler/KAI-Scheduler"
+        }
+      ],
+      [
+        "Blox",
+        "模块化深度学习调度工具，可组合任务排序、资源放置和抢占策略。",
+        {
+          "代码": "https://github.com/msr-fiddle/blox"
+        }
+      ],
+      [
+        "Lucid",
+        "ASPLOS 2023 训练作业调度器，附集群实验的仿真脚本和复现说明。",
+        {
+          "代码": "https://github.com/S-Lab-System-Group/Lucid"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "大模型推理系统",
+    "items": [
+      [
+        "vLLM",
+        "以 PagedAttention 管理键值缓存，通过连续批处理提高推理吞吐量。",
+        {
+          "代码": "https://github.com/vllm-project/vllm"
+        }
+      ],
+      [
+        "SGLang",
+        "支持前缀缓存复用与结构化生成的语言模型和多模态模型推理框架。",
+        {
+          "代码": "https://github.com/sgl-project/sglang"
+        }
+      ],
+      [
+        "llm-d",
+        "Kubernetes 上的分布式推理系统，涵盖请求路由与预填充、解码分离部署。",
+        {
+          "代码": "https://github.com/llm-d/llm-d"
+        }
+      ],
+      [
+        "Vidur",
+        "微软大模型推理仿真器，用于评估不同并行策略与部署配置下的延迟和吞吐量。",
+        {
+          "代码": "https://github.com/microsoft/vidur"
+        }
+      ],
+      [
+        "Splitwise-Sim",
+        "分阶段推理集群模拟器，用于分析预填充和解码阶段的独立资源配置。",
+        {
+          "代码": "https://github.com/mutinifni/splitwise-sim"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "算电协同与低碳调度",
+    "items": [
+      [
+        "Google 数据中心需求响应",
+        "介绍如何在电网高峰期间削减数据中心负载，并推迟执行可延后任务。",
+        {
+          "案例": "https://cloud.google.com/blog/products/infrastructure/using-demand-response-to-reduce-data-center-power-consumption"
+        }
+      ],
+      [
+        "Carbon Aware SDK",
+        "绿色软件基金会提供的工具，按地区与时间查询碳强度，辅助计算任务选址与择时。",
+        {
+          "代码": "https://github.com/Green-Software-Foundation/carbon-aware-sdk"
+        }
+      ],
+      [
+        "Carbon Aware Scheduler",
+        "面向 Kubernetes 的调度器，根据电网碳强度安排作业执行时间。",
+        {
+          "代码": "https://github.com/carbon-aware/scheduler"
+        }
+      ],
+      [
+        "SustainCluster",
+        "面向多数据中心调度的仿真基准，联合考虑计算需求、制冷、电价与碳排放。",
+        {
+          "代码": "https://github.com/HewlettPackard/sustain-cluster"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "集群负载数据",
+    "items": [
+      [
+        "云计算公开数据集综述",
+        "团队整理云计算数据集的采集场景、属性和获取方式，附论文配套索引。",
+        {
+          "论文": "https://www.cs.newpaltz.edu/~lik/publications/Guozhi-Liu-ACM-CSUR-2025",
+          "索引": "https://github.com/ACAT-SCUT/Awesome-CloudComputing-Datasets"
+        },
+        true
+      ],
+      [
+        "Google Borg 集群轨迹",
+        "公开生产集群的任务事件、资源请求与使用记录，可分析调度约束和负载波动。",
+        {
+          "数据": "https://github.com/google/cluster-data"
+        }
+      ],
+      [
+        "Alibaba Cluster Trace",
+        "阿里巴巴生产环境中的多批次集群轨迹，包含混部、GPU 作业与模型服务等负载。",
+        {
+          "数据": "https://github.com/alibaba/clusterdata"
+        }
+      ],
+      [
+        "Alibaba xMaaS 2026",
+        "来自模型即服务平台的六个月匿名推理轨迹，记录线上与离线请求。",
+        {
+          "数据": "https://github.com/alibaba/clusterdata/blob/master/cluster-trace-v2026-maas/README.md"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "论文索引",
+    "items": [
+      [
+        "深度学习集群调度",
+        "按研究问题整理早期深度学习训练与推理调度论文。",
+        {
+          "索引": "https://github.com/S-Lab-System-Group/Awesome-DL-Scheduling-Papers"
+        }
+      ],
+      [
+        "ML Systems Papers",
+        "按系统方向汇集机器学习系统研究，覆盖分布式训练、资源管理和模型服务。",
+        {
+          "索引": "https://github.com/byungsoo-oh/ml-systems-papers"
+        }
+      ],
+      [
+        "LLM Systems Papers",
+        "收录大语言模型训练与推理优化相关论文和技术文章。",
+        {
+          "索引": "https://github.com/AmberLJC/LLMSys-PaperList"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "团队研究论文",
+    "items": [
+      [
+        "Concord",
+        "通过估计 GPU 作业之间的干扰，研究非对称作业组合与资源共享。",
+        {
+          "论文": "https://doi.org/10.1016/j.future.2026.108596"
+        },
+        true
+      ],
+      [
+        "Kairos",
+        "研究用户协作机制如何改善深度学习负载调度的确定性。",
+        {
+          "论文": "https://doi.org/10.1109/TPDS.2025.3624245"
+        },
+        true
+      ]
+    ]
+  }
+]

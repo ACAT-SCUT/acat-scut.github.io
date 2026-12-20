@@ -1,0 +1,193 @@
+[
+  {
+    "title": "专著与技术章节",
+    "items": [
+      [
+        "《性能之巅》",
+        "Brendan Gregg 从处理器、内存、文件系统和网络分析系统性能瓶颈。",
+        {
+          "作者主页": "https://www.brendangregg.com/systems-performance-2nd-edition-book.html"
+        }
+      ],
+      [
+        "Energy Efficient Servers",
+        "从处理器电源状态、平台设计到机房运行，介绍服务器节能的软硬件机制。",
+        {
+          "图书": "https://link.springer.com/book/10.1007/978-1-4302-6638-9"
+        }
+      ],
+      [
+        "服务器能效分析",
+        "吴文泰、林伟伟、李克勤撰写的百科全书章节，介绍能效指标和服务器功耗模型。",
+        {
+          "全文": "https://cs.newpaltz.edu/~lik/publications/chapters/Wentai-Wu-EST.pdf"
+        },
+        true
+      ],
+      [
+        "数据中心服务器节能技术",
+        "林伟伟、吴文泰、李克勤在《Data Center Handbook》中梳理服务器节能技术。",
+        {
+          "全文": "https://www.cs.newpaltz.edu/~lik/publications/chapters/Weiwei-Lin-DCH-2021.pdf"
+        },
+        true
+      ]
+    ]
+  },
+  {
+    "title": "能效标准与测评基准",
+    "items": [
+      [
+        "GB 43630-2023",
+        "《塔式和机架式服务器能效限定值及能效等级》，规定服务器能效分级与测试方法。",
+        {
+          "国家标准": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=0CBABD8219F6CFB2F54A520081119867"
+        }
+      ],
+      [
+        "GB 40879-2021",
+        "《数据中心能效限定值及能效等级》，涵盖电能利用效率（PUE）的计算与测量。",
+        {
+          "国家标准": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4AAF5CA9387980A1FEA1FA47ABA503BA"
+        }
+      ],
+      [
+        "SPECpower_ssj2008",
+        "公开测试报告列出服务器在不同负载率下的吞吐量、平均功率和每瓦性能。",
+        {
+          "基准": "https://www.spec.org/power/",
+          "结果": "https://www.spec.org/power_ssj2008/results/power_ssj2008/"
+        }
+      ],
+      [
+        "Green500",
+        "以每瓦浮点运算性能比较超算系统，提供历届榜单和系统配置。",
+        {
+          "榜单": "https://www.top500.org/lists/green500/"
+        }
+      ],
+      [
+        "MLPerf Inference: Datacenter",
+        "覆盖多类 AI 推理负载，提供吞吐量、延迟要求及配套功耗测评结果。",
+        {
+          "基准": "https://mlcommons.org/benchmarks/inference-datacenter/"
+        }
+      ],
+      [
+        "ML.ENERGY",
+        "对比生成式模型的推理耗时与能耗，可按模型和任务查看测试结果。",
+        {
+          "代码": "https://github.com/ml-energy/leaderboard"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "功耗监测与控制",
+    "items": [
+      [
+        "Linux Power Capping",
+        "Linux 内核的功率限制接口，说明 RAPL 能量计数器、功率上限和时间窗口。",
+        {
+          "文档": "https://docs.kernel.org/power/powercap/powercap.html"
+        }
+      ],
+      [
+        "NVIDIA DCGM",
+        "面向 GPU 集群的设备遥测与健康监控，支持通过 Prometheus 采集功率和温度。",
+        {
+          "文档": "https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
+          "代码": "https://github.com/NVIDIA/dcgm-exporter"
+        }
+      ],
+      [
+        "Zeus",
+        "测量机器学习任务的能耗和运行时间，支持搜索批大小及 GPU 功率上限。",
+        {
+          "代码": "https://github.com/ml-energy/zeus"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "集群运行数据",
+    "items": [
+      [
+        "Marconi100",
+        "意大利 CINECA 超算中心的多源监控记录，涵盖节点、作业和机房环境。",
+        {
+          "数据": "https://zenodo.org/records/7588815"
+        }
+      ],
+      [
+        "PM100",
+        "基于 Marconi100 整理的作业功率数据，包含约 23 万项作业和节点功率序列。",
+        {
+          "数据": "https://zenodo.org/records/8129258"
+        }
+      ],
+      [
+        "SURFace",
+        "荷兰 SURF 的 Lisa 集群运行记录，附作业特征与资源使用分析脚本。",
+        {
+          "代码": "https://github.com/sara-nl/SURFace"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "制冷与供电系统",
+    "items": [
+      [
+        "数据中心节能设计指南",
+        "美国能源部指南，从机架气流组织、冷热通道到不间断电源与配电损耗。",
+        {
+          "指南": "https://www.energy.gov/cmei/femp/articles/best-practices-guide-energy-efficient-data-center-design"
+        }
+      ],
+      [
+        "SustainDC",
+        "在同一仿真环境中联合研究任务延迟、制冷控制与储能调度。",
+        {
+          "代码": "https://github.com/HewlettPackard/dc-rl"
+        }
+      ],
+      [
+        "SustainCluster",
+        "结合不同地区的气象、电价和电网碳强度，模拟多数据中心的负载分配和制冷能耗。",
+        {
+          "代码": "https://github.com/HewlettPackard/sustain-cluster"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "团队研究论文",
+    "items": [
+      [
+        "NoSPF",
+        "针对云数据中心服务器功耗的非平稳变化，研究长期功耗预测。",
+        {
+          "论文": "https://doi.org/10.1109/TC.2025.3624486"
+        },
+        true
+      ],
+      [
+        "TEVP",
+        "将服务器热分布和制冷开销引入虚拟机放置决策，分析计算与散热的相互影响。",
+        {
+          "论文": "https://doi.org/10.1016/j.future.2024.07.020"
+        },
+        true
+      ],
+      [
+        "TSPT",
+        "针对混合精度基准 HPL-MxP 的能效优化，采用两阶段参数调优方法。",
+        {
+          "论文": "https://doi.org/10.1016/j.future.2026.108501"
+        },
+        true
+      ]
+    ]
+  }
+]

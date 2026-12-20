@@ -1,5 +1,6 @@
 """Render homepage sections, research directions, and the publication archive."""
 
+import resources
 from collections import defaultdict
 from datetime import date
 from hashlib import sha256
@@ -183,7 +184,7 @@ def render_home_research(directions):
       <h3>{heading}</h3>
       <div>
         <p>{text(direction["summary"])}</p>
-        <details class="research-projects"><summary>相关课题（{len(direction["projects"])}）</summary><ul>{projects}</ul></details>
+        <div class="study-links"><details class="research-projects"><summary>相关课题（{len(direction["projects"])}）</summary><ul>{projects}</ul></details><a href="resources/{direction['id']}.html">相关学习资料 →</a></div>
       </div>
     </div>''')
     return f'''<section class="section" id="research" aria-labelledby="research-title">
@@ -229,7 +230,8 @@ def render_research(directions, papers):
   <div class="research-evidence">
     <h3>代表论文</h3>
     <ul class="works">{"".join(featured)}</ul>
-    {link(f"publications.html?topic={key}", "查看本方向论文", "research-filter-link")}
+    <div class="study-destinations">{link(f"publications.html?topic={key}", "查看本方向论文", "research-filter-link")}
+    {link(f"resources/{key}.html", "相关学习资料", "research-filter-link")}</div>
   </div>
 </section>''')
     return f'''<header class="page-head"><h1>研究方向</h1></header>
@@ -315,6 +317,7 @@ def main():
     for page in SITE.glob("*.html"):
         for asset in ("edition.css", "edition.js", "atmosphere.css", "atmosphere.js"):
             version_asset(page.name, asset)
+    resources.render(directions)
     print(f'Built {len(directions)} research sections and {len(catalog["records"])} publication records.')
 
 

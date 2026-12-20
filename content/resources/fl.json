@@ -1,0 +1,279 @@
+[
+  {
+    "title": "边云协同与设备管理",
+    "items": [
+      [
+        "Docker",
+        "介绍镜像构建、容器网络与存储卷，覆盖边缘服务打包和部署所需的基础操作。",
+        {
+          "文档": "https://docs.docker.com/learn/"
+        }
+      ],
+      [
+        "KubeEdge",
+        "将 Kubernetes 的应用编排扩展到边缘节点，支持设备管理与断网自治。",
+        {
+          "中文": "https://github.com/kubeedge/kubeedge/blob/master/README_zh.md",
+          "代码": "https://github.com/kubeedge/kubeedge"
+        }
+      ],
+      [
+        "Sedna",
+        "基于 KubeEdge 的边云协同框架，提供联合推理、增量学习与联邦学习组件。",
+        {
+          "中文": "https://github.com/kubeedge/sedna/blob/main/README_zh.md",
+          "代码": "https://github.com/kubeedge/sedna"
+        }
+      ],
+      [
+        "昇腾 CANN 样例库",
+        "面向 Atlas 等昇腾平台，展示 AscendCL 的设备管理、模型加载、推理与媒体处理接口。",
+        {
+          "中文": "https://github.com/Ascend/samples/blob/master/README_CN.md",
+          "代码": "https://github.com/Ascend/samples"
+        }
+      ],
+      [
+        "Automated Machine Learning",
+        "涵盖超参数优化、神经架构搜索与自动建模系统，讨论如何在计算预算内选择模型。",
+        {
+          "电子书": "https://automl.org/wp-content/uploads/2019/05/AutoML_Book.pdf"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "端侧推理与模型压缩",
+    "items": [
+      [
+        "ExecuTorch",
+        "将 PyTorch 模型导出为端侧程序，利用硬件后端在移动设备与嵌入式平台上执行推理。",
+        {
+          "文档": "https://docs.pytorch.org/executorch/stable/pathway-beginner.html",
+          "代码": "https://github.com/pytorch/executorch"
+        }
+      ],
+      [
+        "MCUNet",
+        "联合设计神经网络与推理引擎，在微控制器的内存和存储限制下运行视觉模型。",
+        {
+          "项目": "https://hanlab.mit.edu/projects/mcunet",
+          "代码": "https://github.com/mit-han-lab/mcunet"
+        }
+      ],
+      [
+        "AWQ",
+        "利用激活分布识别重要权重通道，降低大语言模型低比特权重量化带来的精度损失。",
+        {
+          "论文": "https://arxiv.org/abs/2306.00978",
+          "代码": "https://github.com/mit-han-lab/llm-awq"
+        }
+      ],
+      [
+        "MLC LLM",
+        "借助机器学习编译技术，将大语言模型部署到不同操作系统和 GPU 后端。",
+        {
+          "文档": "https://llm.mlc.ai/docs/",
+          "代码": "https://github.com/mlc-ai/mlc-llm"
+        }
+      ],
+      [
+        "LiteRT-LM",
+        "Google 面向本地大模型推理的跨平台运行库，提供会话管理与模型执行接口。",
+        {
+          "官网": "https://ai.google.dev/edge/litert-lm",
+          "代码": "https://github.com/google-ai-edge/LiteRT-LM"
+        }
+      ],
+      [
+        "TensorRT Edge-LLM",
+        "面向 NVIDIA 边缘平台的大模型推理框架，提供模型导出、引擎构建与执行工具。",
+        {
+          "文档": "https://nvidia.github.io/TensorRT-Edge-LLM/",
+          "代码": "https://github.com/NVIDIA/TensorRT-Edge-LLM"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "联邦学习课程与综述",
+    "items": [
+      [
+        "Google Research · 联邦学习",
+        "以手机输入法为例，解释设备端训练、本地更新和服务器聚合如何协同工作。",
+        {
+          "文章": "https://research.google/blog/federated-learning-collaborative-machine-learning-without-centralized-training-data/"
+        }
+      ],
+      [
+        "CMU 10-719",
+        "Virginia Smith 主讲的联邦与协作学习研讨课，按主题列出每周论文与讨论材料。",
+        {
+          "课程": "https://www.cs.cmu.edu/~smithv/10719/"
+        }
+      ],
+      [
+        "Advances and Open Problems in Federated Learning",
+        "Kairouz 等系统梳理跨设备和跨机构联邦学习中的优化、隐私及系统问题。",
+        {
+          "综述": "https://arxiv.org/abs/1912.04977"
+        }
+      ],
+      [
+        "Awesome Federated Learning",
+        "FedML 按优化方法、通信效率、异构性与应用场景整理的联邦学习论文索引。",
+        {
+          "索引": "https://github.com/FedML-AI/FedML/blob/master/research/Awesome-Federated-Learning.md"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "联邦优化算法",
+    "items": [
+      [
+        "FedAvg",
+        "客户端执行多步本地训练，服务器按样本量加权平均模型参数，减少通信轮次。",
+        {
+          "论文": "https://proceedings.mlr.press/v54/mcmahan17a.html"
+        }
+      ],
+      [
+        "FedProx",
+        "在本地目标中加入近端项，限制局部模型偏离全局模型的程度，适应设备算力和数据差异。",
+        {
+          "论文": "https://arxiv.org/abs/1812.06127",
+          "代码": "https://github.com/litian96/FedProx"
+        }
+      ],
+      [
+        "SCAFFOLD",
+        "通过控制变量修正本地更新方向，缓解客户端数据分布不同引起的训练漂移。",
+        {
+          "论文": "https://proceedings.mlr.press/v119/karimireddy20a.html"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "联邦训练框架",
+    "items": [
+      [
+        "Flower",
+        "支持多种机器学习框架，PyTorch 示例展示客户端训练、服务器聚合与本地仿真。",
+        {
+          "文档": "https://flower.ai/docs/examples/quickstart-pytorch.html"
+        }
+      ],
+      [
+        "TensorFlow Federated",
+        "提供联邦学习接口与底层联邦计算算子，用于构建和模拟分布式训练过程。",
+        {
+          "文档": "https://www.tensorflow.org/federated"
+        }
+      ],
+      [
+        "FedML",
+        "提供联邦算法、模拟训练与多设备部署组件，支持跨设备和跨机构场景。",
+        {
+          "代码": "https://github.com/FedML-AI/FedML"
+        }
+      ],
+      [
+        "FederatedScope",
+        "用事件驱动机制组织客户端与服务器的交互，支持个性化训练及异步联邦学习。",
+        {
+          "代码": "https://github.com/alibaba/FederatedScope"
+        }
+      ],
+      [
+        "FATE",
+        "面向跨机构协作的数据建模平台，覆盖纵向联邦学习、样本对齐与隐私计算。",
+        {
+          "代码": "https://github.com/FederatedAI/FATE"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "数据集与评测基准",
+    "items": [
+      [
+        "MLPerf Tiny",
+        "以关键词识别、异常检测等任务评测微控制器的推理时延、精度与能耗。",
+        {
+          "代码": "https://github.com/mlcommons/tiny"
+        }
+      ],
+      [
+        "MLPerf Mobile",
+        "在移动设备上运行统一的推理任务，对照不同硬件平台与推理后端的性能。",
+        {
+          "代码": "https://github.com/mlcommons/mobile_app_open"
+        }
+      ],
+      [
+        "LEAF",
+        "提供按用户或设备划分的联邦数据集、基线模型与评测脚本，保留真实数据分布差异。",
+        {
+          "论文": "https://arxiv.org/abs/1812.01097",
+          "代码": "https://github.com/TalwalkarLab/leaf"
+        }
+      ],
+      [
+        "NIID-Bench",
+        "比较多种非独立同分布数据划分方式下的联邦算法，覆盖标签、特征和样本量偏斜。",
+        {
+          "论文": "https://arxiv.org/abs/2102.02079",
+          "代码": "https://github.com/Xtra-Computing/NIID-Bench"
+        }
+      ],
+      [
+        "FedScale",
+        "将设备性能和网络轨迹引入大规模联邦训练，评估模型精度、训练时间与通信开销。",
+        {
+          "代码": "https://github.com/SymbioticLab/FedScale"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "团队研究成果",
+    "items": [
+      [
+        "PAWSSP",
+        "利用工作流中任务之间的并行性，联合优化边缘服务放置与任务调度。",
+        {
+          "论文": "https://doi.org/10.1109/TSC.2025.3643326"
+        },
+        true
+      ],
+      [
+        "AdaptiveFL",
+        "针对客户端可用带宽随时间变化的问题，研究联邦训练中的自适应通信策略。",
+        {
+          "论文": "https://doi.org/10.1109/TNNLS.2025.3560656",
+          "代码": "https://github.com/Lslland/AdaptiveFL"
+        },
+        true
+      ],
+      [
+        "SynFlowFL",
+        "利用动态突触流衡量网络连接的重要性，在资源受限设备上构建个性化联邦模型。",
+        {
+          "论文": "https://doi.org/10.1109/TETCI.2025.3526941"
+        },
+        true
+      ],
+      [
+        "Prodigal",
+        "分析联邦训练中后门污染的传播过程，结合参数共识与个性化模型分发进行防御。",
+        {
+          "论文": "https://doi.org/10.1016/j.knosys.2025.114903",
+          "代码": "https://github.com/Lslland/Prodigal"
+        },
+        true
+      ]
+    ]
+  }
+]

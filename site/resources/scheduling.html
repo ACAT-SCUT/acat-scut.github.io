@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f3d75">
+<meta name="description" content="算力优化和算电协同相关学习资料，涵盖云计算与集群管理、异构算力与训练调度、大模型推理系统、算电协同与低碳调度、集群负载数据、论文索引、团队研究论文。">
+<meta property="og:title" content="算力优化和算电协同 · 学习资料 · ACAT @ SCUT">
+<meta property="og:description" content="算力优化和算电协同相关学习资料，涵盖云计算与集群管理、异构算力与训练调度、大模型推理系统、算电协同与低碳调度、集群负载数据、论文索引、团队研究论文。">
+<meta property="og:type" content="website">
+<title>算力优化和算电协同 · 学习资料 · ACAT @ SCUT</title>
+<link rel="canonical" href="https://acat-scut.github.io/resources/scheduling.html">
+<link rel="icon" href="../assets/acat-logo.png">
+<link rel="stylesheet" href="../styles.css?v=bd7c4815ee">
+<link rel="stylesheet" href="../pages.css?v=d1b7051040">
+<link rel="stylesheet" href="../sidebar.css?v=d7eed27a1a">
+<link rel="stylesheet" href="../layout.css?v=a8a45fa4ff">
+<link rel="stylesheet" href="../publication-layout.css?v=7112abb340">
+<script src="../site-visit-counter.js" defer></script>
+<link rel="stylesheet" href="../edition.css?v=91791356c7">
+<script defer src="../edition.js?v=e64b79a6fc"></script>
+<link rel="stylesheet" href="../atmosphere.css?v=05ce821530">
+<script src="../atmosphere.js?v=9065f8343a"></script>
+<link rel="stylesheet" href="../library.css?v=96cca362b6">
+<script defer src="../library.js?v=5847152811"></script>
+</head>
+<body class="back-to-top-page library">
+<div id="page-top" tabindex="-1" role="region" aria-label="页首"></div>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="page-shell">
+<aside class="sidebar" aria-label="ACAT 团队概览">
+  <div class="lab-identity">
+    <a class="lab-mark" href="../index.html" aria-label="ACAT 首页"><img class="lab-logo" src="../assets/acat-logo-transparent.png" width="52" height="52" alt=""></a>
+    <div>
+      <a class="lab-name" href="../index.html">ACAT <span>@ SCUT</span></a>
+      <p class="lab-chinese">先进计算体系结构团队</p>
+    </div>
+    <p class="affiliation">华南理工大学</p>
+  </div>
+  <nav class="site-nav" aria-label="网站导航">
+    <a href="../index.html">首页</a>
+    <a href="../research.html" aria-current="page">研究方向</a>
+    <a href="../publications.html">论文成果</a>
+    <a href="../people.html">团队成员</a>
+    <a href="../join.html">加入我们</a>
+  </nav>
+  <div class="sidebar-lead">
+    <img class="advisor-portrait" src="../assets/weiwei-lin.jpg" width="42" height="42" alt="">
+    <div class="advisor-identity">
+      <a class="advisor-name" href="../people.html#team-lead">林伟伟 <span lang="en">Weiwei Lin</span></a>
+      <p><span>团队负责人</span><span>教授、博士生导师</span></p>
+    </div>
+  </div>
+  <button hidden class="more" aria-controls="links" aria-expanded="false">常用链接</button>
+  <div id="links"><nav class="sidebar-resources" aria-label="常用链接">
+    <a href="https://www.scholat.com/linweiwei">学者网</a>
+    <a href="https://www2.scut.edu.cn/cs/2017/0629/c22284a328098/page.htm">学院主页</a>
+    <a href="https://scholar.google.com/citations?user=IWsha94AAAAJ">谷歌学术</a>
+    <a href="https://github.com/ACAT-SCUT">GitHub</a>
+  </nav>
+  <figure class="sidebar-wechat">
+    <figcaption><span>团队微信公众号</span><strong>ABC学术技术分享</strong></figcaption>
+    <a href="../assets/abc-wechat-qrcode.png" aria-label="查看团队微信公众号二维码原图">
+      <img src="../assets/abc-wechat-qrcode.png" width="430" height="430" alt="ABC学术技术分享微信公众号二维码">
+    </a>
+  </figure></div>
+</aside>
+<div class="page-content">
+<main id="main" tabindex="-1">
+<header class="library-head">
+<div class="crumb"><a href="../research.html#scheduling">研究方向</a> <span>/</span> 相关学习资料</div>
+<h1>算力优化和算电协同</h1>
+<img src="../assets/reading-scheduling.svg" alt="" width="240" height="80">
+</header>
+<nav class="subjects" aria-label="切换研究方向"><a href="power.html" aria-label="绿色计算"><span>绿色计算</span><span>节能</span></a><a href="scheduling.html" aria-label="算力与算电" aria-current="page"><span>算力与算电</span><span>调度</span></a><a href="llm.html" aria-label="大模型与智能体"><span>大模型与智能体</span><span>大模型</span></a><a href="ts.html" aria-label="时序预测"><span>时序预测</span><span>时序</span></a><a href="fl.html" aria-label="边缘与联邦"><span>边缘与联邦</span><span>边缘与联邦</span></a></nav>
+<div class="library-grid">
+<nav class="contents" aria-label="资料分类"><strong>本页目录</strong><a href="#part-1">云计算与集群管理</a><a href="#part-2">异构算力与训练调度</a><a href="#part-3">大模型推理系统</a><a href="#part-4">算电协同与低碳调度</a><a href="#part-5">集群负载数据</a><a href="#part-6">论文索引</a><a href="#part-7">团队研究论文</a>
+<a class="papers" href="../publications.html?topic=scheduling">本方向论文 →</a></nav>
+<div class="shelf">
+<div class="find" hidden><label><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="搜索本方向资料" aria-label="搜索本方向资料"></label><output aria-live="polite"></output></div>
+<p class="empty" hidden>未找到相关资料，请更换关键词。</p>
+<section id="part-1"><h2><span>01</span>云计算与集群管理</h2>
+<ul><li><h3>《分布式计算、云计算与大数据》<small>ACAT</small></h3><p>林伟伟、刘波、刘发贵编著，第二版介绍分布式系统、虚拟化与大数据处理。</p><div class="destinations"><a href="https://www.cmpedu.com/books/book/5608230.htm" target="_blank" rel="noopener noreferrer" aria-label="《分布式计算、云计算与大数据》 · 图书">图书</a></div></li>
+<li><h3>《云计算与大数据技术理论及应用》<small>ACAT</small></h3><p>林伟伟、彭绍亮编著，从分布式计算原理延伸至云计算、雾计算与应用案例。</p><div class="destinations"><a href="https://www.tup.com.cn/booksCenter/book_07469301.html" target="_blank" rel="noopener noreferrer" aria-label="《云计算与大数据技术理论及应用》 · 图书">图书</a></div></li>
+<li><h3>Kubernetes 调度器</h3><p>中文文档介绍 Pod 的调度周期、候选节点过滤与打分机制。</p><div class="destinations"><a href="https://kubernetes.io/zh-cn/docs/concepts/scheduling-eviction/kube-scheduler/" target="_blank" rel="noopener noreferrer" aria-label="Kubernetes 调度器 · 文档">文档</a></div></li>
+<li><h3>Slurm</h3><p>面向高性能计算集群的调度配置指南，解释优先级、资源预留与回填调度。</p><div class="destinations"><a href="https://slurm.schedmd.com/sched_config.html" target="_blank" rel="noopener noreferrer" aria-label="Slurm · 文档">文档</a></div></li>
+<li><h3>CloudSim</h3><p>用数据中心、主机、虚拟机和计算任务等对象模拟资源分配策略。</p><div class="destinations"><a href="https://github.com/Cloudslab/cloudsim" target="_blank" rel="noopener noreferrer" aria-label="CloudSim · 代码">代码</a></div></li></ul></section>
+<section id="part-2"><h2><span>02</span>异构算力与训练调度</h2>
+<ul><li><h3>Volcano</h3><p>Kubernetes 批处理系统，提供队列管理与多任务成组调度。</p><div class="destinations"><a href="https://github.com/volcano-sh/volcano" target="_blank" rel="noopener noreferrer" aria-label="Volcano · 代码">代码</a></div></li>
+<li><h3>昇腾 MindCluster</h3><p>面向昇腾集群的设备发现、NPU 虚拟化、资源监测与任务调度。</p><div class="destinations"><a href="https://github.com/Ascend/mind-cluster" target="_blank" rel="noopener noreferrer" aria-label="昇腾 MindCluster · 代码">代码</a></div></li>
+<li><h3>KAI Scheduler</h3><p>面向 AI 工作负载的 Kubernetes 调度器，支持 GPU 共享与分层队列。</p><div class="destinations"><a href="https://github.com/kai-scheduler/KAI-Scheduler" target="_blank" rel="noopener noreferrer" aria-label="KAI Scheduler · 代码">代码</a></div></li>
+<li><h3>Blox</h3><p>模块化深度学习调度工具，可组合任务排序、资源放置和抢占策略。</p><div class="destinations"><a href="https://github.com/msr-fiddle/blox" target="_blank" rel="noopener noreferrer" aria-label="Blox · 代码">代码</a></div></li>
+<li><h3>Lucid</h3><p>ASPLOS 2023 训练作业调度器，附集群实验的仿真脚本和复现说明。</p><div class="destinations"><a href="https://github.com/S-Lab-System-Group/Lucid" target="_blank" rel="noopener noreferrer" aria-label="Lucid · 代码">代码</a></div></li></ul></section>
+<section id="part-3"><h2><span>03</span>大模型推理系统</h2>
+<ul><li><h3>vLLM</h3><p>以 PagedAttention 管理键值缓存，通过连续批处理提高推理吞吐量。</p><div class="destinations"><a href="https://github.com/vllm-project/vllm" target="_blank" rel="noopener noreferrer" aria-label="vLLM · 代码">代码</a></div></li>
+<li><h3>SGLang</h3><p>支持前缀缓存复用与结构化生成的语言模型和多模态模型推理框架。</p><div class="destinations"><a href="https://github.com/sgl-project/sglang" target="_blank" rel="noopener noreferrer" aria-label="SGLang · 代码">代码</a></div></li>
+<li><h3>llm-d</h3><p>Kubernetes 上的分布式推理系统，涵盖请求路由与预填充、解码分离部署。</p><div class="destinations"><a href="https://github.com/llm-d/llm-d" target="_blank" rel="noopener noreferrer" aria-label="llm-d · 代码">代码</a></div></li>
+<li><h3>Vidur</h3><p>微软大模型推理仿真器，用于评估不同并行策略与部署配置下的延迟和吞吐量。</p><div class="destinations"><a href="https://github.com/microsoft/vidur" target="_blank" rel="noopener noreferrer" aria-label="Vidur · 代码">代码</a></div></li>
+<li><h3>Splitwise-Sim</h3><p>分阶段推理集群模拟器，用于分析预填充和解码阶段的独立资源配置。</p><div class="destinations"><a href="https://github.com/mutinifni/splitwise-sim" target="_blank" rel="noopener noreferrer" aria-label="Splitwise-Sim · 代码">代码</a></div></li></ul></section>
+<section id="part-4"><h2><span>04</span>算电协同与低碳调度</h2>
+<ul><li><h3>Google 数据中心需求响应</h3><p>介绍如何在电网高峰期间削减数据中心负载，并推迟执行可延后任务。</p><div class="destinations"><a href="https://cloud.google.com/blog/products/infrastructure/using-demand-response-to-reduce-data-center-power-consumption" target="_blank" rel="noopener noreferrer" aria-label="Google 数据中心需求响应 · 案例">案例</a></div></li>
+<li><h3>Carbon Aware SDK</h3><p>绿色软件基金会提供的工具，按地区与时间查询碳强度，辅助计算任务选址与择时。</p><div class="destinations"><a href="https://github.com/Green-Software-Foundation/carbon-aware-sdk" target="_blank" rel="noopener noreferrer" aria-label="Carbon Aware SDK · 代码">代码</a></div></li>
+<li><h3>Carbon Aware Scheduler</h3><p>面向 Kubernetes 的调度器，根据电网碳强度安排作业执行时间。</p><div class="destinations"><a href="https://github.com/carbon-aware/scheduler" target="_blank" rel="noopener noreferrer" aria-label="Carbon Aware Scheduler · 代码">代码</a></div></li>
+<li><h3>SustainCluster</h3><p>面向多数据中心调度的仿真基准，联合考虑计算需求、制冷、电价与碳排放。</p><div class="destinations"><a href="https://github.com/HewlettPackard/sustain-cluster" target="_blank" rel="noopener noreferrer" aria-label="SustainCluster · 代码">代码</a></div></li></ul></section>
+<section id="part-5"><h2><span>05</span>集群负载数据</h2>
+<ul><li><h3>云计算公开数据集综述<small>ACAT</small></h3><p>团队整理云计算数据集的采集场景、属性和获取方式，附论文配套索引。</p><div class="destinations"><a href="https://www.cs.newpaltz.edu/~lik/publications/Guozhi-Liu-ACM-CSUR-2025" target="_blank" rel="noopener noreferrer" aria-label="云计算公开数据集综述 · 论文">论文</a><a href="https://github.com/ACAT-SCUT/Awesome-CloudComputing-Datasets" target="_blank" rel="noopener noreferrer" aria-label="云计算公开数据集综述 · 索引">索引</a></div></li>
+<li><h3>Google Borg 集群轨迹</h3><p>公开生产集群的任务事件、资源请求与使用记录，可分析调度约束和负载波动。</p><div class="destinations"><a href="https://github.com/google/cluster-data" target="_blank" rel="noopener noreferrer" aria-label="Google Borg 集群轨迹 · 数据">数据</a></div></li>
+<li><h3>Alibaba Cluster Trace</h3><p>阿里巴巴生产环境中的多批次集群轨迹，包含混部、GPU 作业与模型服务等负载。</p><div class="destinations"><a href="https://github.com/alibaba/clusterdata" target="_blank" rel="noopener noreferrer" aria-label="Alibaba Cluster Trace · 数据">数据</a></div></li>
+<li><h3>Alibaba xMaaS 2026</h3><p>来自模型即服务平台的六个月匿名推理轨迹，记录线上与离线请求。</p><div class="destinations"><a href="https://github.com/alibaba/clusterdata/blob/master/cluster-trace-v2026-maas/README.md" target="_blank" rel="noopener noreferrer" aria-label="Alibaba xMaaS 2026 · 数据">数据</a></div></li></ul></section>
+<section id="part-6"><h2><span>06</span>论文索引</h2>
+<ul><li><h3>深度学习集群调度</h3><p>按研究问题整理早期深度学习训练与推理调度论文。</p><div class="destinations"><a href="https://github.com/S-Lab-System-Group/Awesome-DL-Scheduling-Papers" target="_blank" rel="noopener noreferrer" aria-label="深度学习集群调度 · 索引">索引</a></div></li>
+<li><h3>ML Systems Papers</h3><p>按系统方向汇集机器学习系统研究，覆盖分布式训练、资源管理和模型服务。</p><div class="destinations"><a href="https://github.com/byungsoo-oh/ml-systems-papers" target="_blank" rel="noopener noreferrer" aria-label="ML Systems Papers · 索引">索引</a></div></li>
+<li><h3>LLM Systems Papers</h3><p>收录大语言模型训练与推理优化相关论文和技术文章。</p><div class="destinations"><a href="https://github.com/AmberLJC/LLMSys-PaperList" target="_blank" rel="noopener noreferrer" aria-label="LLM Systems Papers · 索引">索引</a></div></li></ul></section>
+<section id="part-7"><h2><span>07</span>团队研究论文</h2>
+<ul><li><h3>Concord<small>ACAT</small></h3><p>通过估计 GPU 作业之间的干扰，研究非对称作业组合与资源共享。</p><div class="destinations"><a href="https://doi.org/10.1016/j.future.2026.108596" target="_blank" rel="noopener noreferrer" aria-label="Concord · 论文">论文</a></div></li>
+<li><h3>Kairos<small>ACAT</small></h3><p>研究用户协作机制如何改善深度学习负载调度的确定性。</p><div class="destinations"><a href="https://doi.org/10.1109/TPDS.2025.3624245" target="_blank" rel="noopener noreferrer" aria-label="Kairos · 论文">论文</a></div></li></ul></section>
+</div></div>
+</main>
+<footer><span>© 2026 ACAT @ SCUT</span></footer>
+</div>
+</div>
+<a class="back-to-top" href="#page-top" aria-label="回到顶部"><svg class="site-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 3h14"/><path d="m18 13-6-6-6 6"/><path d="M12 7v14"/></svg></a>
+</body>
+</html>
