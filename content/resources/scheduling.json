@@ -1,5 +1,31 @@
 [
   {
+    "title": "论文索引",
+    "items": [
+      [
+        "ML Systems Papers",
+        "按系统方向汇集机器学习系统研究，覆盖分布式训练、资源管理和模型服务。",
+        {
+          "索引": "https://github.com/byungsoo-oh/ml-systems-papers"
+        }
+      ],
+      [
+        "LLM Systems Papers",
+        "按会议与系统问题查找大模型训练、推理服务和智能体执行优化论文。",
+        {
+          "索引": "https://github.com/AmberLJC/LLMSys-PaperList"
+        }
+      ],
+      [
+        "深度学习集群调度",
+        "按研究问题整理早期深度学习训练与推理调度论文。",
+        {
+          "索引": "https://github.com/S-Lab-System-Group/Awesome-DL-Scheduling-Papers"
+        }
+      ]
+    ]
+  },
+  {
     "title": "云计算与集群管理",
     "items": [
       [
@@ -44,6 +70,14 @@
   {
     "title": "异构算力与训练调度",
     "items": [
+      [
+        "DynaRL",
+        "针对多轮工具调用和生成长度差异造成的等待，在强化学习各阶段之间动态调配 GPU。",
+        {
+          "OSDI": "https://www.usenix.org/conference/osdi26/presentation/wang-yuanqing"
+        },
+        2026
+      ],
       [
         "Volcano",
         "Kubernetes 批处理系统，提供队列管理与多任务成组调度。",
@@ -106,6 +140,13 @@
         }
       ],
       [
+        "NVIDIA Dynamo",
+        "根据各节点已有的键值缓存选择推理实例，支持在不同 GPU 上分别执行预填充和解码。",
+        {
+          "代码": "https://github.com/ai-dynamo/dynamo"
+        }
+      ],
+      [
         "Vidur",
         "微软大模型推理仿真器，用于评估不同并行策略与部署配置下的延迟和吞吐量。",
         {
@@ -125,10 +166,35 @@
     "title": "算电协同与低碳调度",
     "items": [
       [
-        "Google 数据中心需求响应",
-        "介绍如何在电网高峰期间削减数据中心负载，并推迟执行可延后任务。",
+        "SPADE",
+        "结合电价、碳强度等外部信号和任务依赖关系，决定批处理作业何时运行、分配多少资源。",
         {
-          "案例": "https://cloud.google.com/blog/products/infrastructure/using-demand-response-to-reduce-data-center-power-consumption"
+          "OSDI": "https://www.usenix.org/conference/osdi26/presentation/lechowicz"
+        },
+        2026
+      ],
+      [
+        "OpenG2G",
+        "将推理功率轨迹接入配电网仿真器，分析推理批大小对电网电压和服务延迟的影响。",
+        {
+          "代码": "https://github.com/gpu2grid/openg2g"
+        },
+        2026
+      ],
+      [
+        "Emerald Conductor",
+        "在凤凰城的 256 卡 GPU 集群上，研究人员依据电网信号调度 AI 作业，测量连续三小时削峰期间的服务质量。",
+        {
+          "预印本": "https://arxiv.org/abs/2507.00909"
+        },
+        2025
+      ],
+      [
+        "Google 数据中心需求响应",
+        "Google 介绍如何在用电高峰推迟部分计算任务，以及 2026 年与电力公司签约的 1 GW 需求响应计划。",
+        {
+          "案例": "https://cloud.google.com/blog/products/infrastructure/using-demand-response-to-reduce-data-center-power-consumption",
+          "进展": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/demand-response-data-center-milestone/"
         }
       ],
       [
@@ -158,13 +224,29 @@
     "title": "集群负载数据",
     "items": [
       [
+        "Alibaba xMaaS 2026",
+        "来自模型即服务平台的六个月匿名推理轨迹，记录线上与离线请求。",
+        {
+          "数据": "https://github.com/alibaba/clusterdata/blob/master/cluster-trace-v2026-maas/README.md"
+        }
+      ],
+      [
+        "Alibaba GPU Trace 2026",
+        "约六个月的异构 GPU 集群轨迹，覆盖开发、训练、在线推理和离线推理，可用于研究资源碎片与优先级调度。",
+        {
+          "OSDI": "https://www.usenix.org/conference/osdi26/presentation/li-suyi",
+          "数据": "https://github.com/alibaba/clusterdata/blob/master/cluster-trace-gpu-v2026/README.md"
+        }
+      ],
+      [
         "云计算公开数据集综述",
         "团队整理云计算数据集的采集场景、属性和获取方式，附论文配套索引。",
         {
           "论文": "https://www.cs.newpaltz.edu/~lik/publications/Guozhi-Liu-ACM-CSUR-2025",
           "索引": "https://github.com/ACAT-SCUT/Awesome-CloudComputing-Datasets"
         },
-        true
+        true,
+        2025
       ],
       [
         "Google Borg 集群轨迹",
@@ -179,39 +261,6 @@
         {
           "数据": "https://github.com/alibaba/clusterdata"
         }
-      ],
-      [
-        "Alibaba xMaaS 2026",
-        "来自模型即服务平台的六个月匿名推理轨迹，记录线上与离线请求。",
-        {
-          "数据": "https://github.com/alibaba/clusterdata/blob/master/cluster-trace-v2026-maas/README.md"
-        }
-      ]
-    ]
-  },
-  {
-    "title": "论文索引",
-    "items": [
-      [
-        "深度学习集群调度",
-        "按研究问题整理早期深度学习训练与推理调度论文。",
-        {
-          "索引": "https://github.com/S-Lab-System-Group/Awesome-DL-Scheduling-Papers"
-        }
-      ],
-      [
-        "ML Systems Papers",
-        "按系统方向汇集机器学习系统研究，覆盖分布式训练、资源管理和模型服务。",
-        {
-          "索引": "https://github.com/byungsoo-oh/ml-systems-papers"
-        }
-      ],
-      [
-        "LLM Systems Papers",
-        "收录大语言模型训练与推理优化相关论文和技术文章。",
-        {
-          "索引": "https://github.com/AmberLJC/LLMSys-PaperList"
-        }
       ]
     ]
   },
@@ -224,7 +273,8 @@
         {
           "论文": "https://doi.org/10.1016/j.future.2026.108596"
         },
-        true
+        true,
+        2026
       ],
       [
         "Kairos",
@@ -232,7 +282,8 @@
         {
           "论文": "https://doi.org/10.1109/TPDS.2025.3624245"
         },
-        true
+        true,
+        2025
       ]
     ]
   }

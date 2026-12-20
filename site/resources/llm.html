@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0f3d75">
-<meta name="description" content="大模型与智能体技术相关学习资料，涵盖基础教材与课程、语言模型架构与训练、高效微调与偏好对齐、智能体与工具调用、数据治理与多模态应用、推理服务与能效、能力与安全评测、团队开源成果。">
+<meta name="description" content="大模型与智能体技术相关学习资料，涵盖论文索引与评测榜单、基础教材与课程、语言模型架构与训练、高效微调与强化学习、智能体与工具调用、长程任务、记忆与多智能体协作、数据治理与多模态应用、推理服务与能效、模型与智能体评测、团队开源成果。">
 <meta property="og:title" content="大模型与智能体技术 · 学习资料 · ACAT @ SCUT">
-<meta property="og:description" content="大模型与智能体技术相关学习资料，涵盖基础教材与课程、语言模型架构与训练、高效微调与偏好对齐、智能体与工具调用、数据治理与多模态应用、推理服务与能效、能力与安全评测、团队开源成果。">
+<meta property="og:description" content="大模型与智能体技术相关学习资料，涵盖论文索引与评测榜单、基础教材与课程、语言模型架构与训练、高效微调与强化学习、智能体与工具调用、长程任务、记忆与多智能体协作、数据治理与多模态应用、推理服务与能效、模型与智能体评测、团队开源成果。">
 <meta property="og:type" content="website">
 <title>大模型与智能体技术 · 学习资料 · ACAT @ SCUT</title>
 <link rel="canonical" href="https://acat-scut.github.io/resources/llm.html">
@@ -23,8 +23,8 @@
 <script defer src="../studies.js?v=4fda673ec1"></script>
 <link rel="stylesheet" href="../atmosphere.css?v=05ce821530">
 <script src="../atmosphere.js?v=9065f8343a"></script>
-<link rel="stylesheet" href="../library.css?v=70b66ff37d">
-<script defer src="../library.js?v=99a078de66"></script>
+<link rel="stylesheet" href="../library.css?v=a91caa7035">
+<script defer src="../library.js?v=997afdfbd0"></script>
 </head>
 <body class="back-to-top-page library">
 <div id="page-top" tabindex="-1" role="region" aria-label="页首"></div>
@@ -84,11 +84,15 @@
 </figure>
 <div class="library-grid">
 <div class="find" hidden><label><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="搜索本方向资料" aria-label="搜索本方向资料"></label><output aria-live="polite"></output></div>
-<nav class="contents" aria-label="资料分类"><strong>本页目录</strong><a href="#part-1">基础教材与课程</a><a href="#part-2">语言模型架构与训练</a><a href="#part-3">高效微调与偏好对齐</a><a href="#part-4">智能体与工具调用</a><a href="#part-5">数据治理与多模态应用</a><a href="#part-6">推理服务与能效</a><a href="#part-7">能力与安全评测</a><a href="#part-8">团队开源成果</a>
+<nav class="contents" aria-label="资料分类"><strong>本页目录</strong><a href="#part-1">论文索引与评测榜单</a><a href="#part-2">基础教材与课程</a><a href="#part-3">语言模型架构与训练</a><a href="#part-4">高效微调与强化学习</a><a href="#part-5">智能体与工具调用</a><a href="#part-6">长程任务、记忆与多智能体协作</a><a href="#part-7">数据治理与多模态应用</a><a href="#part-8">推理服务与能效</a><a href="#part-9">模型与智能体评测</a><a href="#part-10">团队开源成果</a>
 <a class="papers" href="../publications.html?topic=llm">本方向论文 →</a></nav>
 <div class="shelf">
 <p class="empty" hidden>未找到相关资料，请更换关键词。</p>
-<section id="part-1"><h2><span>01</span>基础教材与课程</h2>
+<section id="part-1"><h2><span>01</span>论文索引与评测榜单</h2>
+<ul><li><h3>Awesome LLM Agent Papers</h3><p>按任务规划、记忆、工具调用和多智能体协作等主题查找论文及实现。</p><div class="destinations"><a href="https://github.com/js-lee-AI/awesome-llm-agent-papers" target="_blank" rel="noopener noreferrer" aria-label="Awesome LLM Agent Papers · 论文集">论文集</a></div></li>
+<li><h3>Hugging Face Papers</h3><p>按日、周或月浏览社区关注的论文，查看相关模型、数据集和演示。</p><div class="destinations"><a href="https://huggingface.co/papers/trending" target="_blank" rel="noopener noreferrer" aria-label="Hugging Face Papers · 热门论文">热门论文</a></div></li>
+<li><h3>Terminal-Bench</h3><p>比较智能体在终端中完成多步任务的成功率、耗时与成本。Harbor 提供运行和评测环境。</p><div class="destinations"><a href="https://www.tbench.ai/" target="_blank" rel="noopener noreferrer" aria-label="Terminal-Bench · 榜单">榜单</a><a href="https://arxiv.org/abs/2601.11868" target="_blank" rel="noopener noreferrer" aria-label="Terminal-Bench · 论文">论文</a><a href="https://github.com/harbor-framework/harbor" target="_blank" rel="noopener noreferrer" aria-label="Terminal-Bench · 框架">框架</a></div></li></ul></section>
+<section id="part-2"><h2><span>02</span>基础教材与课程</h2>
 <ul><li><h3>云计算与 AI 应用技术<small>ACAT</small></h3><p>林伟伟著，涵盖云计算、大数据平台、神经网络与云服务器能耗建模等案例。</p><div class="destinations"><a href="https://www.tup.tsinghua.edu.cn/booksCenter/book_08494101.html" target="_blank" rel="noopener noreferrer" aria-label="云计算与 AI 应用技术 · 出版社">出版社</a></div></li>
 <li><h3>机器学习 · 南瓜书</h3><p>Datawhale 对周志华《机器学习》中主要公式的推导与注释。</p><div class="destinations"><a href="https://github.com/datawhalechina/pumpkin-book" target="_blank" rel="noopener noreferrer" aria-label="机器学习 · 南瓜书 · 配套资料">配套资料</a></div></li>
 <li><h3>统计学习方法（第 2 版）</h3><p>李航著，介绍感知机、支持向量机、隐马尔可夫模型等统计学习方法。</p><div class="destinations"><a href="https://www.tup.com.cn/booksCenter/book_08132901.html" target="_blank" rel="noopener noreferrer" aria-label="统计学习方法（第 2 版） · 书目">书目</a></div></li>
@@ -96,41 +100,48 @@
 <li><h3>动手学深度学习</h3><p>中文交互式教材，将神经网络、注意力机制与多种框架的实现并列呈现。</p><div class="destinations"><a href="https://zh.d2l.ai/" target="_blank" rel="noopener noreferrer" aria-label="动手学深度学习 · 中文版">中文版</a></div></li>
 <li><h3>Machine Learning Specialization</h3><p>吴恩达主讲，涵盖监督学习、神经网络、推荐系统和强化学习。</p><div class="destinations"><a href="https://www.coursera.org/specializations/machine-learning-introduction" target="_blank" rel="noopener noreferrer" aria-label="Machine Learning Specialization · 课程">课程</a></div></li>
 <li><h3>Keras Code Examples</h3><p>按自然语言处理、视觉和生成建模等主题整理的示例代码。</p><div class="destinations"><a href="https://keras.io/examples/" target="_blank" rel="noopener noreferrer" aria-label="Keras Code Examples · 案例">案例</a></div></li></ul></section>
-<section id="part-2"><h2><span>02</span>语言模型架构与训练</h2>
+<section id="part-3"><h2><span>03</span>语言模型架构与训练</h2>
 <ul><li><h3>大语言模型</h3><p>赵鑫等编写的中文教材，系统介绍预训练、指令微调、对齐与模型评测。</p><div class="destinations"><a href="https://llmbook-zh.github.io/" target="_blank" rel="noopener noreferrer" aria-label="大语言模型 · 书籍">书籍</a></div></li>
 <li><h3>Stanford CS336</h3><p>从分词、Transformer 和优化器到训练系统、数据处理与扩展规律的课程资料。</p><div class="destinations"><a href="https://cs336.stanford.edu/" target="_blank" rel="noopener noreferrer" aria-label="Stanford CS336 · 课程">课程</a></div></li>
-<li><h3>Attention Is All You Need</h3><p>Transformer 原论文，介绍多头注意力、位置编码与编码器和解码器结构。</p><div class="destinations"><a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener noreferrer" aria-label="Attention Is All You Need · 论文">论文</a></div></li>
+<li><h3>Attention Is All You Need<small class="year">2017</small></h3><p>Transformer 原论文，介绍多头注意力、位置编码与编码器和解码器结构。</p><div class="destinations"><a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener noreferrer" aria-label="Attention Is All You Need · 论文">论文</a></div></li>
 <li><h3>Transformers</h3><p>涵盖语言与多模态模型的权重加载、分词、训练与生成接口。</p><div class="destinations"><a href="https://huggingface.co/docs/transformers/" target="_blank" rel="noopener noreferrer" aria-label="Transformers · 文档">文档</a><a href="https://github.com/huggingface/transformers" target="_blank" rel="noopener noreferrer" aria-label="Transformers · 代码">代码</a></div></li>
 <li><h3>AI Guide and Demos</h3><p>中文示例集，覆盖 API 调用、本地模型部署与微调。</p><div class="destinations"><a href="https://github.com/Hoper-J/AI-Guide-and-Demos-zh_CN" target="_blank" rel="noopener noreferrer" aria-label="AI Guide and Demos · 代码">代码</a></div></li></ul></section>
-<section id="part-3"><h2><span>03</span>高效微调与偏好对齐</h2>
-<ul><li><h3>LoRA</h3><p>冻结预训练权重，用低秩矩阵表示微调过程中的权重变化。</p><div class="destinations"><a href="https://arxiv.org/abs/2106.09685" target="_blank" rel="noopener noreferrer" aria-label="LoRA · 论文">论文</a><a href="https://github.com/microsoft/LoRA" target="_blank" rel="noopener noreferrer" aria-label="LoRA · 代码">代码</a></div></li>
-<li><h3>QLoRA</h3><p>在量化后的基础模型上训练低秩适配器，降低微调显存需求。</p><div class="destinations"><a href="https://arxiv.org/abs/2305.14314" target="_blank" rel="noopener noreferrer" aria-label="QLoRA · 论文">论文</a><a href="https://github.com/artidoro/qlora" target="_blank" rel="noopener noreferrer" aria-label="QLoRA · 代码">代码</a></div></li>
+<section id="part-4"><h2><span>04</span>高效微调与强化学习</h2>
+<ul><li><h3>LoRA<small class="year">2021</small></h3><p>冻结预训练权重，用低秩矩阵表示微调过程中的权重变化。</p><div class="destinations"><a href="https://arxiv.org/abs/2106.09685" target="_blank" rel="noopener noreferrer" aria-label="LoRA · 论文">论文</a><a href="https://github.com/microsoft/LoRA" target="_blank" rel="noopener noreferrer" aria-label="LoRA · 代码">代码</a></div></li>
+<li><h3>QLoRA<small class="year">2023</small></h3><p>在量化后的基础模型上训练低秩适配器，降低微调显存需求。</p><div class="destinations"><a href="https://arxiv.org/abs/2305.14314" target="_blank" rel="noopener noreferrer" aria-label="QLoRA · 论文">论文</a><a href="https://github.com/artidoro/qlora" target="_blank" rel="noopener noreferrer" aria-label="QLoRA · 代码">代码</a></div></li>
 <li><h3>PEFT</h3><p>Hugging Face 参数高效微调库，支持训练、保存和加载适配器。</p><div class="destinations"><a href="https://huggingface.co/docs/peft/quicktour" target="_blank" rel="noopener noreferrer" aria-label="PEFT · 文档">文档</a><a href="https://github.com/huggingface/peft" target="_blank" rel="noopener noreferrer" aria-label="PEFT · 代码">代码</a></div></li>
 <li><h3>TRL</h3><p>提供监督微调、直接偏好优化与强化学习等训练方法。</p><div class="destinations"><a href="https://huggingface.co/docs/trl/" target="_blank" rel="noopener noreferrer" aria-label="TRL · 文档">文档</a><a href="https://github.com/huggingface/trl" target="_blank" rel="noopener noreferrer" aria-label="TRL · 代码">代码</a></div></li>
-<li><h3>LLaMA-Factory</h3><p>用统一配置管理多种语言与多模态模型的微调、量化和导出。</p><div class="destinations"><a href="https://github.com/hiyouga/LlamaFactory" target="_blank" rel="noopener noreferrer" aria-label="LLaMA-Factory · 代码">代码</a></div></li></ul></section>
-<section id="part-4"><h2><span>04</span>智能体与工具调用</h2>
+<li><h3>LLaMA-Factory</h3><p>用统一配置管理多种语言与多模态模型的微调、量化和导出。</p><div class="destinations"><a href="https://github.com/hiyouga/LlamaFactory" target="_blank" rel="noopener noreferrer" aria-label="LLaMA-Factory · 代码">代码</a></div></li>
+<li><h3>DeepSeek-R1<small class="year">2025</small></h3><p>对照 R1-Zero 与 R1 的训练流程，理解强化学习、冷启动数据与蒸馏对推理能力的影响。</p><div class="destinations"><a href="https://arxiv.org/abs/2501.12948" target="_blank" rel="noopener noreferrer" aria-label="DeepSeek-R1 · 技术报告">技术报告</a><a href="https://github.com/deepseek-ai/DeepSeek-R1" target="_blank" rel="noopener noreferrer" aria-label="DeepSeek-R1 · 模型">模型</a></div></li>
+<li><h3>verl</h3><p>将模型生成、奖励计算与参数更新分配给不同计算进程，支持多轮工具调用任务的强化学习训练。</p><div class="destinations"><a href="https://github.com/verl-project/verl" target="_blank" rel="noopener noreferrer" aria-label="verl · 代码">代码</a></div></li></ul></section>
+<section id="part-5"><h2><span>05</span>智能体与工具调用</h2>
 <ul><li id="ref-hello-agents" tabindex="-1"><h3>Hello-Agents</h3><p>Datawhale 中文开源教材，介绍智能体架构、记忆、工具调用与多智能体协作。</p><div class="destinations"><a href="https://github.com/datawhalechina/hello-agents" target="_blank" rel="noopener noreferrer" aria-label="Hello-Agents · 教材">教材</a></div></li>
 <li><h3>Agents Course</h3><p>Hugging Face 的智能体课程，以工具、动作和观测解释智能体的执行过程。</p><div class="destinations"><a href="https://huggingface.co/learn/agents-course/en/unit1/introduction" target="_blank" rel="noopener noreferrer" aria-label="Agents Course · 课程">课程</a></div></li>
 <li><h3>smolagents</h3><p>支持用代码或结构化工具调用表达智能体动作的轻量框架。</p><div class="destinations"><a href="https://github.com/huggingface/smolagents" target="_blank" rel="noopener noreferrer" aria-label="smolagents · 代码">代码</a></div></li>
 <li id="ref-langgraph" tabindex="-1"><h3>LangGraph</h3><p>用状态图组织多步任务，支持中断、人工审核与恢复执行。</p><div class="destinations"><a href="https://github.com/langchain-ai/langgraph" target="_blank" rel="noopener noreferrer" aria-label="LangGraph · 代码">代码</a></div></li>
 <li><h3>Model Context Protocol</h3><p>定义模型应用与外部工具、数据资源和提示模板交互的协议。</p><div class="destinations"><a href="https://modelcontextprotocol.io/docs/getting-started/intro" target="_blank" rel="noopener noreferrer" aria-label="Model Context Protocol · 规范">规范</a></div></li></ul></section>
-<section id="part-5"><h2><span>05</span>数据治理与多模态应用</h2>
+<section id="part-6"><h2><span>06</span>长程任务、记忆与多智能体协作</h2>
+<ul><li><h3>Harness Design for Long-Running Apps<small class="year">2026</small></h3><p>Anthropic 以跨会话开发应用为例，展示规划、实现和评审如何分工，以及如何在上下文切换后延续任务。</p><div class="destinations"><a href="https://www.anthropic.com/research/harness-design-long-running-apps" target="_blank" rel="noopener noreferrer" aria-label="Harness Design for Long-Running Apps · 研究文章">研究文章</a></div></li>
+<li><h3>OpenResearcher<small class="year">2026</small></h3><p>合成长程调研任务的搜索与阅读轨迹，用于训练智能体检索证据、交叉核对信息并回答复杂问题。</p><div class="destinations"><a href="https://arxiv.org/abs/2603.20278" target="_blank" rel="noopener noreferrer" aria-label="OpenResearcher · 论文">论文</a><a href="https://github.com/TIGER-AI-Lab/OpenResearcher" target="_blank" rel="noopener noreferrer" aria-label="OpenResearcher · 代码">代码</a></div></li>
+<li><h3>ReMe<small class="year">2025</small></h3><p>从交互经历中提取可复用的经验，按当前任务检索记忆，并根据执行反馈修订已有记录。</p><div class="destinations"><a href="https://arxiv.org/abs/2512.10696" target="_blank" rel="noopener noreferrer" aria-label="ReMe · 论文">论文</a><a href="https://github.com/agentscope-ai/ReMe" target="_blank" rel="noopener noreferrer" aria-label="ReMe · 代码">代码</a></div></li></ul></section>
+<section id="part-7"><h2><span>07</span>数据治理与多模态应用</h2>
 <ul><li><h3>DataFlow</h3><p>用可组合的数据处理算子构建清洗、过滤、合成和质量评估流程。</p><div class="destinations"><a href="https://github.com/OpenDCAI/DataFlow" target="_blank" rel="noopener noreferrer" aria-label="DataFlow · 代码">代码</a></div></li>
 <li><h3>LLM Universe</h3><p>面向中文知识库问答的教程，涉及文档切分、向量检索与回答生成。</p><div class="destinations"><a href="https://github.com/datawhalechina/llm-universe" target="_blank" rel="noopener noreferrer" aria-label="LLM Universe · 教程">教程</a></div></li>
 <li><h3>Qwen3-VL</h3><p>视觉语言模型系列，提供图像、文档和视频理解的推理示例。</p><div class="destinations"><a href="https://github.com/QwenLM/Qwen3-VL" target="_blank" rel="noopener noreferrer" aria-label="Qwen3-VL · 代码">代码</a></div></li>
 <li><h3>Ragas</h3><p>分别评估检索上下文的相关性、生成回答的忠实性与正确性。</p><div class="destinations"><a href="https://github.com/vibrantlabsai/ragas" target="_blank" rel="noopener noreferrer" aria-label="Ragas · 代码">代码</a></div></li></ul></section>
-<section id="part-6"><h2><span>06</span>推理服务与能效</h2>
+<section id="part-8"><h2><span>08</span>推理服务与能效</h2>
 <ul><li><h3>vLLM</h3><p>以分页管理键值缓存，配合连续批处理提高并发请求的吞吐量。</p><div class="destinations"><a href="https://github.com/vllm-project/vllm" target="_blank" rel="noopener noreferrer" aria-label="vLLM · 代码">代码</a><a href="https://docs.vllm.ai/" target="_blank" rel="noopener noreferrer" aria-label="vLLM · 文档">文档</a></div></li>
 <li><h3>SGLang</h3><p>支持前缀缓存复用、结构化输出与多模态模型推理。</p><div class="destinations"><a href="https://github.com/sgl-project/sglang" target="_blank" rel="noopener noreferrer" aria-label="SGLang · 代码">代码</a></div></li>
 <li><h3>CodeCarbon</h3><p>估计训练或推理过程中的能源消耗与碳排放，可记录不同硬件的用量。</p><div class="destinations"><a href="https://github.com/mlco2/codecarbon" target="_blank" rel="noopener noreferrer" aria-label="CodeCarbon · 代码">代码</a></div></li></ul></section>
-<section id="part-7"><h2><span>07</span>能力与安全评测</h2>
-<ul><li><h3>LM Evaluation Harness</h3><p>按标准化任务定义比较不同语言模型的少样本表现。</p><div class="destinations"><a href="https://github.com/EleutherAI/lm-evaluation-harness" target="_blank" rel="noopener noreferrer" aria-label="LM Evaluation Harness · 代码">代码</a></div></li>
+<section id="part-9"><h2><span>09</span>模型与智能体评测</h2>
+<ul><li><h3>LongMemEval-V2<small class="year">2026</small></h3><p>评测智能体能否从长期交互记录中找回与当前任务相关的信息，并在后续任务中正确使用。</p><div class="destinations"><a href="https://arxiv.org/abs/2605.12493" target="_blank" rel="noopener noreferrer" aria-label="LongMemEval-V2 · 论文">论文</a><a href="https://github.com/xiaowu0162/LongMemEval-V2" target="_blank" rel="noopener noreferrer" aria-label="LongMemEval-V2 · 代码与数据">代码与数据</a></div></li>
+<li><h3>LM Evaluation Harness</h3><p>按标准化任务定义比较不同语言模型的少样本表现。</p><div class="destinations"><a href="https://github.com/EleutherAI/lm-evaluation-harness" target="_blank" rel="noopener noreferrer" aria-label="LM Evaluation Harness · 代码">代码</a></div></li>
 <li><h3>OpenCompass</h3><p>汇集多类中英文评测任务，支持推理、打分与跨模型结果汇总。</p><div class="destinations"><a href="https://github.com/open-compass/opencompass" target="_blank" rel="noopener noreferrer" aria-label="OpenCompass · 代码">代码</a></div></li>
 <li><h3>SafetyBench</h3><p>以中英文多项选择题评估语言模型对不同安全问题的判断能力。</p><div class="destinations"><a href="https://github.com/thu-coai/SafetyBench" target="_blank" rel="noopener noreferrer" aria-label="SafetyBench · 代码">代码</a></div></li></ul></section>
-<section id="part-8"><h2><span>08</span>团队开源成果</h2>
-<ul><li><h3>Surgery<small>ACAT</small></h3><p>利用注意力汇聚现象，缓解有害微调对大语言模型安全性的影响。</p><div class="destinations"><a href="https://proceedings.mlr.press/v306/liu26cf.html" target="_blank" rel="noopener noreferrer" aria-label="Surgery · 论文">论文</a><a href="https://github.com/Lslland/Surgery" target="_blank" rel="noopener noreferrer" aria-label="Surgery · 代码">代码</a></div></li>
-<li><h3>Double-Bench<small>ACAT</small></h3><p>从文档检索与回答生成两个环节分析检索增强生成系统的评测问题。</p><div class="destinations"><a href="https://doi.org/10.1609/aaai.v40i39.40574" target="_blank" rel="noopener noreferrer" aria-label="Double-Bench · 论文">论文</a><a href="https://github.com/ACAT-SCUT/Double-Bench" target="_blank" rel="noopener noreferrer" aria-label="Double-Bench · 代码">代码</a></div></li>
-<li><h3>ExFairS<small>ACAT</small></h3><p>从用户体验出发研究在线大模型推理服务中的资源分配公平性。</p><div class="destinations"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/40946" target="_blank" rel="noopener noreferrer" aria-label="ExFairS · 论文">论文</a><a href="https://github.com/dadiaokua/ExFairS" target="_blank" rel="noopener noreferrer" aria-label="ExFairS · 代码">代码</a></div></li></ul></section>
+<section id="part-10"><h2><span>10</span>团队开源成果</h2>
+<ul><li><h3>Surgery<small>ACAT</small><small class="year">2026</small></h3><p>利用注意力汇聚现象，缓解有害微调对大语言模型安全性的影响。</p><div class="destinations"><a href="https://proceedings.mlr.press/v306/liu26cf.html" target="_blank" rel="noopener noreferrer" aria-label="Surgery · 论文">论文</a><a href="https://github.com/Lslland/Surgery" target="_blank" rel="noopener noreferrer" aria-label="Surgery · 代码">代码</a></div></li>
+<li><h3>Double-Bench<small>ACAT</small><small class="year">2026</small></h3><p>从文档检索与回答生成两个环节分析检索增强生成系统的评测问题。</p><div class="destinations"><a href="https://doi.org/10.1609/aaai.v40i39.40574" target="_blank" rel="noopener noreferrer" aria-label="Double-Bench · 论文">论文</a><a href="https://github.com/ACAT-SCUT/Double-Bench" target="_blank" rel="noopener noreferrer" aria-label="Double-Bench · 代码">代码</a></div></li>
+<li><h3>ExFairS<small>ACAT</small><small class="year">2026</small></h3><p>从用户体验出发研究在线大模型推理服务中的资源分配公平性。</p><div class="destinations"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/40946" target="_blank" rel="noopener noreferrer" aria-label="ExFairS · 论文">论文</a><a href="https://github.com/dadiaokua/ExFairS" target="_blank" rel="noopener noreferrer" aria-label="ExFairS · 代码">代码</a></div></li></ul></section>
 </div></div>
 </main>
 <footer><span>© 2026 ACAT @ SCUT</span></footer>

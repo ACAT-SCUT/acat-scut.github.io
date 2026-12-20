@@ -1,5 +1,32 @@
 [
   {
+    "title": "论文索引与评测榜单",
+    "items": [
+      [
+        "Awesome Time Series Forecasting",
+        "同济大学团队整理的预测论文与代码，涵盖外生信息、时序基础模型和多模态预测。",
+        {
+          "论文集": "https://github.com/TongjiFinLab/awesome-time-series-forecasting"
+        }
+      ],
+      [
+        "TSFpaper",
+        "按模型结构和应用领域整理时间序列与时空预测论文。",
+        {
+          "索引": "https://github.com/ddz16/TSFpaper"
+        }
+      ],
+      [
+        "GIFT-Eval",
+        "面向时序基础模型的跨领域评测，涵盖多种频率与预测跨度。",
+        {
+          "榜单": "https://huggingface.co/spaces/Salesforce/GIFT-Eval",
+          "基准": "https://github.com/SalesforceAIResearch/gift-eval"
+        }
+      ]
+    ]
+  },
+  {
     "title": "教材与综述",
     "items": [
       [
@@ -15,21 +42,16 @@
         "从单步到多步预测，梳理深度模型的结构、概率输出和可解释性。",
         {
           "综述": "https://arxiv.org/abs/2004.13408"
-        }
+        },
+        2020
       ],
       [
         "Large Language Models for Time Series",
         "按任务与适配方式梳理语言模型处理时序数据的研究。",
         {
           "综述": "https://arxiv.org/abs/2402.01801"
-        }
-      ],
-      [
-        "TSFpaper",
-        "按模型结构和应用领域整理时间序列与时空预测论文。",
-        {
-          "索引": "https://github.com/ddz16/TSFpaper"
-        }
+        },
+        2024
       ]
     ]
   },
@@ -37,41 +59,14 @@
     "title": "团队开源成果",
     "items": [
       [
-        "SparseTSF",
-        "跨周期采样将长序列拆成较短的子序列，以少量参数完成长期预测。",
-        {
-          "ICML": "https://proceedings.mlr.press/v235/lin24n.html",
-          "TPAMI": "https://doi.org/10.1109/TPAMI.2025.3602445",
-          "代码": "https://github.com/lss-1138/SparseTSF"
-        },
-        true
-      ],
-      [
-        "CycleNet",
-        "用可学习的周期模板分离重复模式，预测剩余变化后再恢复周期分量。",
-        {
-          "论文": "https://arxiv.org/abs/2409.18479",
-          "代码": "https://github.com/ACAT-SCUT/CycleNet"
-        },
-        true
-      ],
-      [
         "SegRNN",
         "以序列片段作为循环网络的输入单元，减少长序列预测中的递归步数。",
         {
           "论文": "https://ieeexplore.ieee.org/document/11313095",
           "代码": "https://github.com/lss-1138/SegRNN"
         },
-        true
-      ],
-      [
-        "TQNet",
-        "借助时间查询向量建模多变量序列中的时间规律与变量依赖。",
-        {
-          "论文": "https://proceedings.mlr.press/v267/lin25e.html",
-          "代码": "https://github.com/ACAT-SCUT/TQNet"
-        },
-        true
+        true,
+        2026
       ],
       [
         "RideBench",
@@ -81,12 +76,44 @@
           "数据集": "https://outreach.didichuxing.com/opendata/datasets",
           "代码": "https://github.com/ACAT-SCUT/ridebench"
         },
-        true
+        true,
+        2026
+      ],
+      [
+        "TQNet",
+        "借助时间查询向量建模多变量序列中的时间规律与变量依赖。",
+        {
+          "论文": "https://proceedings.mlr.press/v267/lin25e.html",
+          "代码": "https://github.com/ACAT-SCUT/TQNet"
+        },
+        true,
+        2025
+      ],
+      [
+        "SparseTSF",
+        "跨周期采样将长序列拆成较短的子序列，以少量参数完成长期预测。",
+        {
+          "ICML": "https://proceedings.mlr.press/v235/lin24n.html",
+          "TPAMI": "https://doi.org/10.1109/TPAMI.2025.3602445",
+          "代码": "https://github.com/lss-1138/SparseTSF"
+        },
+        true,
+        2024
+      ],
+      [
+        "CycleNet",
+        "用可学习的周期模板分离重复模式，预测剩余变化后再恢复周期分量。",
+        {
+          "论文": "https://arxiv.org/abs/2409.18479",
+          "代码": "https://github.com/ACAT-SCUT/CycleNet"
+        },
+        true,
+        2024
       ]
     ]
   },
   {
-    "title": "经典模型与外生变量",
+    "title": "经典预测模型",
     "items": [
       [
         "DLinear",
@@ -94,7 +121,8 @@
         {
           "论文": "https://arxiv.org/abs/2205.13504",
           "代码": "https://github.com/cure-lab/LTSF-Linear"
-        }
+        },
+        2022
       ],
       [
         "PatchTST",
@@ -102,7 +130,8 @@
         {
           "论文": "https://arxiv.org/abs/2211.14730",
           "代码": "https://github.com/yuqinie98/PatchTST"
-        }
+        },
+        2022
       ],
       [
         "TimesNet",
@@ -110,7 +139,8 @@
         {
           "论文": "https://arxiv.org/abs/2210.02186",
           "代码": "https://github.com/thuml/TimesNet"
-        }
+        },
+        2022
       ],
       [
         "iTransformer",
@@ -118,15 +148,39 @@
         {
           "论文": "https://arxiv.org/abs/2310.06625",
           "代码": "https://github.com/thuml/iTransformer"
-        }
+        },
+        2023
+      ]
+    ]
+  },
+  {
+    "title": "外生变量建模",
+    "items": [
+      [
+        "DAG",
+        "沿时间和变量两个维度建模相关性，利用节假日安排等预测时已知的未来信息。",
+        {
+          "ICML 2026": "https://proceedings.mlr.press/v306/qiu26x.html",
+          "代码": "https://github.com/decisionintelligence/DAG"
+        },
+        2026
+      ],
+      [
+        "ChronosX",
+        "在预训练预测模型中加入适配模块，分别引入历史协变量和预测期内已知的协变量。",
+        {
+          "AISTATS 2025": "https://proceedings.mlr.press/v258/arango25a.html"
+        },
+        2025
       ],
       [
         "TimeXer",
-        "通过交叉注意力将外生变量信息引入目标序列的预测。",
+        "将外生变量的历史序列编码成变量词元，通过交叉注意力补充目标序列的历史信息。",
         {
           "论文": "https://arxiv.org/abs/2402.19072",
           "代码": "https://github.com/thuml/TimeXer"
-        }
+        },
+        2024
       ]
     ]
   },
@@ -134,19 +188,42 @@
     "title": "时序基础模型",
     "items": [
       [
-        "Chronos",
-        "Amazon 的预训练预测模型系列，Chronos-2 支持多变量预测与协变量输入。",
+        "Chronos-3",
+        "可用自然语言补充节日、促销等事件信息，预测每小时的需求量或一段时间内的总量与峰值。",
+        {
+          "发布说明": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+          "模型": "https://huggingface.co/amazon/chronos-3-base",
+          "文档": "https://amazon-science.github.io/chronos-forecasting/latest/chronos-3/quickstart/"
+        },
+        2026
+      ],
+      [
+        "TimesFM-3",
+        "Google 的多变量零样本预测模型，可联合预测多条序列，支持历史协变量和未来已知协变量。",
+        {
+          "发布说明": "https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/",
+          "模型": "https://huggingface.co/google/timesfm-3.0-pytorch",
+          "代码": "https://github.com/google-research/timesfm"
+        },
+        2026
+      ],
+      [
+        "Chronos-2",
+        "Amazon 的零样本预测模型，支持多变量输入、历史协变量和预测期内已知的协变量。",
         {
           "代码": "https://github.com/amazon-science/chronos-forecasting",
           "模型": "https://huggingface.co/amazon/chronos-2"
-        }
+        },
+        2025
       ],
       [
-        "TimesFM",
-        "Google Research 的解码器式预测模型，提供预训练权重、推理与分位数预测接口。",
+        "Moirai 2.0",
+        "采用纯解码器架构，一次预测多个时间片段的分位数，刻画不同预测时距上的不确定性。",
         {
-          "代码": "https://github.com/google-research/timesfm"
-        }
+          "论文": "https://arxiv.org/abs/2511.11698",
+          "代码": "https://github.com/SalesforceAIResearch/uni2ts/releases"
+        },
+        2025
       ],
       [
         "Moirai · Uni2TS",
@@ -154,7 +231,8 @@
         {
           "论文": "https://arxiv.org/abs/2402.02592",
           "代码": "https://github.com/SalesforceAIResearch/uni2ts"
-        }
+        },
+        2024
       ],
       [
         "MOMENT",
@@ -162,7 +240,39 @@
         {
           "论文": "https://arxiv.org/abs/2402.03885",
           "代码": "https://github.com/moment-timeseries-foundation-model/moment"
-        }
+        },
+        2024
+      ]
+    ]
+  },
+  {
+    "title": "时序智能体与推理",
+    "items": [
+      [
+        "MoiraiAgent",
+        "由语言模型选择预测模型，结合外部事件调整历史观测窗口和预测结果。",
+        {
+          "项目": "https://www.salesforce.com/blog/moiraiagent/",
+          "代码": "https://github.com/SalesforceAIResearch/uni2ts/blob/main/project/moirai-agent/README.md"
+        },
+        2026
+      ],
+      [
+        "TFRBench",
+        "评估预测系统能否解释变量间的依赖关系、趋势变化与外部事件的影响。",
+        {
+          "ICML 2026": "https://proceedings.mlr.press/v306/ahamed26a.html"
+        },
+        2026
+      ],
+      [
+        "TimeSeriesScientist",
+        "四个智能体分工完成数据诊断、模型选择、拟合验证与报告撰写，根据验证结果选择单个模型或组合预测。",
+        {
+          "论文": "https://arxiv.org/abs/2510.01538",
+          "代码": "https://github.com/Y-Research-SBU/TimeSeriesScientist"
+        },
+        2025
       ]
     ]
   },
@@ -188,13 +298,6 @@
         "提供统一的模型接口、数据划分与评测流程，覆盖单变量和多变量预测。",
         {
           "基准": "https://github.com/decisionintelligence/TFB"
-        }
-      ],
-      [
-        "GIFT-Eval",
-        "面向时序基础模型的跨领域评测，涵盖多种频率与预测跨度。",
-        {
-          "基准": "https://github.com/SalesforceAIResearch/gift-eval"
         }
       ],
       [

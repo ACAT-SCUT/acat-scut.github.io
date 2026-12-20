@@ -16,6 +16,9 @@ MOBILE = dict(power="节能", scheduling="调度", llm="大模型", ts="时序",
 
 def entry(row, targets):
     name, description, links, *flags = row
+    year = flags.pop() if flags and type(flags[-1]) is int else None
+    if year is not None and not 1900 <= year < 2100:
+        raise ValueError(row)
     if not name or not description or not links or flags not in ([], [True], [False]):
         raise ValueError(row)
     anchors = []
@@ -24,6 +27,8 @@ def entry(row, targets):
             raise ValueError(url)
         anchors.append(f'<a href="{escape(url)}" target="_blank" rel="noopener noreferrer" aria-label="{escape(name)} · {escape(label)}">{escape(label)}</a>')
     badge = '<small>ACAT</small>' if flags == [True] else ''
+    if year:
+        badge += f'<small class="year">{year}</small>'
     anchor = f' id="{targets[name]}" tabindex="-1"' if name in targets else ''
     return f'''<li{anchor}><h3>{escape(name)}{badge}</h3><p>{escape(description)}</p><div class="destinations">{"".join(anchors)}</div></li>'''
 

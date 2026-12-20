@@ -19,6 +19,7 @@
   }
   function filter() {
     const words = field.value.trim().split(/\s+/).map(normalize);
+    document.querySelector('.shelf').classList.toggle('filtered', !!field.value.trim());
     let count = 0;
     for (const group of groups) {
       const before = count;

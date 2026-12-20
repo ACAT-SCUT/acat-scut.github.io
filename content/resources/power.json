@@ -1,7 +1,43 @@
 [
   {
-    "title": "专著与技术章节",
+    "title": "能效榜单与测评基准",
     "items": [
+      [
+        "ML.ENERGY",
+        "按模型、硬件与推理任务比较能耗和延迟，部分 GPU 功率轨迹需申请访问。",
+        {
+          "榜单": "https://ml.energy/leaderboard/",
+          "数据": "https://ml.energy/data/guide/",
+          "代码": "https://github.com/ml-energy/leaderboard"
+        }
+      ],
+      [
+        "Green500",
+        "以每瓦浮点运算性能比较超算系统，提供历届榜单和系统配置。",
+        {
+          "榜单": "https://www.top500.org/lists/green500/"
+        }
+      ],
+      [
+        "MLPerf Inference: Datacenter",
+        "覆盖多类 AI 推理负载，提供吞吐量、延迟要求及配套功耗测评结果。",
+        {
+          "基准": "https://mlcommons.org/benchmarks/inference-datacenter/"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "专著与研究报告",
+    "items": [
+      [
+        "Key Questions on Energy and AI",
+        "国际能源署 2026 年报告，分析 AI 数据中心的用电需求、供电瓶颈和能效变化。",
+        {
+          "报告": "https://www.iea.org/reports/key-questions-on-energy-and-ai"
+        },
+        2026
+      ],
       [
         "《性能之巅》",
         "Brendan Gregg 从处理器、内存、文件系统和网络分析系统性能瓶颈。",
@@ -60,31 +96,26 @@
         }
       ],
       [
-        "Green500",
-        "以每瓦浮点运算性能比较超算系统，提供历届榜单和系统配置。",
+        "MLPerf Power 与 Redfish",
+        "MLCommons 以一台配电单元为四台主机供电为例，介绍如何将机架功率读数与 AI 基准测试对齐。",
         {
-          "榜单": "https://www.top500.org/lists/green500/"
-        }
-      ],
-      [
-        "MLPerf Inference: Datacenter",
-        "覆盖多类 AI 推理负载，提供吞吐量、延迟要求及配套功耗测评结果。",
-        {
-          "基准": "https://mlcommons.org/benchmarks/inference-datacenter/"
-        }
-      ],
-      [
-        "ML.ENERGY",
-        "对比生成式模型的推理耗时与能耗，可按模型和任务查看测试结果。",
-        {
-          "代码": "https://github.com/ml-energy/leaderboard"
-        }
+          "技术报告": "https://mlcommons.org/2026/12/energy-benchmarking-for-ai-systems/"
+        },
+        2026
       ]
     ]
   },
   {
-    "title": "功耗监测与控制",
+    "title": "功耗监测与推理能效",
     "items": [
+      [
+        "Google 推理能耗测量",
+        "以 Gemini 为例，将加速器、主机、空闲容量和机房开销计入单次请求的能耗，并估算用水量和碳排放。",
+        {
+          "预印本": "https://arxiv.org/abs/2508.15734"
+        },
+        2025
+      ],
       [
         "Linux Power Capping",
         "Linux 内核的功率限制接口，说明 RAPL 能量计数器、功率上限和时间窗口。",
@@ -104,7 +135,8 @@
         "Zeus",
         "测量机器学习任务的能耗和运行时间，支持搜索批大小及 GPU 功率上限。",
         {
-          "代码": "https://github.com/ml-energy/zeus"
+          "代码": "https://github.com/ml-energy/zeus",
+          "文档": "https://ml.energy/zeus/measure/"
         }
       ]
     ]
@@ -158,6 +190,16 @@
         {
           "代码": "https://github.com/HewlettPackard/sustain-cluster"
         }
+      ],
+      [
+        "ExaDigiT",
+        "以 Frontier 超算为例，联合仿真作业负载、节点功耗与液冷系统的动态响应。",
+        {
+          "论文": "https://arxiv.org/abs/2410.05133",
+          "功耗模型": "https://github.com/ExaDigiT/RAPS",
+          "液冷模型": "https://github.com/ExaDigiT/datacenterCoolingModel"
+        },
+        2024
       ]
     ]
   },
@@ -170,15 +212,8 @@
         {
           "论文": "https://doi.org/10.1109/TC.2025.3624486"
         },
-        true
-      ],
-      [
-        "TEVP",
-        "将服务器热分布和制冷开销引入虚拟机放置决策，分析计算与散热的相互影响。",
-        {
-          "论文": "https://doi.org/10.1016/j.future.2024.07.020"
-        },
-        true
+        true,
+        2026
       ],
       [
         "TSPT",
@@ -186,7 +221,17 @@
         {
           "论文": "https://doi.org/10.1016/j.future.2026.108501"
         },
-        true
+        true,
+        2026
+      ],
+      [
+        "TEVP",
+        "将服务器热分布和制冷开销引入虚拟机放置决策，分析计算与散热的相互影响。",
+        {
+          "论文": "https://doi.org/10.1016/j.future.2024.07.020"
+        },
+        true,
+        2024
       ]
     ]
   }

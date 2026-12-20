@@ -1,10 +1,107 @@
 [
   {
+    "title": "论文索引与评测榜单",
+    "items": [
+      [
+        "Federated Learning Papers",
+        "按会议、期刊和时间查找联邦学习论文，部分条目提供代码。",
+        {
+          "检索": "https://mtuann.github.io/papers/",
+          "论文集": "https://github.com/mtuann/federated-learning-updated-papers"
+        }
+      ],
+      [
+        "Awesome Mobile LLMs",
+        "汇集移动端大模型、推理系统与设备实测研究，可按年份查找论文。",
+        {
+          "论文集": "https://github.com/stevelaskaridis/awesome-mobile-llm"
+        }
+      ],
+      [
+        "MLPerf Client",
+        "评测个人电脑本地运行大模型、生成图像和执行智能体任务的性能，覆盖数据分析与软件开发。",
+        {
+          "官网": "https://mlcommons.org/benchmarks/client/"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "端侧推理、模型压缩与端云协同",
+    "items": [
+      [
+        "SAIL",
+        "服务器大模型先生成回答的开头，再由手机上的小模型续写。两者只交接一次，减少网络往返。",
+        {
+          "论文": "https://doi.org/10.1145/3745756.3809224"
+        },
+        2026
+      ],
+      [
+        "ExecuTorch",
+        "将 PyTorch 模型导出为端侧程序，利用硬件后端在移动设备与嵌入式平台上执行推理。",
+        {
+          "文档": "https://docs.pytorch.org/executorch/stable/pathway-beginner.html",
+          "代码": "https://github.com/pytorch/executorch"
+        }
+      ],
+      [
+        "MCUNet",
+        "联合设计神经网络与推理引擎，在微控制器的内存和存储限制下运行视觉模型。",
+        {
+          "项目": "https://hanlab.mit.edu/projects/mcunet",
+          "代码": "https://github.com/mit-han-lab/mcunet"
+        }
+      ],
+      [
+        "AWQ",
+        "利用激活分布识别重要权重通道，降低大语言模型低比特权重量化带来的精度损失。",
+        {
+          "论文": "https://arxiv.org/abs/2306.00978",
+          "代码": "https://github.com/mit-han-lab/llm-awq"
+        },
+        2023
+      ],
+      [
+        "MLC LLM",
+        "借助机器学习编译技术，将大语言模型部署到不同操作系统和 GPU 后端。",
+        {
+          "文档": "https://llm.mlc.ai/docs/",
+          "代码": "https://github.com/mlc-ai/mlc-llm"
+        }
+      ],
+      [
+        "LiteRT-LM",
+        "Google 面向本地大模型推理的跨平台运行库，提供会话管理与模型执行接口。",
+        {
+          "官网": "https://ai.google.dev/edge/litert-lm",
+          "代码": "https://github.com/google-ai-edge/LiteRT-LM"
+        }
+      ],
+      [
+        "TensorRT Edge-LLM",
+        "面向 NVIDIA 边缘平台的大模型推理框架，提供模型导出、引擎构建与执行工具。",
+        {
+          "文档": "https://nvidia.github.io/TensorRT-Edge-LLM/",
+          "代码": "https://github.com/NVIDIA/TensorRT-Edge-LLM"
+        }
+      ],
+      [
+        "mllm",
+        "面向手机和边缘设备的多模态推理引擎，支持 ARM CPU、昇腾 NPU 和 Jetson 等平台。",
+        {
+          "文档": "https://ubiquitouslearning.github.io/mllm/",
+          "代码": "https://github.com/UbiquitousLearning/mllm"
+        }
+      ]
+    ]
+  },
+  {
     "title": "边云协同与设备管理",
     "items": [
       [
         "Docker",
-        "介绍镜像构建、容器网络与存储卷，覆盖边缘服务打包和部署所需的基础操作。",
+        "介绍镜像构建、容器网络和存储卷，涵盖边缘服务的打包与部署。",
         {
           "文档": "https://docs.docker.com/learn/"
         }
@@ -43,59 +140,6 @@
     ]
   },
   {
-    "title": "端侧推理与模型压缩",
-    "items": [
-      [
-        "ExecuTorch",
-        "将 PyTorch 模型导出为端侧程序，利用硬件后端在移动设备与嵌入式平台上执行推理。",
-        {
-          "文档": "https://docs.pytorch.org/executorch/stable/pathway-beginner.html",
-          "代码": "https://github.com/pytorch/executorch"
-        }
-      ],
-      [
-        "MCUNet",
-        "联合设计神经网络与推理引擎，在微控制器的内存和存储限制下运行视觉模型。",
-        {
-          "项目": "https://hanlab.mit.edu/projects/mcunet",
-          "代码": "https://github.com/mit-han-lab/mcunet"
-        }
-      ],
-      [
-        "AWQ",
-        "利用激活分布识别重要权重通道，降低大语言模型低比特权重量化带来的精度损失。",
-        {
-          "论文": "https://arxiv.org/abs/2306.00978",
-          "代码": "https://github.com/mit-han-lab/llm-awq"
-        }
-      ],
-      [
-        "MLC LLM",
-        "借助机器学习编译技术，将大语言模型部署到不同操作系统和 GPU 后端。",
-        {
-          "文档": "https://llm.mlc.ai/docs/",
-          "代码": "https://github.com/mlc-ai/mlc-llm"
-        }
-      ],
-      [
-        "LiteRT-LM",
-        "Google 面向本地大模型推理的跨平台运行库，提供会话管理与模型执行接口。",
-        {
-          "官网": "https://ai.google.dev/edge/litert-lm",
-          "代码": "https://github.com/google-ai-edge/LiteRT-LM"
-        }
-      ],
-      [
-        "TensorRT Edge-LLM",
-        "面向 NVIDIA 边缘平台的大模型推理框架，提供模型导出、引擎构建与执行工具。",
-        {
-          "文档": "https://nvidia.github.io/TensorRT-Edge-LLM/",
-          "代码": "https://github.com/NVIDIA/TensorRT-Edge-LLM"
-        }
-      ]
-    ]
-  },
-  {
     "title": "联邦学习课程与综述",
     "items": [
       [
@@ -117,7 +161,8 @@
         "Kairouz 等系统梳理跨设备和跨机构联邦学习中的优化、隐私及系统问题。",
         {
           "综述": "https://arxiv.org/abs/1912.04977"
-        }
+        },
+        2019
       ],
       [
         "Awesome Federated Learning",
@@ -136,7 +181,8 @@
         "客户端执行多步本地训练，服务器按样本量加权平均模型参数，减少通信轮次。",
         {
           "论文": "https://proceedings.mlr.press/v54/mcmahan17a.html"
-        }
+        },
+        2017
       ],
       [
         "FedProx",
@@ -144,14 +190,48 @@
         {
           "论文": "https://arxiv.org/abs/1812.06127",
           "代码": "https://github.com/litian96/FedProx"
-        }
+        },
+        2018
       ],
       [
         "SCAFFOLD",
         "通过控制变量修正本地更新方向，缓解客户端数据分布不同引起的训练漂移。",
         {
           "论文": "https://proceedings.mlr.press/v119/karimireddy20a.html"
-        }
+        },
+        2020
+      ]
+    ]
+  },
+  {
+    "title": "大模型联邦微调与智能体",
+    "items": [
+      [
+        "Fed-PLoRA",
+        "把低秩适配器拆成多个并行的秩一模块，让不同算力的设备按需选择参与训练的模块数量。",
+        {
+          "论文": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/8735753cc18f6baa92d1f069fd8b14a0-Abstract-Conference.html",
+          "代码": "https://github.com/TNI-playground/Fed-PLoRA"
+        },
+        2026
+      ],
+      [
+        "FedAgent",
+        "多个客户端分别训练智能体并共享模型参数。通过网购等任务，区分任务差异和交互环境差异对联合训练的影响。",
+        {
+          "项目": "https://fed-agent.github.io/",
+          "代码": "https://github.com/sunblaze-ucb/FedAgent"
+        },
+        2026
+      ],
+      [
+        "FlowerTune",
+        "在通用语言、金融、医疗和编程四类任务上，比较大模型联邦微调的准确率与通信开销。",
+        {
+          "论文": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/563991b5c8b45fe75bea42db738223b2-Abstract-Datasets_and_Benchmarks_Track.html",
+          "榜单": "https://flower.ai/benchmarks/llm-leaderboard"
+        },
+        2025
       ]
     ]
   },
@@ -207,10 +287,12 @@
       ],
       [
         "MLPerf Mobile",
-        "在移动设备上运行统一的推理任务，对照不同硬件平台与推理后端的性能。",
+        "评测手机上的模型推理性能。6.0 版加入多种规模的 Llama 模型，支持在部分设备上测试 NPU 加速。",
         {
+          "基准": "https://mlcommons.org/2026/06/mlperf-mobile-v6/",
           "代码": "https://github.com/mlcommons/mobile_app_open"
-        }
+        },
+        2026
       ],
       [
         "LEAF",
@@ -218,7 +300,8 @@
         {
           "论文": "https://arxiv.org/abs/1812.01097",
           "代码": "https://github.com/TalwalkarLab/leaf"
-        }
+        },
+        2018
       ],
       [
         "NIID-Bench",
@@ -226,7 +309,8 @@
         {
           "论文": "https://arxiv.org/abs/2102.02079",
           "代码": "https://github.com/Xtra-Computing/NIID-Bench"
-        }
+        },
+        2021
       ],
       [
         "FedScale",
@@ -246,24 +330,8 @@
         {
           "论文": "https://doi.org/10.1109/TSC.2025.3643326"
         },
-        true
-      ],
-      [
-        "AdaptiveFL",
-        "针对客户端可用带宽随时间变化的问题，研究联邦训练中的自适应通信策略。",
-        {
-          "论文": "https://doi.org/10.1109/TNNLS.2025.3560656",
-          "代码": "https://github.com/Lslland/AdaptiveFL"
-        },
-        true
-      ],
-      [
-        "SynFlowFL",
-        "利用动态突触流衡量网络连接的重要性，在资源受限设备上构建个性化联邦模型。",
-        {
-          "论文": "https://doi.org/10.1109/TETCI.2025.3526941"
-        },
-        true
+        true,
+        2026
       ],
       [
         "Prodigal",
@@ -272,7 +340,27 @@
           "论文": "https://doi.org/10.1016/j.knosys.2025.114903",
           "代码": "https://github.com/Lslland/Prodigal"
         },
-        true
+        true,
+        2026
+      ],
+      [
+        "AdaptiveFL",
+        "针对客户端可用带宽随时间变化的问题，研究联邦训练中的自适应通信策略。",
+        {
+          "论文": "https://doi.org/10.1109/TNNLS.2025.3560656",
+          "代码": "https://github.com/Lslland/AdaptiveFL"
+        },
+        true,
+        2025
+      ],
+      [
+        "SynFlowFL",
+        "利用动态突触流衡量网络连接的重要性，在资源受限设备上构建个性化联邦模型。",
+        {
+          "论文": "https://doi.org/10.1109/TETCI.2025.3526941"
+        },
+        true,
+        2025
       ]
     ]
   }

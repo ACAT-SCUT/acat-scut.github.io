@@ -1,5 +1,33 @@
 [
   {
+    "title": "论文索引与评测榜单",
+    "items": [
+      [
+        "Awesome LLM Agent Papers",
+        "按任务规划、记忆、工具调用和多智能体协作等主题查找论文及实现。",
+        {
+          "论文集": "https://github.com/js-lee-AI/awesome-llm-agent-papers"
+        }
+      ],
+      [
+        "Hugging Face Papers",
+        "按日、周或月浏览社区关注的论文，查看相关模型、数据集和演示。",
+        {
+          "热门论文": "https://huggingface.co/papers/trending"
+        }
+      ],
+      [
+        "Terminal-Bench",
+        "比较智能体在终端中完成多步任务的成功率、耗时与成本。Harbor 提供运行和评测环境。",
+        {
+          "榜单": "https://www.tbench.ai/",
+          "论文": "https://arxiv.org/abs/2601.11868",
+          "框架": "https://github.com/harbor-framework/harbor"
+        }
+      ]
+    ]
+  },
+  {
     "title": "基础教材与课程",
     "items": [
       [
@@ -76,7 +104,8 @@
         "Transformer 原论文，介绍多头注意力、位置编码与编码器和解码器结构。",
         {
           "论文": "https://arxiv.org/abs/1706.03762"
-        }
+        },
+        2017
       ],
       [
         "Transformers",
@@ -96,7 +125,7 @@
     ]
   },
   {
-    "title": "高效微调与偏好对齐",
+    "title": "高效微调与强化学习",
     "items": [
       [
         "LoRA",
@@ -104,7 +133,8 @@
         {
           "论文": "https://arxiv.org/abs/2106.09685",
           "代码": "https://github.com/microsoft/LoRA"
-        }
+        },
+        2021
       ],
       [
         "QLoRA",
@@ -112,7 +142,8 @@
         {
           "论文": "https://arxiv.org/abs/2305.14314",
           "代码": "https://github.com/artidoro/qlora"
-        }
+        },
+        2023
       ],
       [
         "PEFT",
@@ -135,6 +166,22 @@
         "用统一配置管理多种语言与多模态模型的微调、量化和导出。",
         {
           "代码": "https://github.com/hiyouga/LlamaFactory"
+        }
+      ],
+      [
+        "DeepSeek-R1",
+        "对照 R1-Zero 与 R1 的训练流程，理解强化学习、冷启动数据与蒸馏对推理能力的影响。",
+        {
+          "技术报告": "https://arxiv.org/abs/2501.12948",
+          "模型": "https://github.com/deepseek-ai/DeepSeek-R1"
+        },
+        2025
+      ],
+      [
+        "verl",
+        "将模型生成、奖励计算与参数更新分配给不同计算进程，支持多轮工具调用任务的强化学习训练。",
+        {
+          "代码": "https://github.com/verl-project/verl"
         }
       ]
     ]
@@ -176,6 +223,37 @@
         {
           "规范": "https://modelcontextprotocol.io/docs/getting-started/intro"
         }
+      ]
+    ]
+  },
+  {
+    "title": "长程任务、记忆与多智能体协作",
+    "items": [
+      [
+        "Harness Design for Long-Running Apps",
+        "Anthropic 以跨会话开发应用为例，展示规划、实现和评审如何分工，以及如何在上下文切换后延续任务。",
+        {
+          "研究文章": "https://www.anthropic.com/research/harness-design-long-running-apps"
+        },
+        2026
+      ],
+      [
+        "OpenResearcher",
+        "合成长程调研任务的搜索与阅读轨迹，用于训练智能体检索证据、交叉核对信息并回答复杂问题。",
+        {
+          "论文": "https://arxiv.org/abs/2603.20278",
+          "代码": "https://github.com/TIGER-AI-Lab/OpenResearcher"
+        },
+        2026
+      ],
+      [
+        "ReMe",
+        "从交互经历中提取可复用的经验，按当前任务检索记忆，并根据执行反馈修订已有记录。",
+        {
+          "论文": "https://arxiv.org/abs/2512.10696",
+          "代码": "https://github.com/agentscope-ai/ReMe"
+        },
+        2025
       ]
     ]
   },
@@ -240,8 +318,17 @@
     ]
   },
   {
-    "title": "能力与安全评测",
+    "title": "模型与智能体评测",
     "items": [
+      [
+        "LongMemEval-V2",
+        "评测智能体能否从长期交互记录中找回与当前任务相关的信息，并在后续任务中正确使用。",
+        {
+          "论文": "https://arxiv.org/abs/2605.12493",
+          "代码与数据": "https://github.com/xiaowu0162/LongMemEval-V2"
+        },
+        2026
+      ],
       [
         "LM Evaluation Harness",
         "按标准化任务定义比较不同语言模型的少样本表现。",
@@ -275,7 +362,8 @@
           "论文": "https://proceedings.mlr.press/v306/liu26cf.html",
           "代码": "https://github.com/Lslland/Surgery"
         },
-        true
+        true,
+        2026
       ],
       [
         "Double-Bench",
@@ -284,7 +372,8 @@
           "论文": "https://doi.org/10.1609/aaai.v40i39.40574",
           "代码": "https://github.com/ACAT-SCUT/Double-Bench"
         },
-        true
+        true,
+        2026
       ],
       [
         "ExFairS",
@@ -293,7 +382,8 @@
           "论文": "https://ojs.aaai.org/index.php/AAAI/article/view/40946",
           "代码": "https://github.com/dadiaokua/ExFairS"
         },
-        true
+        true,
+        2026
       ]
     ]
   }
