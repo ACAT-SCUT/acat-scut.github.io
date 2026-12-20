@@ -24,20 +24,20 @@
         {
           "基准": "https://mlcommons.org/benchmarks/inference-datacenter/"
         }
+      ],
+      [
+        "SPECpower_ssj2008",
+        "公开测试报告列出服务器在不同负载率下的吞吐量、平均功率和每瓦性能。",
+        {
+          "基准": "https://www.spec.org/power/",
+          "结果": "https://www.spec.org/power_ssj2008/results/power_ssj2008/"
+        }
       ]
     ]
   },
   {
-    "title": "专著与研究报告",
+    "title": "专著与技术指南",
     "items": [
-      [
-        "Key Questions on Energy and AI",
-        "国际能源署 2026 年报告，分析 AI 数据中心的用电需求、供电瓶颈和能效变化。",
-        {
-          "报告": "https://www.iea.org/reports/key-questions-on-energy-and-ai"
-        },
-        2026
-      ],
       [
         "《性能之巅》",
         "Brendan Gregg 从处理器、内存、文件系统和网络分析系统性能瓶颈。",
@@ -53,6 +53,34 @@
         }
       ],
       [
+        "数据中心节能设计指南",
+        "美国能源部指南，从机架气流组织、冷热通道到不间断电源与配电损耗。",
+        {
+          "指南": "https://www.energy.gov/cmei/femp/articles/best-practices-guide-energy-efficient-data-center-design"
+        }
+      ],
+      [
+        "Key Questions on Energy and AI",
+        "国际能源署 2026 年报告，分析 AI 数据中心的用电需求、供电瓶颈和能效变化。",
+        {
+          "报告": "https://www.iea.org/reports/key-questions-on-energy-and-ai"
+        },
+        2026
+      ],
+      [
+        "MLPerf Power 与 Redfish",
+        "MLCommons 以一台配电单元为四台主机供电为例，介绍如何将机架功率读数与 AI 基准测试对齐。",
+        {
+          "技术报告": "https://mlcommons.org/2026/12/energy-benchmarking-for-ai-systems/"
+        },
+        2026
+      ]
+    ]
+  },
+  {
+    "title": "团队著作与论文",
+    "items": [
+      [
         "服务器能效分析",
         "吴文泰、林伟伟、李克勤撰写的百科全书章节，介绍能效指标和服务器功耗模型。",
         {
@@ -67,11 +95,38 @@
           "全文": "https://www.cs.newpaltz.edu/~lik/publications/chapters/Weiwei-Lin-DCH-2021.pdf"
         },
         true
+      ],
+      [
+        "NoSPF",
+        "针对云数据中心服务器功耗的非平稳变化，研究长期功耗预测。",
+        {
+          "论文": "https://doi.org/10.1109/TC.2025.3624486"
+        },
+        true,
+        2026
+      ],
+      [
+        "TSPT",
+        "针对混合精度基准 HPL-MxP 的能效优化，采用两阶段参数调优方法。",
+        {
+          "论文": "https://doi.org/10.1016/j.future.2026.108501"
+        },
+        true,
+        2026
+      ],
+      [
+        "TEVP",
+        "将服务器热分布和制冷开销引入虚拟机放置决策，分析计算与散热的相互影响。",
+        {
+          "论文": "https://doi.org/10.1016/j.future.2024.07.020"
+        },
+        true,
+        2024
       ]
     ]
   },
   {
-    "title": "能效标准与测评基准",
+    "title": "能效标准",
     "items": [
       [
         "GB 43630-2023",
@@ -85,58 +140,6 @@
         "《数据中心能效限定值及能效等级》，涵盖电能利用效率（PUE）的计算与测量。",
         {
           "国家标准": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4AAF5CA9387980A1FEA1FA47ABA503BA"
-        }
-      ],
-      [
-        "SPECpower_ssj2008",
-        "公开测试报告列出服务器在不同负载率下的吞吐量、平均功率和每瓦性能。",
-        {
-          "基准": "https://www.spec.org/power/",
-          "结果": "https://www.spec.org/power_ssj2008/results/power_ssj2008/"
-        }
-      ],
-      [
-        "MLPerf Power 与 Redfish",
-        "MLCommons 以一台配电单元为四台主机供电为例，介绍如何将机架功率读数与 AI 基准测试对齐。",
-        {
-          "技术报告": "https://mlcommons.org/2026/12/energy-benchmarking-for-ai-systems/"
-        },
-        2026
-      ]
-    ]
-  },
-  {
-    "title": "功耗监测与推理能效",
-    "items": [
-      [
-        "Google 推理能耗测量",
-        "以 Gemini 为例，将加速器、主机、空闲容量和机房开销计入单次请求的能耗，并估算用水量和碳排放。",
-        {
-          "预印本": "https://arxiv.org/abs/2508.15734"
-        },
-        2025
-      ],
-      [
-        "Linux Power Capping",
-        "Linux 内核的功率限制接口，说明 RAPL 能量计数器、功率上限和时间窗口。",
-        {
-          "文档": "https://docs.kernel.org/power/powercap/powercap.html"
-        }
-      ],
-      [
-        "NVIDIA DCGM",
-        "面向 GPU 集群的设备遥测与健康监控，支持通过 Prometheus 采集功率和温度。",
-        {
-          "文档": "https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
-          "代码": "https://github.com/NVIDIA/dcgm-exporter"
-        }
-      ],
-      [
-        "Zeus",
-        "测量机器学习任务的能耗和运行时间，支持搜索批大小及 GPU 功率上限。",
-        {
-          "代码": "https://github.com/ml-energy/zeus",
-          "文档": "https://ml.energy/zeus/measure/"
         }
       ]
     ]
@@ -168,15 +171,36 @@
     ]
   },
   {
-    "title": "制冷与供电系统",
+    "title": "功耗监测与控制工具",
     "items": [
       [
-        "数据中心节能设计指南",
-        "美国能源部指南，从机架气流组织、冷热通道到不间断电源与配电损耗。",
+        "Linux Power Capping",
+        "Linux 内核的功率限制接口，说明 RAPL 能量计数器、功率上限和时间窗口。",
         {
-          "指南": "https://www.energy.gov/cmei/femp/articles/best-practices-guide-energy-efficient-data-center-design"
+          "文档": "https://docs.kernel.org/power/powercap/powercap.html"
         }
       ],
+      [
+        "NVIDIA DCGM",
+        "面向 GPU 集群的设备遥测与健康监控，支持通过 Prometheus 采集功率和温度。",
+        {
+          "文档": "https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
+          "代码": "https://github.com/NVIDIA/dcgm-exporter"
+        }
+      ],
+      [
+        "Zeus",
+        "测量机器学习任务的能耗和运行时间，支持搜索批大小及 GPU 功率上限。",
+        {
+          "代码": "https://github.com/ml-energy/zeus",
+          "文档": "https://ml.energy/zeus/measure/"
+        }
+      ]
+    ]
+  },
+  {
+    "title": "数据中心仿真平台",
+    "items": [
       [
         "SustainDC",
         "在同一仿真环境中联合研究任务延迟、制冷控制与储能调度。",
@@ -199,38 +223,6 @@
           "功耗模型": "https://github.com/ExaDigiT/RAPS",
           "液冷模型": "https://github.com/ExaDigiT/datacenterCoolingModel"
         },
-        2024
-      ]
-    ]
-  },
-  {
-    "title": "团队研究论文",
-    "items": [
-      [
-        "NoSPF",
-        "针对云数据中心服务器功耗的非平稳变化，研究长期功耗预测。",
-        {
-          "论文": "https://doi.org/10.1109/TC.2025.3624486"
-        },
-        true,
-        2026
-      ],
-      [
-        "TSPT",
-        "针对混合精度基准 HPL-MxP 的能效优化，采用两阶段参数调优方法。",
-        {
-          "论文": "https://doi.org/10.1016/j.future.2026.108501"
-        },
-        true,
-        2026
-      ],
-      [
-        "TEVP",
-        "将服务器热分布和制冷开销引入虚拟机放置决策，分析计算与散热的相互影响。",
-        {
-          "论文": "https://doi.org/10.1016/j.future.2024.07.020"
-        },
-        true,
         2024
       ]
     ]

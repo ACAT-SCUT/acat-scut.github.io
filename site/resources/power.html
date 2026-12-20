@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0f3d75">
-<meta name="description" content="数据中心节能与绿色计算相关学习资料，涵盖能效榜单与测评基准、专著与研究报告、能效标准与测评基准、功耗监测与推理能效、集群运行数据、制冷与供电系统、团队研究论文。">
+<meta name="description" content="数据中心节能与绿色计算相关学习资料，涵盖能效榜单与测评基准、专著与技术指南、团队著作与论文、能效标准、集群运行数据、功耗监测与控制工具、数据中心仿真平台。">
 <meta property="og:title" content="数据中心节能与绿色计算 · 学习资料 · ACAT @ SCUT">
-<meta property="og:description" content="数据中心节能与绿色计算相关学习资料，涵盖能效榜单与测评基准、专著与研究报告、能效标准与测评基准、功耗监测与推理能效、集群运行数据、制冷与供电系统、团队研究论文。">
+<meta property="og:description" content="数据中心节能与绿色计算相关学习资料，涵盖能效榜单与测评基准、专著与技术指南、团队著作与论文、能效标准、集群运行数据、功耗监测与控制工具、数据中心仿真平台。">
 <meta property="og:type" content="website">
 <title>数据中心节能与绿色计算 · 学习资料 · ACAT @ SCUT</title>
 <link rel="canonical" href="https://acat-scut.github.io/resources/power.html">
@@ -84,43 +84,42 @@
 </figure>
 <div class="library-grid">
 <div class="find" hidden><label><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="搜索本方向资料" aria-label="搜索本方向资料"></label><output aria-live="polite"></output></div>
-<nav class="contents" aria-label="资料分类"><strong>本页目录</strong><a href="#part-1">能效榜单与测评基准</a><a href="#part-2">专著与研究报告</a><a href="#part-3">能效标准与测评基准</a><a href="#part-4">功耗监测与推理能效</a><a href="#part-5">集群运行数据</a><a href="#part-6">制冷与供电系统</a><a href="#part-7">团队研究论文</a>
+<nav class="contents" aria-label="资料分类"><strong>本页目录</strong><a href="#part-1">能效榜单与测评基准</a><a href="#part-2">专著与技术指南</a><a href="#part-3">团队著作与论文</a><a href="#part-4">能效标准</a><a href="#part-5">集群运行数据</a><a href="#part-6">功耗监测与控制工具</a><a href="#part-7">数据中心仿真平台</a>
 <a class="papers" href="../publications.html?topic=power">本方向论文 →</a></nav>
 <div class="shelf">
 <p class="empty" hidden>未找到相关资料，请更换关键词。</p>
 <section id="part-1"><h2><span>01</span>能效榜单与测评基准</h2>
 <ul><li><h3>ML.ENERGY</h3><p>按模型、硬件与推理任务比较能耗和延迟，部分 GPU 功率轨迹需申请访问。</p><div class="destinations"><a href="https://ml.energy/leaderboard/" target="_blank" rel="noopener noreferrer" aria-label="ML.ENERGY · 榜单">榜单</a><a href="https://ml.energy/data/guide/" target="_blank" rel="noopener noreferrer" aria-label="ML.ENERGY · 数据">数据</a><a href="https://github.com/ml-energy/leaderboard" target="_blank" rel="noopener noreferrer" aria-label="ML.ENERGY · 代码">代码</a></div></li>
 <li><h3>Green500</h3><p>以每瓦浮点运算性能比较超算系统，提供历届榜单和系统配置。</p><div class="destinations"><a href="https://www.top500.org/lists/green500/" target="_blank" rel="noopener noreferrer" aria-label="Green500 · 榜单">榜单</a></div></li>
-<li><h3>MLPerf Inference: Datacenter</h3><p>覆盖多类 AI 推理负载，提供吞吐量、延迟要求及配套功耗测评结果。</p><div class="destinations"><a href="https://mlcommons.org/benchmarks/inference-datacenter/" target="_blank" rel="noopener noreferrer" aria-label="MLPerf Inference: Datacenter · 基准">基准</a></div></li></ul></section>
-<section id="part-2"><h2><span>02</span>专著与研究报告</h2>
-<ul><li><h3>Key Questions on Energy and AI<small class="year">2026</small></h3><p>国际能源署 2026 年报告，分析 AI 数据中心的用电需求、供电瓶颈和能效变化。</p><div class="destinations"><a href="https://www.iea.org/reports/key-questions-on-energy-and-ai" target="_blank" rel="noopener noreferrer" aria-label="Key Questions on Energy and AI · 报告">报告</a></div></li>
-<li><h3>《性能之巅》</h3><p>Brendan Gregg 从处理器、内存、文件系统和网络分析系统性能瓶颈。</p><div class="destinations"><a href="https://www.brendangregg.com/systems-performance-2nd-edition-book.html" target="_blank" rel="noopener noreferrer" aria-label="《性能之巅》 · 作者主页">作者主页</a></div></li>
+<li><h3>MLPerf Inference: Datacenter</h3><p>覆盖多类 AI 推理负载，提供吞吐量、延迟要求及配套功耗测评结果。</p><div class="destinations"><a href="https://mlcommons.org/benchmarks/inference-datacenter/" target="_blank" rel="noopener noreferrer" aria-label="MLPerf Inference: Datacenter · 基准">基准</a></div></li>
+<li><h3>SPECpower_ssj2008</h3><p>公开测试报告列出服务器在不同负载率下的吞吐量、平均功率和每瓦性能。</p><div class="destinations"><a href="https://www.spec.org/power/" target="_blank" rel="noopener noreferrer" aria-label="SPECpower_ssj2008 · 基准">基准</a><a href="https://www.spec.org/power_ssj2008/results/power_ssj2008/" target="_blank" rel="noopener noreferrer" aria-label="SPECpower_ssj2008 · 结果">结果</a></div></li></ul></section>
+<section id="part-2"><h2><span>02</span>专著与技术指南</h2>
+<ul><li><h3>《性能之巅》</h3><p>Brendan Gregg 从处理器、内存、文件系统和网络分析系统性能瓶颈。</p><div class="destinations"><a href="https://www.brendangregg.com/systems-performance-2nd-edition-book.html" target="_blank" rel="noopener noreferrer" aria-label="《性能之巅》 · 作者主页">作者主页</a></div></li>
 <li><h3>Energy Efficient Servers</h3><p>从处理器电源状态、平台设计到机房运行，介绍服务器节能的软硬件机制。</p><div class="destinations"><a href="https://link.springer.com/book/10.1007/978-1-4302-6638-9" target="_blank" rel="noopener noreferrer" aria-label="Energy Efficient Servers · 图书">图书</a></div></li>
-<li><h3>服务器能效分析<small>ACAT</small></h3><p>吴文泰、林伟伟、李克勤撰写的百科全书章节，介绍能效指标和服务器功耗模型。</p><div class="destinations"><a href="https://cs.newpaltz.edu/~lik/publications/chapters/Wentai-Wu-EST.pdf" target="_blank" rel="noopener noreferrer" aria-label="服务器能效分析 · 全文">全文</a></div></li>
-<li><h3>数据中心服务器节能技术<small>ACAT</small></h3><p>林伟伟、吴文泰、李克勤在《Data Center Handbook》中梳理服务器节能技术。</p><div class="destinations"><a href="https://www.cs.newpaltz.edu/~lik/publications/chapters/Weiwei-Lin-DCH-2021.pdf" target="_blank" rel="noopener noreferrer" aria-label="数据中心服务器节能技术 · 全文">全文</a></div></li></ul></section>
-<section id="part-3"><h2><span>03</span>能效标准与测评基准</h2>
-<ul><li><h3>GB 43630-2023</h3><p>《塔式和机架式服务器能效限定值及能效等级》，规定服务器能效分级与测试方法。</p><div class="destinations"><a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=0CBABD8219F6CFB2F54A520081119867" target="_blank" rel="noopener noreferrer" aria-label="GB 43630-2023 · 国家标准">国家标准</a></div></li>
-<li><h3>GB 40879-2021</h3><p>《数据中心能效限定值及能效等级》，涵盖电能利用效率（PUE）的计算与测量。</p><div class="destinations"><a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4AAF5CA9387980A1FEA1FA47ABA503BA" target="_blank" rel="noopener noreferrer" aria-label="GB 40879-2021 · 国家标准">国家标准</a></div></li>
-<li><h3>SPECpower_ssj2008</h3><p>公开测试报告列出服务器在不同负载率下的吞吐量、平均功率和每瓦性能。</p><div class="destinations"><a href="https://www.spec.org/power/" target="_blank" rel="noopener noreferrer" aria-label="SPECpower_ssj2008 · 基准">基准</a><a href="https://www.spec.org/power_ssj2008/results/power_ssj2008/" target="_blank" rel="noopener noreferrer" aria-label="SPECpower_ssj2008 · 结果">结果</a></div></li>
+<li><h3>数据中心节能设计指南</h3><p>美国能源部指南，从机架气流组织、冷热通道到不间断电源与配电损耗。</p><div class="destinations"><a href="https://www.energy.gov/cmei/femp/articles/best-practices-guide-energy-efficient-data-center-design" target="_blank" rel="noopener noreferrer" aria-label="数据中心节能设计指南 · 指南">指南</a></div></li>
+<li><h3>Key Questions on Energy and AI<small class="year">2026</small></h3><p>国际能源署 2026 年报告，分析 AI 数据中心的用电需求、供电瓶颈和能效变化。</p><div class="destinations"><a href="https://www.iea.org/reports/key-questions-on-energy-and-ai" target="_blank" rel="noopener noreferrer" aria-label="Key Questions on Energy and AI · 报告">报告</a></div></li>
 <li><h3>MLPerf Power 与 Redfish<small class="year">2026</small></h3><p>MLCommons 以一台配电单元为四台主机供电为例，介绍如何将机架功率读数与 AI 基准测试对齐。</p><div class="destinations"><a href="https://mlcommons.org/2026/12/energy-benchmarking-for-ai-systems/" target="_blank" rel="noopener noreferrer" aria-label="MLPerf Power 与 Redfish · 技术报告">技术报告</a></div></li></ul></section>
-<section id="part-4"><h2><span>04</span>功耗监测与推理能效</h2>
-<ul><li><h3>Google 推理能耗测量<small class="year">2025</small></h3><p>以 Gemini 为例，将加速器、主机、空闲容量和机房开销计入单次请求的能耗，并估算用水量和碳排放。</p><div class="destinations"><a href="https://arxiv.org/abs/2508.15734" target="_blank" rel="noopener noreferrer" aria-label="Google 推理能耗测量 · 预印本">预印本</a></div></li>
-<li><h3>Linux Power Capping</h3><p>Linux 内核的功率限制接口，说明 RAPL 能量计数器、功率上限和时间窗口。</p><div class="destinations"><a href="https://docs.kernel.org/power/powercap/powercap.html" target="_blank" rel="noopener noreferrer" aria-label="Linux Power Capping · 文档">文档</a></div></li>
-<li><h3>NVIDIA DCGM</h3><p>面向 GPU 集群的设备遥测与健康监控，支持通过 Prometheus 采集功率和温度。</p><div class="destinations"><a href="https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html" target="_blank" rel="noopener noreferrer" aria-label="NVIDIA DCGM · 文档">文档</a><a href="https://github.com/NVIDIA/dcgm-exporter" target="_blank" rel="noopener noreferrer" aria-label="NVIDIA DCGM · 代码">代码</a></div></li>
-<li><h3>Zeus</h3><p>测量机器学习任务的能耗和运行时间，支持搜索批大小及 GPU 功率上限。</p><div class="destinations"><a href="https://github.com/ml-energy/zeus" target="_blank" rel="noopener noreferrer" aria-label="Zeus · 代码">代码</a><a href="https://ml.energy/zeus/measure/" target="_blank" rel="noopener noreferrer" aria-label="Zeus · 文档">文档</a></div></li></ul></section>
+<section id="part-3"><h2><span>03</span>团队著作与论文</h2>
+<ul><li><h3>服务器能效分析<small>ACAT</small></h3><p>吴文泰、林伟伟、李克勤撰写的百科全书章节，介绍能效指标和服务器功耗模型。</p><div class="destinations"><a href="https://cs.newpaltz.edu/~lik/publications/chapters/Wentai-Wu-EST.pdf" target="_blank" rel="noopener noreferrer" aria-label="服务器能效分析 · 全文">全文</a></div></li>
+<li><h3>数据中心服务器节能技术<small>ACAT</small></h3><p>林伟伟、吴文泰、李克勤在《Data Center Handbook》中梳理服务器节能技术。</p><div class="destinations"><a href="https://www.cs.newpaltz.edu/~lik/publications/chapters/Weiwei-Lin-DCH-2021.pdf" target="_blank" rel="noopener noreferrer" aria-label="数据中心服务器节能技术 · 全文">全文</a></div></li>
+<li><h3>NoSPF<small>ACAT</small><small class="year">2026</small></h3><p>针对云数据中心服务器功耗的非平稳变化，研究长期功耗预测。</p><div class="destinations"><a href="https://doi.org/10.1109/TC.2025.3624486" target="_blank" rel="noopener noreferrer" aria-label="NoSPF · 论文">论文</a></div></li>
+<li><h3>TSPT<small>ACAT</small><small class="year">2026</small></h3><p>针对混合精度基准 HPL-MxP 的能效优化，采用两阶段参数调优方法。</p><div class="destinations"><a href="https://doi.org/10.1016/j.future.2026.108501" target="_blank" rel="noopener noreferrer" aria-label="TSPT · 论文">论文</a></div></li>
+<li id="ref-tevp" tabindex="-1"><h3>TEVP<small>ACAT</small><small class="year">2024</small></h3><p>将服务器热分布和制冷开销引入虚拟机放置决策，分析计算与散热的相互影响。</p><div class="destinations"><a href="https://doi.org/10.1016/j.future.2024.07.020" target="_blank" rel="noopener noreferrer" aria-label="TEVP · 论文">论文</a></div></li></ul></section>
+<section id="part-4"><h2><span>04</span>能效标准</h2>
+<ul><li><h3>GB 43630-2023</h3><p>《塔式和机架式服务器能效限定值及能效等级》，规定服务器能效分级与测试方法。</p><div class="destinations"><a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=0CBABD8219F6CFB2F54A520081119867" target="_blank" rel="noopener noreferrer" aria-label="GB 43630-2023 · 国家标准">国家标准</a></div></li>
+<li><h3>GB 40879-2021</h3><p>《数据中心能效限定值及能效等级》，涵盖电能利用效率（PUE）的计算与测量。</p><div class="destinations"><a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4AAF5CA9387980A1FEA1FA47ABA503BA" target="_blank" rel="noopener noreferrer" aria-label="GB 40879-2021 · 国家标准">国家标准</a></div></li></ul></section>
 <section id="part-5"><h2><span>05</span>集群运行数据</h2>
 <ul><li><h3>Marconi100</h3><p>意大利 CINECA 超算中心的多源监控记录，涵盖节点、作业和机房环境。</p><div class="destinations"><a href="https://zenodo.org/records/7588815" target="_blank" rel="noopener noreferrer" aria-label="Marconi100 · 数据">数据</a></div></li>
 <li><h3>PM100</h3><p>基于 Marconi100 整理的作业功率数据，包含约 23 万项作业和节点功率序列。</p><div class="destinations"><a href="https://zenodo.org/records/8129258" target="_blank" rel="noopener noreferrer" aria-label="PM100 · 数据">数据</a></div></li>
 <li><h3>SURFace</h3><p>荷兰 SURF 的 Lisa 集群运行记录，附作业特征与资源使用分析脚本。</p><div class="destinations"><a href="https://github.com/sara-nl/SURFace" target="_blank" rel="noopener noreferrer" aria-label="SURFace · 代码">代码</a></div></li></ul></section>
-<section id="part-6"><h2><span>06</span>制冷与供电系统</h2>
-<ul><li><h3>数据中心节能设计指南</h3><p>美国能源部指南，从机架气流组织、冷热通道到不间断电源与配电损耗。</p><div class="destinations"><a href="https://www.energy.gov/cmei/femp/articles/best-practices-guide-energy-efficient-data-center-design" target="_blank" rel="noopener noreferrer" aria-label="数据中心节能设计指南 · 指南">指南</a></div></li>
-<li id="ref-sustaindc" tabindex="-1"><h3>SustainDC</h3><p>在同一仿真环境中联合研究任务延迟、制冷控制与储能调度。</p><div class="destinations"><a href="https://github.com/HewlettPackard/dc-rl" target="_blank" rel="noopener noreferrer" aria-label="SustainDC · 代码">代码</a></div></li>
+<section id="part-6"><h2><span>06</span>功耗监测与控制工具</h2>
+<ul><li><h3>Linux Power Capping</h3><p>Linux 内核的功率限制接口，说明 RAPL 能量计数器、功率上限和时间窗口。</p><div class="destinations"><a href="https://docs.kernel.org/power/powercap/powercap.html" target="_blank" rel="noopener noreferrer" aria-label="Linux Power Capping · 文档">文档</a></div></li>
+<li><h3>NVIDIA DCGM</h3><p>面向 GPU 集群的设备遥测与健康监控，支持通过 Prometheus 采集功率和温度。</p><div class="destinations"><a href="https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html" target="_blank" rel="noopener noreferrer" aria-label="NVIDIA DCGM · 文档">文档</a><a href="https://github.com/NVIDIA/dcgm-exporter" target="_blank" rel="noopener noreferrer" aria-label="NVIDIA DCGM · 代码">代码</a></div></li>
+<li><h3>Zeus</h3><p>测量机器学习任务的能耗和运行时间，支持搜索批大小及 GPU 功率上限。</p><div class="destinations"><a href="https://github.com/ml-energy/zeus" target="_blank" rel="noopener noreferrer" aria-label="Zeus · 代码">代码</a><a href="https://ml.energy/zeus/measure/" target="_blank" rel="noopener noreferrer" aria-label="Zeus · 文档">文档</a></div></li></ul></section>
+<section id="part-7"><h2><span>07</span>数据中心仿真平台</h2>
+<ul><li id="ref-sustaindc" tabindex="-1"><h3>SustainDC</h3><p>在同一仿真环境中联合研究任务延迟、制冷控制与储能调度。</p><div class="destinations"><a href="https://github.com/HewlettPackard/dc-rl" target="_blank" rel="noopener noreferrer" aria-label="SustainDC · 代码">代码</a></div></li>
 <li><h3>SustainCluster</h3><p>结合不同地区的气象、电价和电网碳强度，模拟多数据中心的负载分配和制冷能耗。</p><div class="destinations"><a href="https://github.com/HewlettPackard/sustain-cluster" target="_blank" rel="noopener noreferrer" aria-label="SustainCluster · 代码">代码</a></div></li>
 <li><h3>ExaDigiT<small class="year">2024</small></h3><p>以 Frontier 超算为例，联合仿真作业负载、节点功耗与液冷系统的动态响应。</p><div class="destinations"><a href="https://arxiv.org/abs/2410.05133" target="_blank" rel="noopener noreferrer" aria-label="ExaDigiT · 论文">论文</a><a href="https://github.com/ExaDigiT/RAPS" target="_blank" rel="noopener noreferrer" aria-label="ExaDigiT · 功耗模型">功耗模型</a><a href="https://github.com/ExaDigiT/datacenterCoolingModel" target="_blank" rel="noopener noreferrer" aria-label="ExaDigiT · 液冷模型">液冷模型</a></div></li></ul></section>
-<section id="part-7"><h2><span>07</span>团队研究论文</h2>
-<ul><li><h3>NoSPF<small>ACAT</small><small class="year">2026</small></h3><p>针对云数据中心服务器功耗的非平稳变化，研究长期功耗预测。</p><div class="destinations"><a href="https://doi.org/10.1109/TC.2025.3624486" target="_blank" rel="noopener noreferrer" aria-label="NoSPF · 论文">论文</a></div></li>
-<li><h3>TSPT<small>ACAT</small><small class="year">2026</small></h3><p>针对混合精度基准 HPL-MxP 的能效优化，采用两阶段参数调优方法。</p><div class="destinations"><a href="https://doi.org/10.1016/j.future.2026.108501" target="_blank" rel="noopener noreferrer" aria-label="TSPT · 论文">论文</a></div></li>
-<li id="ref-tevp" tabindex="-1"><h3>TEVP<small>ACAT</small><small class="year">2024</small></h3><p>将服务器热分布和制冷开销引入虚拟机放置决策，分析计算与散热的相互影响。</p><div class="destinations"><a href="https://doi.org/10.1016/j.future.2024.07.020" target="_blank" rel="noopener noreferrer" aria-label="TEVP · 论文">论文</a></div></li></ul></section>
 </div></div>
 </main>
 <footer><span>© 2026 ACAT @ SCUT</span></footer>
