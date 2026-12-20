@@ -19,9 +19,11 @@
 <script src="../site-visit-counter.js" defer></script>
 <link rel="stylesheet" href="../edition.css?v=91791356c7">
 <script defer src="../edition.js?v=e64b79a6fc"></script>
+<link rel="stylesheet" href="../studies.css?v=5b1e05f260">
+<script defer src="../studies.js?v=7f1b1d0873"></script>
 <link rel="stylesheet" href="../atmosphere.css?v=05ce821530">
 <script src="../atmosphere.js?v=9065f8343a"></script>
-<link rel="stylesheet" href="../library.css?v=96cca362b6">
+<link rel="stylesheet" href="../library.css?v=7340a9998c">
 <script defer src="../library.js?v=5847152811"></script>
 </head>
 <body class="back-to-top-page library">
@@ -70,9 +72,14 @@
 <header class="library-head">
 <div class="crumb"><a href="../research.html#scheduling">研究方向</a> <span>/</span> 相关学习资料</div>
 <h1>算力优化和算电协同</h1>
-<img src="../assets/reading-scheduling.svg" alt="" width="240" height="80">
 </header>
 <nav class="subjects" aria-label="切换研究方向"><a href="power.html" aria-label="绿色计算"><span>绿色计算</span><span>节能</span></a><a href="scheduling.html" aria-label="算力与算电" aria-current="page"><span>算力与算电</span><span>调度</span></a><a href="llm.html" aria-label="大模型与智能体"><span>大模型与智能体</span><span>大模型</span></a><a href="ts.html" aria-label="时序预测"><span>时序预测</span><span>时序</span></a><a href="fl.html" aria-label="边缘与联邦"><span>边缘与联邦</span><span>边缘与联邦</span></a></nav>
+<figure class="task-example">
+<a class="enlarge" href="../assets/reading-scheduling.svg?v=5ede54ed15" aria-label="放大查看算力优化和算电协同示意图" data-caption="算力优化和算电协同 · 任务示意图">
+<img src="../assets/reading-scheduling.svg?v=5ede54ed15" width="500" height="210" alt="绿电供应在中午前后较多。将原定 14 点至 17 点的训练改到 10 点至 13 点，在线推理排期不变。">
+</a>
+<figcaption><h2>哪些计算任务可以换个时间运行？</h2><p>集群调度要决定每个任务在哪台机器上、何时运行。在线推理需要及时响应，允许调整排期的训练作业则可以利用风电、光伏出力较高的时段。</p></figcaption>
+</figure>
 <div class="library-grid">
 <nav class="contents" aria-label="资料分类"><strong>本页目录</strong><a href="#part-1">云计算与集群管理</a><a href="#part-2">异构算力与训练调度</a><a href="#part-3">大模型推理系统</a><a href="#part-4">算电协同与低碳调度</a><a href="#part-5">集群负载数据</a><a href="#part-6">论文索引</a><a href="#part-7">团队研究论文</a>
 <a class="papers" href="../publications.html?topic=scheduling">本方向论文 →</a></nav>

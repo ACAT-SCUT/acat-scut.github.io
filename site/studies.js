@@ -17,9 +17,10 @@
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       const caption = link.parentElement.querySelector('figcaption');
-      dialog.querySelector('strong').textContent = caption.querySelector('a').textContent + ' · 方法示意图';
+      dialog.querySelector('strong').textContent = link.dataset.caption || (caption.querySelector('a').textContent + ' · 方法示意图');
       dialog.querySelector('a').href = link.href;
       dialog.querySelector('img').src = link.href;
+      dialog.querySelector('p').hidden = link.closest('.task-example') !== null;
       dialog.querySelector('p').textContent = link.querySelector('img').alt;
       dialog.showModal();
     });

@@ -31,15 +31,17 @@ def render(directions):
     template = (SITE / "research.html").read_text()
     top, rest = template.split('<main id="main" tabindex="-1">')
     bottom = rest.split('</main>')[1]
-    top = re.sub(r'^.*studies\.(css|js).*\n', '', top, flags=re.M)
     top = re.sub(r'(href|src)="(?!https?:|#)', r'\1="../', top)
     top = top.replace('class="back-to-top-page"', 'class="back-to-top-page library"')
     top = top.replace('</head>', '<link rel="stylesheet" href="../library.css?v=' + version('library.css') +
                       '">\n<script defer src="../library.js?v=' + version('library.js') + '"></script>\n</head>')
     (SITE / 'resources').mkdir(exist_ok=True)
+    examples = json.loads((ROOT / "content/task-examples.json").read_text())
     for direction in directions:
         key = direction['id']
         title = escape(direction['title'])
+        example = {k: escape(v) for k, v in examples[key].items()}
+        figure = f'assets/reading-{key}.svg'
         groups = json.loads((ROOT / 'content' / 'resources' / f'{key}.json').read_text())
         head = top.replace('研究方向 · ACAT', f'{title} · 学习资料 · ACAT').replace(
             'https://acat-scut.github.io/research.html', f'https://acat-scut.github.io/resources/{key}.html')
@@ -59,9 +61,14 @@ def render(directions):
 <header class="library-head">
 <div class="crumb"><a href="../research.html#{key}">研究方向</a> <span>/</span> 相关学习资料</div>
 <h1>{title}</h1>
-<img src="../assets/reading-{key}.svg" alt="" width="240" height="80">
 </header>
 <nav class="subjects" aria-label="切换研究方向">{"".join(tabs)}</nav>
+<figure class="task-example">
+<a class="enlarge" href="../{figure}?v={version(figure)}" aria-label="放大查看{title}示意图" data-caption="{title} · 任务示意图">
+<img src="../{figure}?v={version(figure)}" width="500" height="210" alt="{example['alt']}">
+</a>
+<figcaption><h2>{example['heading']}</h2><p>{example['body']}</p></figcaption>
+</figure>
 <div class="library-grid">
 <nav class="contents" aria-label="资料分类"><strong>本页目录</strong>{"".join(toc)}
 <a class="papers" href="../publications.html?topic={key}">本方向论文 →</a></nav>
