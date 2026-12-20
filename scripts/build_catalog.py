@@ -230,7 +230,7 @@ def render_research(directions, papers):
   <div class="research-evidence">
     <h3>代表论文</h3>
     <ul class="works">{"".join(featured)}</ul>
-    <div class="study-destinations">{link(f"publications.html?topic={key}", "查看本方向论文", "research-filter-link")}
+    <div class="study-destinations">{link(f"publications.html?topic={key}", "完整论文", "research-filter-link")}
     {link(f"resources/{key}.html", "相关学习资料", "research-filter-link")}</div>
   </div>
 </section>''')

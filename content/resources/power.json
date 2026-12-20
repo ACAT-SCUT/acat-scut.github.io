@@ -13,14 +13,14 @@
       ],
       [
         "Green500",
-        "以每瓦浮点运算性能比较超算系统，提供历届榜单和系统配置。",
+        "按每瓦浮点运算性能给超算系统排名，可查历届榜单和硬件配置。",
         {
           "榜单": "https://www.top500.org/lists/green500/"
         }
       ],
       [
         "MLPerf Inference: Datacenter",
-        "覆盖多类 AI 推理负载，提供吞吐量、延迟要求及配套功耗测评结果。",
+        "对照吞吐量、延迟约束和功耗，比较不同硬件上的 AI 推理性能。",
         {
           "基准": "https://mlcommons.org/benchmarks/inference-datacenter/"
         }
@@ -47,7 +47,7 @@
       ],
       [
         "Energy Efficient Servers",
-        "从处理器电源状态、平台设计到机房运行，介绍服务器节能的软硬件机制。",
+        "从处理器电源状态、服务器平台设计和机房运行三个层面分析节能机制。",
         {
           "图书": "https://link.springer.com/book/10.1007/978-1-4302-6638-9"
         }
@@ -69,7 +69,7 @@
       ],
       [
         "MLPerf Power 与 Redfish",
-        "MLCommons 以一台配电单元为四台主机供电为例，介绍如何将机架功率读数与 AI 基准测试对齐。",
+        "MLCommons 以四台主机共用一个配电单元为例，将机架功率读数与基准测试的运行时段对齐。",
         {
           "技术报告": "https://mlcommons.org/2026/12/energy-benchmarking-for-ai-systems/"
         },
@@ -82,7 +82,7 @@
     "items": [
       [
         "服务器能效分析",
-        "吴文泰、林伟伟、李克勤撰写的百科全书章节，介绍能效指标和服务器功耗模型。",
+        "吴文泰、林伟伟、李克勤撰写的百科全书章节，重点讨论服务器能效指标与功耗模型。",
         {
           "全文": "https://cs.newpaltz.edu/~lik/publications/chapters/Wentai-Wu-EST.pdf"
         },
@@ -137,7 +137,7 @@
       ],
       [
         "GB 40879-2021",
-        "《数据中心能效限定值及能效等级》，涵盖电能利用效率（PUE）的计算与测量。",
+        "《数据中心能效限定值及能效等级》，规定电能利用效率（PUE）的计算与测量方法。",
         {
           "国家标准": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4AAF5CA9387980A1FEA1FA47ABA503BA"
         }
@@ -149,14 +149,14 @@
     "items": [
       [
         "Marconi100",
-        "意大利 CINECA 超算中心的多源监控记录，涵盖节点、作业和机房环境。",
+        "意大利 CINECA 超算中心的节点、作业与机房环境监测记录。",
         {
           "数据": "https://zenodo.org/records/7588815"
         }
       ],
       [
         "PM100",
-        "基于 Marconi100 整理的作业功率数据，包含约 23 万项作业和节点功率序列。",
+        "从 Marconi100 监测记录中整理出的约 23 万项作业及节点功率序列。",
         {
           "数据": "https://zenodo.org/records/8129258"
         }
@@ -182,7 +182,7 @@
       ],
       [
         "NVIDIA DCGM",
-        "面向 GPU 集群的设备遥测与健康监控，支持通过 Prometheus 采集功率和温度。",
+        "监测 GPU 集群的设备状态，通过 Prometheus 采集功率和温度。",
         {
           "文档": "https://docs.nvidia.com/datacenter/dcgm/latest/user-guide/index.html",
           "代码": "https://github.com/NVIDIA/dcgm-exporter"
@@ -190,7 +190,7 @@
       ],
       [
         "Zeus",
-        "测量机器学习任务的能耗和运行时间，支持搜索批大小及 GPU 功率上限。",
+        "测量训练能耗与耗时，搜索合适的批大小和 GPU 功率上限。",
         {
           "代码": "https://github.com/ml-energy/zeus",
           "文档": "https://ml.energy/zeus/measure/"

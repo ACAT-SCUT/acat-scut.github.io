@@ -2,9 +2,9 @@
   "source": {
     "url": "https://scholar.google.com/citations?user=IWsha94AAAAJ&hl=en",
     "label": "Google Scholar",
-    "date": "2026-11-29",
-    "profile_rows": 342,
-    "rows_withheld": 61,
+    "date": "2026-12-20",
+    "profile_rows": 343,
+    "rows_withheld": 60,
     "matched_curated": 26,
     "crossref_enriched": 91
   },
@@ -49,6 +49,137 @@
       "publication_detail": "已录用 · 肖湘玺、都端阳为共同第一作者"
     },
     {
+      "id": "paper-tacr-2026",
+      "title": "TACR: Task Aware Compressive Reasoning on Question Answering Optimization Method for Large Language Models",
+      "authors": "Lei Jiang, Weiwei Lin, Dabin Zhang, Hailin Tang, Tingting Zhu, Shijun Li, Yinyin Yang",
+      "venue": "SSRN · 预印本",
+      "year": 2026,
+      "url": "https://doi.org/10.2139/ssrn.6276763",
+      "doi": "10.2139/ssrn.6276763",
+      "topics": [
+        "llm"
+      ],
+      "short": "TACR"
+    },
+    {
+      "id": "paper-has-icde-2026",
+      "title": "HaS: Accelerating RAG Through Homology-Aware Speculative Retrieval",
+      "authors": "Peng Peng, Weiwei Lin, Wentai Wu, Xinyang Wang, Yongheng Liu",
+      "venue": "ICDE",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/icde65706.2026.00143",
+      "doi": "10.1109/icde65706.2026.00143",
+      "topics": [
+        "llm"
+      ],
+      "short": "HaS"
+    },
+    {
+      "id": "paper-wdbnet-2026",
+      "title": "WDBNet: wavelet dual-branch network for long-term cloud workload prediction",
+      "authors": "Zhenkai Yuan, Bo Liu, Shaomin Tang, Weiwei Lin, Keqin Li",
+      "venue": "The Journal of Supercomputing · 82 · 461",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/s11227-026-08598-z",
+      "doi": "10.1007/s11227-026-08598-z",
+      "topics": [
+        "ts"
+      ],
+      "short": "WDBNet"
+    },
+    {
+      "id": "paper-dynamic-power-capping-2026",
+      "title": "Dynamic Power Capping for Latency-Sensitive Cloud Applications: A Prediction-Based Power Efficiency Approach",
+      "authors": "Huikang Huang, Weiwei Lin, Xiaoxuan Luo, James Z. Wang, Keqin Li",
+      "venue": "IEEE Transactions on Computers · 75(8) · 2702–2714",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/tc.2025.3647020",
+      "doi": "10.1109/tc.2025.3647020",
+      "topics": [
+        "power"
+      ]
+    },
+    {
+      "id": "paper-fedpap-2026",
+      "title": "FedPAP: Federated Learning With Personalized Adaptive Pruning",
+      "authors": "Dongdong Li, Weiwei Lin, Fang Shi, Yunfei Peng, Keqin Li",
+      "venue": "IEEE Transactions on Mobile Computing · 25(10) · 18286–18298",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/tmc.2026.3700673",
+      "doi": "10.1109/tmc.2026.3700673",
+      "topics": [
+        "fl"
+      ],
+      "short": "FedPAP"
+    },
+    {
+      "id": "paper-pull-in-aggregation-2026",
+      "title": "Pull-in Aggregation Protocol: A Receiver-Oriented Decentralized Federated Learning Paradigm",
+      "authors": "Fang Shi, JianKang Zeng, Shunpu Tang, Weiwei Lin, Qiong Huang, Li Shen",
+      "venue": "IEEE Transactions on Mobile Computing",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/tmc.2026.3752625",
+      "doi": "10.1109/tmc.2026.3752625",
+      "topics": [
+        "fl"
+      ]
+    },
+    {
+      "id": "paper-arbitrator-2026",
+      "title": "Arbitrator: Fast QoS-Aware Resource Partitioning for Latency-Critical Applications Colocation",
+      "authors": "Huikang Huang, Weiwei Lin, Haocheng Zhong, Keqin Li, Fei Wang, Guodong Zou",
+      "venue": "IEEE Transactions on Computers",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/tc.2026.3757361",
+      "doi": "10.1109/tc.2026.3757361",
+      "topics": [
+        "scheduling"
+      ],
+      "short": "Arbitrator",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&citation_for_view=IWsha94AAAAJ:3lUAU8Oskd0C"
+    },
+    {
+      "id": "paper-ihs-nd-2026",
+      "title": "IHS-ND: Interference-Aware Hierarchical Scheduling for Mixed Workloads in Multi-Tenant Clouds via NSGA-II-DPSO Hybridization",
+      "authors": "Chennian Xiong, Weiwei Lin, Huikang Huang, Ruichao Mo, Minxian Xu, Keqin Li",
+      "venue": "IEEE Transactions on Cloud Computing",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/tcc.2026.3756243",
+      "doi": "10.1109/tcc.2026.3756243",
+      "topics": [
+        "scheduling"
+      ],
+      "short": "IHS-ND"
+    },
+    {
+      "id": "paper-sobat-2026",
+      "title": "SoBat: SLO-Aware Selective and Collaborative Batching for Edge Inference",
+      "authors": "Yuebin Huang, Weiwei Lin, Fang Shi, Xinyang Wang, Bin Wang",
+      "venue": "IEEE Transactions on Mobile Computing",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/tmc.2026.3762491",
+      "doi": "10.1109/tmc.2026.3762491",
+      "topics": [
+        "fl",
+        "scheduling"
+      ],
+      "short": "SoBat"
+    },
+    {
+      "id": "paper-mgp-3-2026",
+      "title": "MGP-3: Multi-Task Learning for Multi-GPU Power Consumption Prediction in AI Servers",
+      "authors": "Ruichao Mo, Weiwei Lin, Guozhi Liu, Jidong Zhai, Shengsheng Lin, Keqin Li",
+      "venue": "IEEE Transactions on Cloud Computing",
+      "year": 2026,
+      "url": "https://doi.org/10.1109/tcc.2026.3765227",
+      "doi": "10.1109/tcc.2026.3765227",
+      "topics": [
+        "power",
+        "ts"
+      ],
+      "short": "MGP-3"
+    },
+    {
       "id": "paper-interfacerca-2026",
       "title": "InterfaceRCA: fault root cause analysis of microservice system based on interface multimodal data",
       "authors": "Yongxiang Wang, Zhengyang Hu, Huikang Huang, Weiwei Lin, Keqin Li",
@@ -58,7 +189,8 @@
       "doi": "10.1007/s10586-026-06819-x",
       "topics": [],
       "short": "InterfaceRCA",
-      "publication_detail": "2026 年 11 月在线发表 · 正式卷期为 2027 年"
+      "publication_detail": "2026 年 11 月在线发表 · 正式卷期为 2027 年",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&citation_for_view=IWsha94AAAAJ:60iIaj97TE0C"
     },
     {
       "id": "scholar-g8uWPOAv7ggC",
@@ -618,6 +750,18 @@
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:natZJ_-F0IUC",
       "topics": [
         "scheduling",
+        "fl"
+      ]
+    },
+    {
+      "id": "paper-multitask-client-selection-2025",
+      "title": "Client Selection for Multi-Task Federated Learning: A Lyapunov Optimization Approach",
+      "authors": "Jingzhou Wang, Xiumin Wang, Weiwei Lin, Kai Liu, Weiwei Wu",
+      "venue": "ICPADS",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/icpads67057.2025.11323180",
+      "doi": "10.1109/icpads67057.2025.11323180",
+      "topics": [
         "fl"
       ]
     },

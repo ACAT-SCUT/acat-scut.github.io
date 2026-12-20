@@ -18,7 +18,7 @@
       ],
       [
         "Terminal-Bench",
-        "比较智能体在终端中完成多步任务的成功率、耗时与成本。Harbor 提供运行和评测环境。",
+        "比较智能体完成终端任务的成功率、耗时与成本，可用 Harbor 复现实验。",
         {
           "榜单": "https://www.tbench.ai/",
           "论文": "https://arxiv.org/abs/2601.11868",
@@ -32,7 +32,7 @@
     "items": [
       [
         "云计算与 AI 应用技术",
-        "林伟伟著，涵盖云计算、大数据平台、神经网络与云服务器能耗建模等案例。",
+        "林伟伟著，结合云服务器能耗建模等案例讲解云计算、大数据平台和神经网络。",
         {
           "出版社": "https://www.tup.tsinghua.edu.cn/booksCenter/book_08494101.html"
         },
@@ -47,14 +47,14 @@
       ],
       [
         "统计学习方法（第 2 版）",
-        "李航著，介绍感知机、支持向量机、隐马尔可夫模型等统计学习方法。",
+        "李航著，从模型、策略和算法三个角度讲解感知机、支持向量机和隐马尔可夫模型等方法。",
         {
           "书目": "https://www.tup.com.cn/booksCenter/book_08132901.html"
         }
       ],
       [
         "Deep Learning",
-        "Goodfellow、Bengio 与 Courville 合著，覆盖优化、正则化和深度生成模型。",
+        "Goodfellow、Bengio 与 Courville 合著，从神经网络的优化与正则化讲到深度生成模型。",
         {
           "在线阅读": "https://www.deeplearningbook.org/"
         }
@@ -68,14 +68,14 @@
       ],
       [
         "Machine Learning Specialization",
-        "吴恩达主讲，涵盖监督学习、神经网络、推荐系统和强化学习。",
+        "吴恩达主讲，从监督学习和神经网络入手，逐步引入推荐系统和强化学习。",
         {
           "课程": "https://www.coursera.org/specializations/machine-learning-introduction"
         }
       ],
       [
         "大语言模型",
-        "赵鑫等编写的中文教材，系统介绍预训练、指令微调、对齐与模型评测。",
+        "赵鑫等编写的中文教材，串联预训练、指令微调、对齐与评测各阶段。",
         {
           "书籍": "https://llmbook-zh.github.io/"
         }
@@ -89,7 +89,7 @@
       ],
       [
         "Hello-Agents",
-        "Datawhale 中文开源教材，介绍智能体架构、记忆、工具调用与多智能体协作。",
+        "Datawhale 中文开源教材，从单个智能体的工具调用和记忆机制讲到多智能体协作。",
         {
           "教材": "https://github.com/datawhalechina/hello-agents"
         }
@@ -150,14 +150,14 @@
       ],
       [
         "AI Guide and Demos",
-        "中文示例集，覆盖 API 调用、本地模型部署与微调。",
+        "API 调用、本地部署与微调的中文代码示例。",
         {
           "代码": "https://github.com/Hoper-J/AI-Guide-and-Demos-zh_CN"
         }
       ],
       [
         "LLM Universe",
-        "面向中文知识库问答的教程，涉及文档切分、向量检索与回答生成。",
+        "从文档切分、向量检索到回答生成，搭建中文知识库问答系统。",
         {
           "教程": "https://github.com/datawhalechina/llm-universe"
         }
@@ -176,7 +176,7 @@
       ],
       [
         "Transformers",
-        "涵盖语言与多模态模型的权重加载、分词、训练与生成接口。",
+        "通过统一接口加载语言和多模态模型，完成分词、训练与生成。",
         {
           "文档": "https://huggingface.co/docs/transformers/",
           "代码": "https://github.com/huggingface/transformers"
@@ -184,7 +184,7 @@
       ],
       [
         "PEFT",
-        "Hugging Face 参数高效微调库，支持训练、保存和加载适配器。",
+        "用适配器微调模型，单独保存和加载微调参数。",
         {
           "文档": "https://huggingface.co/docs/peft/quicktour",
           "代码": "https://github.com/huggingface/peft"
@@ -192,7 +192,7 @@
       ],
       [
         "TRL",
-        "提供监督微调、直接偏好优化与强化学习等训练方法。",
+        "用监督微调、直接偏好优化和强化学习训练语言模型。",
         {
           "文档": "https://huggingface.co/docs/trl/",
           "代码": "https://github.com/huggingface/trl"
@@ -219,14 +219,14 @@
     "items": [
       [
         "smolagents",
-        "支持用代码或结构化工具调用表达智能体动作的轻量框架。",
+        "用代码或结构化工具调用定义智能体的动作。",
         {
           "代码": "https://github.com/huggingface/smolagents"
         }
       ],
       [
         "LangGraph",
-        "用状态图组织多步任务，支持中断、人工审核与恢复执行。",
+        "用状态图组织多步任务，可在人工审核后从中断处继续执行。",
         {
           "代码": "https://github.com/langchain-ai/langgraph"
         }
@@ -249,7 +249,7 @@
       ],
       [
         "OpenResearcher",
-        "合成长程调研任务的搜索与阅读轨迹，用于训练智能体检索证据、交叉核对信息并回答复杂问题。",
+        "用搜索与阅读轨迹训练调研智能体检索证据、交叉核对信息并回答复杂问题。",
         {
           "论文": "https://arxiv.org/abs/2603.20278",
           "代码": "https://github.com/TIGER-AI-Lab/OpenResearcher"
@@ -271,7 +271,7 @@
       ],
       [
         "SGLang",
-        "支持前缀缓存复用、结构化输出与多模态模型推理。",
+        "复用相同输入前缀的计算结果，执行多模态推理和结构化生成。",
         {
           "代码": "https://github.com/sgl-project/sglang"
         }
@@ -297,7 +297,7 @@
       ],
       [
         "OpenCompass",
-        "汇集多类中英文评测任务，支持推理、打分与跨模型结果汇总。",
+        "在中英文任务上运行模型、自动打分并对比结果。",
         {
           "代码": "https://github.com/open-compass/opencompass"
         }

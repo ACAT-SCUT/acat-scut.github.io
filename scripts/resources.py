@@ -14,23 +14,40 @@ SHORT = dict(power="绿色计算", scheduling="算力与算电", llm="大模型�
 MOBILE = dict(power="节能", scheduling="调度", llm="大模型", ts="时序", fl="边缘与联邦")
 
 
-def entry(row, targets):
+# Keep previously shared fragment URLs working after removing the figure shortcuts.
+LEGACY_REFS = {
+    "power": ["TEVP", "SustainDC"],
+    "scheduling": ["Carbon Aware Scheduler", "SustainCluster"],
+    "llm": ["Hello-Agents", "LangGraph"],
+    "ts": ["CycleNet", "RideBench"],
+    "fl": ["Google Research · 联邦学习", "Flower"]
+}
+
+
+def entry(row, key, *, team_section):
     name, description, links, *flags = row
     year = flags.pop() if flags and type(flags[-1]) is int else None
     if year is not None and not 1900 <= year < 2100:
         raise ValueError(row)
     if not name or not description or not links or flags not in ([], [True], [False]):
         raise ValueError(row)
+    title = escape(name)
     anchors = []
     for label, url in links.items():
         if urlsplit(url).scheme not in ("http", "https") or not urlsplit(url).hostname:
             raise ValueError(url)
-        anchors.append(f'<a href="{escape(url)}" target="_blank" rel="noopener noreferrer" aria-label="{escape(name)} · {escape(label)}">{escape(label)}</a>')
-    badge = '<small>ACAT</small>' if flags == [True] else ''
+        text = name if len(links) == 1 else label
+        anchors.append(f'<a href="{escape(url)}" target="_blank" rel="noopener noreferrer" aria-label="{escape(name)} · {escape(label)}">{escape(text)}</a>')
+    if len(anchors) == 1:
+        title, destinations = anchors[0], ""
+    else:
+        destinations = f'<div class="destinations">{"".join(anchors)}</div>'
+    badge = '<small>ACAT</small>' if flags == [True] and not team_section else ''
     if year:
         badge += f'<small class="year">{year}</small>'
-    anchor = f' id="{targets[name]}" tabindex="-1"' if name in targets else ''
-    return f'''<li{anchor}><h3>{escape(name)}{badge}</h3><p>{escape(description)}</p><div class="destinations">{"".join(anchors)}</div></li>'''
+    slug = re.sub(r"[^a-z0-9]+", "-", name.lower())
+    anchor = f' id="ref-{slug}" tabindex="-1"' if name in LEGACY_REFS[key] else ""
+    return f'''<li{anchor}><h3>{title}{badge}</h3><p>{escape(description)}</p>{destinations}</li>'''
 
 
 def render(directions):
@@ -47,15 +64,9 @@ def render(directions):
         key = direction['id']
         title = escape(direction['title'])
         sample = examples[key]
-        example = {k: escape(sample[k]) for k in ("heading", "body", "alt", "topic")}
-        targets = {name: "ref-" + re.sub(r"[^a-z0-9]+", "-", name.lower()) for name in sample["related"]}
-        related = "".join(f'<a href="#{anchor}">{escape(name)}</a>' for name, anchor in targets.items())
+        example = {k: escape(sample[k]) for k in ("body", "alt", "topic")}
         figure = f'assets/reading-{key}.svg'
         groups = json.loads((ROOT / 'content' / 'resources' / f'{key}.json').read_text())
-        names = [row[0] for group in groups for row in group["items"]]
-        for name in targets:
-            if names.count(name) != 1:
-                raise ValueError(f"{key}: expected exactly one reference to {name}")
         head = top.replace('研究方向 · ACAT', f'{title} · 学习资料 · ACAT').replace(
             'https://acat-scut.github.io/research.html', f'https://acat-scut.github.io/resources/{key}.html')
         toc, sections, tabs = [], [], []
@@ -64,7 +75,8 @@ def render(directions):
             tabs.append(f'<a href="{other}.html" aria-label="{label}"{active}><span>{label}</span><span>{MOBILE[other]}</span></a>')
         for i, group in enumerate(groups, 1):
             label = escape(group['title'])
-            entries = '\n'.join(entry(row, targets) for row in group['items'])
+            team_section = group['title'].startswith('团队')
+            entries = '\n'.join(entry(row, key, team_section=team_section) for row in group['items'])
             toc.append(f'<a href="#part-{i}">{label}</a>')
             sections.append(f'''<section id="part-{i}"><h2><span>{i:02d}</span>{label}</h2>
 <ul>{entries}</ul></section>''')
@@ -81,8 +93,7 @@ def render(directions):
 <a class="enlarge" href="../{figure}?v={version(figure)}" aria-label="放大查看{title}示意图" data-caption="任务示意 · {example['topic']}">
 <img src="../{figure}?v={version(figure)}" width="500" height="210" alt="{example['alt']}">
 </a>
-<figcaption><h2>{example['heading']}</h2><p>{example['body']}</p>
-<div class="related"><span>相关资料</span>{related}</div></figcaption>
+<figcaption><p>{example['body']}</p></figcaption>
 </figure>
 <div class="library-grid">
 <div class="find" hidden><label><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="搜索本方向资料" aria-label="搜索本方向资料"></label><output aria-live="polite"></output></div>

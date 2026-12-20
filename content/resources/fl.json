@@ -12,7 +12,7 @@
       ],
       [
         "Awesome Mobile LLMs",
-        "汇集移动端大模型、推理系统与设备实测研究，可按年份查找论文。",
+        "按年份查找移动端大模型、推理框架与真机性能测试论文。",
         {
           "论文集": "https://github.com/stevelaskaridis/awesome-mobile-llm"
         }
@@ -26,7 +26,7 @@
       ],
       [
         "MLPerf Client",
-        "评测个人电脑本地运行大模型、生成图像和执行智能体任务的性能，覆盖数据分析与软件开发。",
+        "在个人电脑上测试大模型推理、图像生成以及数据分析和软件开发等智能体任务。",
         {
           "官网": "https://mlcommons.org/benchmarks/client/"
         }
@@ -69,7 +69,7 @@
       ],
       [
         "Automated Machine Learning",
-        "涵盖超参数优化、神经架构搜索与自动建模系统，讨论如何在计算预算内选择模型。",
+        "从超参数优化和神经架构搜索入手，讨论如何在有限的计算预算内选择模型。",
         {
           "电子书": "https://automl.org/wp-content/uploads/2019/05/AutoML_Book.pdf"
         }
@@ -100,7 +100,7 @@
       ],
       [
         "AdaptiveFL",
-        "针对客户端可用带宽随时间变化的问题，研究联邦训练中的自适应通信策略。",
+        "根据客户端可用带宽的变化，动态调整联邦训练中的通信策略。",
         {
           "论文": "https://doi.org/10.1109/TNNLS.2025.3560656",
           "代码": "https://github.com/Lslland/AdaptiveFL"
@@ -140,7 +140,7 @@
       ],
       [
         "LEAF",
-        "提供按用户或设备划分的联邦数据集、基线模型与评测脚本，保留真实数据分布差异。",
+        "按用户或设备划分数据，保留客户端之间的分布差异，附基线模型和评测脚本。",
         {
           "论文": "https://arxiv.org/abs/1812.01097",
           "代码": "https://github.com/TalwalkarLab/leaf"
@@ -149,7 +149,7 @@
       ],
       [
         "NIID-Bench",
-        "比较多种非独立同分布数据划分方式下的联邦算法，覆盖标签、特征和样本量偏斜。",
+        "比较标签、特征和样本量分布不均时各类联邦算法的表现。",
         {
           "论文": "https://arxiv.org/abs/2102.02079",
           "代码": "https://github.com/Xtra-Computing/NIID-Bench"
@@ -223,14 +223,14 @@
     "items": [
       [
         "Docker",
-        "介绍镜像构建、容器网络和存储卷，涵盖边缘服务的打包与部署。",
+        "用镜像打包边缘服务，通过容器网络和存储卷配置通信与数据存储。",
         {
           "文档": "https://docs.docker.com/learn/"
         }
       ],
       [
         "KubeEdge",
-        "将 Kubernetes 的应用编排扩展到边缘节点，支持设备管理与断网自治。",
+        "用 Kubernetes 管理边缘设备和应用，边缘节点断网后仍可独立运行。",
         {
           "中文": "https://github.com/kubeedge/kubeedge/blob/master/README_zh.md",
           "代码": "https://github.com/kubeedge/kubeedge"
@@ -238,7 +238,7 @@
       ],
       [
         "Sedna",
-        "基于 KubeEdge 的边云协同框架，提供联合推理、增量学习与联邦学习组件。",
+        "在 KubeEdge 上实现边云联合推理、增量学习和联邦学习。",
         {
           "中文": "https://github.com/kubeedge/sedna/blob/main/README_zh.md",
           "代码": "https://github.com/kubeedge/sedna"
@@ -259,21 +259,21 @@
     "items": [
       [
         "Flower",
-        "支持多种机器学习框架，PyTorch 示例展示客户端训练、服务器聚合与本地仿真。",
+        "以 PyTorch 为例，在本地模拟客户端训练和服务器聚合的完整过程。",
         {
           "文档": "https://flower.ai/docs/examples/quickstart-pytorch.html"
         }
       ],
       [
         "TensorFlow Federated",
-        "提供联邦学习接口与底层联邦计算算子，用于构建和模拟分布式训练过程。",
+        "用联邦计算算子构建训练流程，模拟多个客户端协同训练。",
         {
           "文档": "https://www.tensorflow.org/federated"
         }
       ],
       [
         "FedML",
-        "提供联邦算法、模拟训练与多设备部署组件，支持跨设备和跨机构场景。",
+        "从本地仿真到多设备部署，运行跨设备或跨机构联邦训练。",
         {
           "代码": "https://github.com/FedML-AI/FedML"
         }
@@ -287,7 +287,7 @@
       ],
       [
         "FATE",
-        "面向跨机构协作的数据建模平台，覆盖纵向联邦学习、样本对齐与隐私计算。",
+        "面向跨机构联合建模，将样本对齐、纵向联邦学习与隐私计算结合起来。",
         {
           "代码": "https://github.com/FederatedAI/FATE"
         }

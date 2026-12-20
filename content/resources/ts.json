@@ -4,7 +4,7 @@
     "items": [
       [
         "Awesome Time Series Forecasting",
-        "同济大学团队整理的预测论文与代码，涵盖外生信息、时序基础模型和多模态预测。",
+        "同济大学团队整理的预测论文与代码，按外生信息、时序基础模型和多模态预测等主题分类。",
         {
           "论文集": "https://github.com/TongjiFinLab/awesome-time-series-forecasting"
         }
@@ -18,7 +18,7 @@
       ],
       [
         "GIFT-Eval",
-        "面向时序基础模型的跨领域评测，涵盖多种频率与预测跨度。",
+        "比较时序基础模型在不同领域、采样频率和预测跨度下的表现。",
         {
           "榜单": "https://huggingface.co/spaces/Salesforce/GIFT-Eval",
           "基准": "https://github.com/SalesforceAIResearch/gift-eval"
@@ -31,7 +31,7 @@
     "items": [
       [
         "Forecasting: Principles and Practice",
-        "Hyndman 与 Athanasopoulos 的开放教材，涵盖时序分解、指数平滑、ARIMA 和预测区间。",
+        "Hyndman 与 Athanasopoulos 的开放教材，从时序分解讲到指数平滑、ARIMA 和预测区间。",
         {
           "英文版": "https://otexts.com/fpp3/",
           "中文版": "https://otexts.com/fpp3cn/"
@@ -70,7 +70,7 @@
       ],
       [
         "RideBench",
-        "网约车预测基准，覆盖天气、节假日与大型活动影响。合成数据由滴滴开放平台提供。",
+        "用滴滴开放平台的合成数据评测天气、节假日和大型活动对网约车需求预测的影响。",
         {
           "论文": "https://arxiv.org/abs/2610.11164",
           "数据集": "https://outreach.didichuxing.com/opendata/datasets",
@@ -117,7 +117,7 @@
     "items": [
       [
         "ETT",
-        "变压器油温与负载数据，包含小时级和十五分钟级序列。",
+        "变压器油温与负载记录，采样间隔为 1 小时或 15 分钟。",
         {
           "数据集": "https://github.com/zhouhaoyi/ETDataset"
         }
@@ -131,7 +131,7 @@
       ],
       [
         "TFB",
-        "提供统一的模型接口、数据划分与评测流程，覆盖单变量和多变量预测。",
+        "按统一的数据划分与指标比较单变量和多变量预测模型。",
         {
           "基准": "https://github.com/decisionintelligence/TFB"
         }
@@ -150,7 +150,7 @@
     "items": [
       [
         "Time-Series-Library",
-        "清华大学 THUML 的时序模型库，涵盖长短期预测、分类、插补和异常检测。",
+        "清华大学 THUML 的时序模型库，可复现长短期预测、分类、插补和异常检测实验。",
         {
           "代码": "https://github.com/thuml/Time-Series-Library"
         }
@@ -164,7 +164,7 @@
       ],
       [
         "GluonTS",
-        "概率预测工具包，支持生成预测分布和评估预测区间。",
+        "估计未来观测值的概率分布，评估预测区间。",
         {
           "代码": "https://github.com/awslabs/gluonts"
         }
@@ -178,7 +178,7 @@
       ],
       [
         "Darts",
-        "为统计模型和神经网络提供一致的预测、回测与异常检测接口。",
+        "用同一套接口对统计模型和神经网络做预测、回测与异常检测。",
         {
           "代码": "https://github.com/unit8co/darts"
         }

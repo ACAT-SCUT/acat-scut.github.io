@@ -23,8 +23,8 @@
 <script defer src="../studies.js?v=4fda673ec1"></script>
 <link rel="stylesheet" href="../atmosphere.css?v=05ce821530">
 <script src="../atmosphere.js?v=9065f8343a"></script>
-<link rel="stylesheet" href="../library.css?v=a91caa7035">
-<script defer src="../library.js?v=997afdfbd0"></script>
+<link rel="stylesheet" href="../library.css?v=4921d0ffb2">
+<script defer src="../library.js?v=378bf80740"></script>
 </head>
 <body class="back-to-top-page library">
 <div id="page-top" tabindex="-1" role="region" aria-label="页首"></div>
@@ -79,8 +79,7 @@
 <a class="enlarge" href="../assets/reading-ts.svg?v=16284e303f" aria-label="放大查看时序预测模型与应用示意图" data-caption="任务示意 · 网约车需求预测">
 <img src="../assets/reading-ts.svg?v=16284e303f" width="500" height="210" alt="订单量示意图。左侧两天都出现早晚高峰，右侧为模型预测的下一天订单量，阴影表示预测的不确定性。">
 </a>
-<figcaption><h2>预测网约车的早晚高峰</h2><p>每天零点，平台根据过去两天的订单记录，预测当天各时段的订单量。除了每天重复出现的高峰，天气变化、节假日和大型活动也会影响出行需求。</p>
-<div class="related"><span>相关资料</span><a href="#ref-cyclenet">CycleNet</a><a href="#ref-ridebench">RideBench</a></div></figcaption>
+<figcaption><p>根据过去 48 小时的网约车订单记录，预测未来 24 小时各时段的订单量。</p></figcaption>
 </figure>
 <div class="library-grid">
 <div class="find" hidden><label><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="搜索本方向资料" aria-label="搜索本方向资料"></label><output aria-live="polite"></output></div>
@@ -89,31 +88,31 @@
 <div class="shelf">
 <p class="empty" hidden>未找到相关资料，请更换关键词。</p>
 <section id="part-1"><h2><span>01</span>论文索引与评测榜单</h2>
-<ul><li><h3>Awesome Time Series Forecasting</h3><p>同济大学团队整理的预测论文与代码，涵盖外生信息、时序基础模型和多模态预测。</p><div class="destinations"><a href="https://github.com/TongjiFinLab/awesome-time-series-forecasting" target="_blank" rel="noopener noreferrer" aria-label="Awesome Time Series Forecasting · 论文集">论文集</a></div></li>
-<li><h3>TSFpaper</h3><p>按模型结构和应用领域整理时间序列与时空预测论文。</p><div class="destinations"><a href="https://github.com/ddz16/TSFpaper" target="_blank" rel="noopener noreferrer" aria-label="TSFpaper · 索引">索引</a></div></li>
-<li><h3>GIFT-Eval</h3><p>面向时序基础模型的跨领域评测，涵盖多种频率与预测跨度。</p><div class="destinations"><a href="https://huggingface.co/spaces/Salesforce/GIFT-Eval" target="_blank" rel="noopener noreferrer" aria-label="GIFT-Eval · 榜单">榜单</a><a href="https://github.com/SalesforceAIResearch/gift-eval" target="_blank" rel="noopener noreferrer" aria-label="GIFT-Eval · 基准">基准</a></div></li></ul></section>
+<ul><li><h3><a href="https://github.com/TongjiFinLab/awesome-time-series-forecasting" target="_blank" rel="noopener noreferrer" aria-label="Awesome Time Series Forecasting · 论文集">Awesome Time Series Forecasting</a></h3><p>同济大学团队整理的预测论文与代码，按外生信息、时序基础模型和多模态预测等主题分类。</p></li>
+<li><h3><a href="https://github.com/ddz16/TSFpaper" target="_blank" rel="noopener noreferrer" aria-label="TSFpaper · 索引">TSFpaper</a></h3><p>按模型结构和应用领域整理时间序列与时空预测论文。</p></li>
+<li><h3>GIFT-Eval</h3><p>比较时序基础模型在不同领域、采样频率和预测跨度下的表现。</p><div class="destinations"><a href="https://huggingface.co/spaces/Salesforce/GIFT-Eval" target="_blank" rel="noopener noreferrer" aria-label="GIFT-Eval · 榜单">榜单</a><a href="https://github.com/SalesforceAIResearch/gift-eval" target="_blank" rel="noopener noreferrer" aria-label="GIFT-Eval · 基准">基准</a></div></li></ul></section>
 <section id="part-2"><h2><span>02</span>教材与综述</h2>
-<ul><li><h3>Forecasting: Principles and Practice</h3><p>Hyndman 与 Athanasopoulos 的开放教材，涵盖时序分解、指数平滑、ARIMA 和预测区间。</p><div class="destinations"><a href="https://otexts.com/fpp3/" target="_blank" rel="noopener noreferrer" aria-label="Forecasting: Principles and Practice · 英文版">英文版</a><a href="https://otexts.com/fpp3cn/" target="_blank" rel="noopener noreferrer" aria-label="Forecasting: Principles and Practice · 中文版">中文版</a></div></li>
-<li><h3>Time Series Forecasting with Deep Learning<small class="year">2020</small></h3><p>从单步到多步预测，梳理深度模型的结构、概率输出和可解释性。</p><div class="destinations"><a href="https://arxiv.org/abs/2004.13408" target="_blank" rel="noopener noreferrer" aria-label="Time Series Forecasting with Deep Learning · 综述">综述</a></div></li>
-<li><h3>Large Language Models for Time Series<small class="year">2024</small></h3><p>按任务与适配方式梳理语言模型处理时序数据的研究。</p><div class="destinations"><a href="https://arxiv.org/abs/2402.01801" target="_blank" rel="noopener noreferrer" aria-label="Large Language Models for Time Series · 综述">综述</a></div></li></ul></section>
+<ul><li><h3>Forecasting: Principles and Practice</h3><p>Hyndman 与 Athanasopoulos 的开放教材，从时序分解讲到指数平滑、ARIMA 和预测区间。</p><div class="destinations"><a href="https://otexts.com/fpp3/" target="_blank" rel="noopener noreferrer" aria-label="Forecasting: Principles and Practice · 英文版">英文版</a><a href="https://otexts.com/fpp3cn/" target="_blank" rel="noopener noreferrer" aria-label="Forecasting: Principles and Practice · 中文版">中文版</a></div></li>
+<li><h3><a href="https://arxiv.org/abs/2004.13408" target="_blank" rel="noopener noreferrer" aria-label="Time Series Forecasting with Deep Learning · 综述">Time Series Forecasting with Deep Learning</a><small class="year">2020</small></h3><p>从单步到多步预测，梳理深度模型的结构、概率输出和可解释性。</p></li>
+<li><h3><a href="https://arxiv.org/abs/2402.01801" target="_blank" rel="noopener noreferrer" aria-label="Large Language Models for Time Series · 综述">Large Language Models for Time Series</a><small class="year">2024</small></h3><p>按任务与适配方式梳理语言模型处理时序数据的研究。</p></li></ul></section>
 <section id="part-3"><h2><span>03</span>团队开源成果</h2>
-<ul><li><h3>SegRNN<small>ACAT</small><small class="year">2026</small></h3><p>以序列片段作为循环网络的输入单元，减少长序列预测中的递归步数。</p><div class="destinations"><a href="https://ieeexplore.ieee.org/document/11313095" target="_blank" rel="noopener noreferrer" aria-label="SegRNN · 论文">论文</a><a href="https://github.com/lss-1138/SegRNN" target="_blank" rel="noopener noreferrer" aria-label="SegRNN · 代码">代码</a></div></li>
-<li id="ref-ridebench" tabindex="-1"><h3>RideBench<small>ACAT</small><small class="year">2026</small></h3><p>网约车预测基准，覆盖天气、节假日与大型活动影响。合成数据由滴滴开放平台提供。</p><div class="destinations"><a href="https://arxiv.org/abs/2610.11164" target="_blank" rel="noopener noreferrer" aria-label="RideBench · 论文">论文</a><a href="https://outreach.didichuxing.com/opendata/datasets" target="_blank" rel="noopener noreferrer" aria-label="RideBench · 数据集">数据集</a><a href="https://github.com/ACAT-SCUT/ridebench" target="_blank" rel="noopener noreferrer" aria-label="RideBench · 代码">代码</a></div></li>
-<li><h3>TQNet<small>ACAT</small><small class="year">2025</small></h3><p>借助时间查询向量建模多变量序列中的时间规律与变量依赖。</p><div class="destinations"><a href="https://proceedings.mlr.press/v267/lin25e.html" target="_blank" rel="noopener noreferrer" aria-label="TQNet · 论文">论文</a><a href="https://github.com/ACAT-SCUT/TQNet" target="_blank" rel="noopener noreferrer" aria-label="TQNet · 代码">代码</a></div></li>
-<li><h3>SparseTSF<small>ACAT</small><small class="year">2024</small></h3><p>跨周期采样将长序列拆成较短的子序列，以少量参数完成长期预测。</p><div class="destinations"><a href="https://proceedings.mlr.press/v235/lin24n.html" target="_blank" rel="noopener noreferrer" aria-label="SparseTSF · ICML">ICML</a><a href="https://doi.org/10.1109/TPAMI.2025.3602445" target="_blank" rel="noopener noreferrer" aria-label="SparseTSF · TPAMI">TPAMI</a><a href="https://github.com/lss-1138/SparseTSF" target="_blank" rel="noopener noreferrer" aria-label="SparseTSF · 代码">代码</a></div></li>
-<li id="ref-cyclenet" tabindex="-1"><h3>CycleNet<small>ACAT</small><small class="year">2024</small></h3><p>用可学习的周期模板分离重复模式，预测剩余变化后再恢复周期分量。</p><div class="destinations"><a href="https://arxiv.org/abs/2409.18479" target="_blank" rel="noopener noreferrer" aria-label="CycleNet · 论文">论文</a><a href="https://github.com/ACAT-SCUT/CycleNet" target="_blank" rel="noopener noreferrer" aria-label="CycleNet · 代码">代码</a></div></li></ul></section>
+<ul><li><h3>SegRNN<small class="year">2026</small></h3><p>以序列片段作为循环网络的输入单元，减少长序列预测中的递归步数。</p><div class="destinations"><a href="https://ieeexplore.ieee.org/document/11313095" target="_blank" rel="noopener noreferrer" aria-label="SegRNN · 论文">论文</a><a href="https://github.com/lss-1138/SegRNN" target="_blank" rel="noopener noreferrer" aria-label="SegRNN · 代码">代码</a></div></li>
+<li id="ref-ridebench" tabindex="-1"><h3>RideBench<small class="year">2026</small></h3><p>用滴滴开放平台的合成数据评测天气、节假日和大型活动对网约车需求预测的影响。</p><div class="destinations"><a href="https://arxiv.org/abs/2610.11164" target="_blank" rel="noopener noreferrer" aria-label="RideBench · 论文">论文</a><a href="https://outreach.didichuxing.com/opendata/datasets" target="_blank" rel="noopener noreferrer" aria-label="RideBench · 数据集">数据集</a><a href="https://github.com/ACAT-SCUT/ridebench" target="_blank" rel="noopener noreferrer" aria-label="RideBench · 代码">代码</a></div></li>
+<li><h3>TQNet<small class="year">2025</small></h3><p>借助时间查询向量建模多变量序列中的时间规律与变量依赖。</p><div class="destinations"><a href="https://proceedings.mlr.press/v267/lin25e.html" target="_blank" rel="noopener noreferrer" aria-label="TQNet · 论文">论文</a><a href="https://github.com/ACAT-SCUT/TQNet" target="_blank" rel="noopener noreferrer" aria-label="TQNet · 代码">代码</a></div></li>
+<li><h3>SparseTSF<small class="year">2024</small></h3><p>跨周期采样将长序列拆成较短的子序列，以少量参数完成长期预测。</p><div class="destinations"><a href="https://proceedings.mlr.press/v235/lin24n.html" target="_blank" rel="noopener noreferrer" aria-label="SparseTSF · ICML">ICML</a><a href="https://doi.org/10.1109/TPAMI.2025.3602445" target="_blank" rel="noopener noreferrer" aria-label="SparseTSF · TPAMI">TPAMI</a><a href="https://github.com/lss-1138/SparseTSF" target="_blank" rel="noopener noreferrer" aria-label="SparseTSF · 代码">代码</a></div></li>
+<li id="ref-cyclenet" tabindex="-1"><h3>CycleNet<small class="year">2024</small></h3><p>用可学习的周期模板分离重复模式，预测剩余变化后再恢复周期分量。</p><div class="destinations"><a href="https://arxiv.org/abs/2409.18479" target="_blank" rel="noopener noreferrer" aria-label="CycleNet · 论文">论文</a><a href="https://github.com/ACAT-SCUT/CycleNet" target="_blank" rel="noopener noreferrer" aria-label="CycleNet · 代码">代码</a></div></li></ul></section>
 <section id="part-4"><h2><span>04</span>数据集与评测基准</h2>
-<ul><li><h3>ETT</h3><p>变压器油温与负载数据，包含小时级和十五分钟级序列。</p><div class="destinations"><a href="https://github.com/zhouhaoyi/ETDataset" target="_blank" rel="noopener noreferrer" aria-label="ETT · 数据集">数据集</a></div></li>
-<li><h3>Monash Forecasting Repository</h3><p>汇集不同领域、采样频率与序列长度的公开预测数据集。</p><div class="destinations"><a href="https://forecastingdata.org/" target="_blank" rel="noopener noreferrer" aria-label="Monash Forecasting Repository · 数据集">数据集</a></div></li>
-<li><h3>TFB</h3><p>提供统一的模型接口、数据划分与评测流程，覆盖单变量和多变量预测。</p><div class="destinations"><a href="https://github.com/decisionintelligence/TFB" target="_blank" rel="noopener noreferrer" aria-label="TFB · 基准">基准</a></div></li>
-<li><h3>FEV</h3><p>以可复用的预测任务定义统一数据切分、滚动回测和指标计算。</p><div class="destinations"><a href="https://github.com/autogluon/fev" target="_blank" rel="noopener noreferrer" aria-label="FEV · 工具">工具</a></div></li></ul></section>
+<ul><li><h3><a href="https://github.com/zhouhaoyi/ETDataset" target="_blank" rel="noopener noreferrer" aria-label="ETT · 数据集">ETT</a></h3><p>变压器油温与负载记录，采样间隔为 1 小时或 15 分钟。</p></li>
+<li><h3><a href="https://forecastingdata.org/" target="_blank" rel="noopener noreferrer" aria-label="Monash Forecasting Repository · 数据集">Monash Forecasting Repository</a></h3><p>汇集不同领域、采样频率与序列长度的公开预测数据集。</p></li>
+<li><h3><a href="https://github.com/decisionintelligence/TFB" target="_blank" rel="noopener noreferrer" aria-label="TFB · 基准">TFB</a></h3><p>按统一的数据划分与指标比较单变量和多变量预测模型。</p></li>
+<li><h3><a href="https://github.com/autogluon/fev" target="_blank" rel="noopener noreferrer" aria-label="FEV · 工具">FEV</a></h3><p>以可复用的预测任务定义统一数据切分、滚动回测和指标计算。</p></li></ul></section>
 <section id="part-5"><h2><span>05</span>预测框架与工具</h2>
-<ul><li><h3>Time-Series-Library</h3><p>清华大学 THUML 的时序模型库，涵盖长短期预测、分类、插补和异常检测。</p><div class="destinations"><a href="https://github.com/thuml/Time-Series-Library" target="_blank" rel="noopener noreferrer" aria-label="Time-Series-Library · 代码">代码</a></div></li>
-<li><h3>BasicTS</h3><p>将数据处理、模型训练和结果评测分开配置，便于复用时空预测基线。</p><div class="destinations"><a href="https://github.com/GestaltCogTeam/BasicTS" target="_blank" rel="noopener noreferrer" aria-label="BasicTS · 代码">代码</a></div></li>
-<li><h3>GluonTS</h3><p>概率预测工具包，支持生成预测分布和评估预测区间。</p><div class="destinations"><a href="https://github.com/awslabs/gluonts" target="_blank" rel="noopener noreferrer" aria-label="GluonTS · 代码">代码</a></div></li>
-<li><h3>NeuralForecast</h3><p>通过统一接口训练多种神经网络预测模型，支持历史与未来协变量。</p><div class="destinations"><a href="https://github.com/Nixtla/neuralforecast" target="_blank" rel="noopener noreferrer" aria-label="NeuralForecast · 代码">代码</a></div></li>
-<li><h3>Darts</h3><p>为统计模型和神经网络提供一致的预测、回测与异常检测接口。</p><div class="destinations"><a href="https://github.com/unit8co/darts" target="_blank" rel="noopener noreferrer" aria-label="Darts · 代码">代码</a></div></li>
-<li><h3>sktime</h3><p>以兼容 scikit-learn 的接口组合数据变换、预测器与模型选择流程。</p><div class="destinations"><a href="https://www.sktime.net/en/stable/" target="_blank" rel="noopener noreferrer" aria-label="sktime · 文档">文档</a></div></li></ul></section>
+<ul><li><h3><a href="https://github.com/thuml/Time-Series-Library" target="_blank" rel="noopener noreferrer" aria-label="Time-Series-Library · 代码">Time-Series-Library</a></h3><p>清华大学 THUML 的时序模型库，可复现长短期预测、分类、插补和异常检测实验。</p></li>
+<li><h3><a href="https://github.com/GestaltCogTeam/BasicTS" target="_blank" rel="noopener noreferrer" aria-label="BasicTS · 代码">BasicTS</a></h3><p>将数据处理、模型训练和结果评测分开配置，便于复用时空预测基线。</p></li>
+<li><h3><a href="https://github.com/awslabs/gluonts" target="_blank" rel="noopener noreferrer" aria-label="GluonTS · 代码">GluonTS</a></h3><p>估计未来观测值的概率分布，评估预测区间。</p></li>
+<li><h3><a href="https://github.com/Nixtla/neuralforecast" target="_blank" rel="noopener noreferrer" aria-label="NeuralForecast · 代码">NeuralForecast</a></h3><p>通过统一接口训练多种神经网络预测模型，支持历史与未来协变量。</p></li>
+<li><h3><a href="https://github.com/unit8co/darts" target="_blank" rel="noopener noreferrer" aria-label="Darts · 代码">Darts</a></h3><p>用同一套接口对统计模型和神经网络做预测、回测与异常检测。</p></li>
+<li><h3><a href="https://www.sktime.net/en/stable/" target="_blank" rel="noopener noreferrer" aria-label="sktime · 文档">sktime</a></h3><p>以兼容 scikit-learn 的接口组合数据变换、预测器与模型选择流程。</p></li></ul></section>
 </div></div>
 </main>
 <footer><span>© 2026 ACAT @ SCUT</span></footer>

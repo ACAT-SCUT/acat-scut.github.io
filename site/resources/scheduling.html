@@ -23,8 +23,8 @@
 <script defer src="../studies.js?v=4fda673ec1"></script>
 <link rel="stylesheet" href="../atmosphere.css?v=05ce821530">
 <script src="../atmosphere.js?v=9065f8343a"></script>
-<link rel="stylesheet" href="../library.css?v=a91caa7035">
-<script defer src="../library.js?v=997afdfbd0"></script>
+<link rel="stylesheet" href="../library.css?v=4921d0ffb2">
+<script defer src="../library.js?v=378bf80740"></script>
 </head>
 <body class="back-to-top-page library">
 <div id="page-top" tabindex="-1" role="region" aria-label="页首"></div>
@@ -79,8 +79,7 @@
 <a class="enlarge" href="../assets/reading-scheduling.svg?v=6ee1710746" aria-label="放大查看算力优化和算电协同示意图" data-caption="任务示意 · 算电协同调度">
 <img src="../assets/reading-scheduling.svg?v=6ee1710746" width="500" height="210" alt="绿电供应在中午前后较多。固定作业时间不变，训练作业从 14 点至 17 点移到 10 点至 13 点。">
 </a>
-<figcaption><h2>让训练作业赶上绿电充足的时段</h2><p>有些作业必须在指定时间运行，另一些只需在截止时间前完成。调度器根据集群的空闲算力和绿电供应预测，将可提前的训练作业安排在光伏发电高峰。</p>
-<div class="related"><span>相关资料</span><a href="#ref-carbon-aware-scheduler">Carbon Aware Scheduler</a><a href="#ref-sustaincluster">SustainCluster</a></div></figcaption>
+<figcaption><p>根据各时段的绿电供应预测和集群可用算力，安排训练作业的运行时间，在作业按时完成的前提下提高绿电使用比例。</p></figcaption>
 </figure>
 <div class="library-grid">
 <div class="find" hidden><label><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="搜索本方向资料" aria-label="搜索本方向资料"></label><output aria-live="polite"></output></div>
@@ -89,42 +88,42 @@
 <div class="shelf">
 <p class="empty" hidden>未找到相关资料，请更换关键词。</p>
 <section id="part-1"><h2><span>01</span>论文索引</h2>
-<ul><li><h3>ML Systems Papers</h3><p>按系统方向汇集机器学习系统研究，覆盖分布式训练、资源管理和模型服务。</p><div class="destinations"><a href="https://github.com/byungsoo-oh/ml-systems-papers" target="_blank" rel="noopener noreferrer" aria-label="ML Systems Papers · 索引">索引</a></div></li>
-<li><h3>LLM Systems Papers</h3><p>按会议与系统问题查找大模型训练、推理服务和智能体执行优化论文。</p><div class="destinations"><a href="https://github.com/AmberLJC/LLMSys-PaperList" target="_blank" rel="noopener noreferrer" aria-label="LLM Systems Papers · 索引">索引</a></div></li>
-<li><h3>深度学习集群调度</h3><p>按研究问题整理早期深度学习训练与推理调度论文。</p><div class="destinations"><a href="https://github.com/S-Lab-System-Group/Awesome-DL-Scheduling-Papers" target="_blank" rel="noopener noreferrer" aria-label="深度学习集群调度 · 索引">索引</a></div></li></ul></section>
+<ul><li><h3><a href="https://github.com/byungsoo-oh/ml-systems-papers" target="_blank" rel="noopener noreferrer" aria-label="ML Systems Papers · 索引">ML Systems Papers</a></h3><p>按分布式训练、资源管理和模型服务等系统问题查找论文。</p></li>
+<li><h3><a href="https://github.com/AmberLJC/LLMSys-PaperList" target="_blank" rel="noopener noreferrer" aria-label="LLM Systems Papers · 索引">LLM Systems Papers</a></h3><p>按会议与系统问题查找大模型训练、推理服务和智能体执行优化论文。</p></li>
+<li><h3><a href="https://github.com/S-Lab-System-Group/Awesome-DL-Scheduling-Papers" target="_blank" rel="noopener noreferrer" aria-label="深度学习集群调度 · 索引">深度学习集群调度</a></h3><p>按研究问题整理早期深度学习训练与推理调度论文。</p></li></ul></section>
 <section id="part-2"><h2><span>02</span>教材与综述</h2>
-<ul><li><h3>《分布式计算、云计算与大数据》<small>ACAT</small></h3><p>林伟伟、刘波、刘发贵编著，第二版介绍分布式系统、虚拟化与大数据处理。</p><div class="destinations"><a href="https://www.cmpedu.com/books/book/5608230.htm" target="_blank" rel="noopener noreferrer" aria-label="《分布式计算、云计算与大数据》 · 图书">图书</a></div></li>
-<li><h3>《云计算与大数据技术理论及应用》<small>ACAT</small></h3><p>林伟伟、彭绍亮编著，从分布式计算原理延伸至云计算、雾计算与应用案例。</p><div class="destinations"><a href="https://www.tup.com.cn/booksCenter/book_07469301.html" target="_blank" rel="noopener noreferrer" aria-label="《云计算与大数据技术理论及应用》 · 图书">图书</a></div></li>
+<ul><li><h3><a href="https://www.cmpedu.com/books/book/5608230.htm" target="_blank" rel="noopener noreferrer" aria-label="《分布式计算、云计算与大数据》 · 图书">《分布式计算、云计算与大数据》</a><small>ACAT</small></h3><p>林伟伟、刘波、刘发贵编著，第二版介绍分布式系统、虚拟化与大数据处理。</p></li>
+<li><h3><a href="https://www.tup.com.cn/booksCenter/book_07469301.html" target="_blank" rel="noopener noreferrer" aria-label="《云计算与大数据技术理论及应用》 · 图书">《云计算与大数据技术理论及应用》</a><small>ACAT</small></h3><p>林伟伟、彭绍亮编著，从分布式计算原理延伸至云计算、雾计算与应用案例。</p></li>
 <li><h3>云计算公开数据集综述<small>ACAT</small><small class="year">2025</small></h3><p>团队整理云计算数据集的采集场景、属性和获取方式，附论文配套索引。</p><div class="destinations"><a href="https://www.cs.newpaltz.edu/~lik/publications/Guozhi-Liu-ACM-CSUR-2025" target="_blank" rel="noopener noreferrer" aria-label="云计算公开数据集综述 · 论文">论文</a><a href="https://github.com/ACAT-SCUT/Awesome-CloudComputing-Datasets" target="_blank" rel="noopener noreferrer" aria-label="云计算公开数据集综述 · 索引">索引</a></div></li></ul></section>
 <section id="part-3"><h2><span>03</span>团队研究论文</h2>
-<ul><li><h3>Concord<small>ACAT</small><small class="year">2026</small></h3><p>通过估计 GPU 作业之间的干扰，研究非对称作业组合与资源共享。</p><div class="destinations"><a href="https://doi.org/10.1016/j.future.2026.108596" target="_blank" rel="noopener noreferrer" aria-label="Concord · 论文">论文</a></div></li>
-<li><h3>Kairos<small>ACAT</small><small class="year">2025</small></h3><p>研究用户协作机制如何改善深度学习负载调度的确定性。</p><div class="destinations"><a href="https://doi.org/10.1109/TPDS.2025.3624245" target="_blank" rel="noopener noreferrer" aria-label="Kairos · 论文">论文</a></div></li></ul></section>
+<ul><li><h3><a href="https://doi.org/10.1016/j.future.2026.108596" target="_blank" rel="noopener noreferrer" aria-label="Concord · 论文">Concord</a><small class="year">2026</small></h3><p>通过估计 GPU 作业之间的干扰，研究非对称作业组合与资源共享。</p></li>
+<li><h3><a href="https://doi.org/10.1109/TPDS.2025.3624245" target="_blank" rel="noopener noreferrer" aria-label="Kairos · 论文">Kairos</a><small class="year">2025</small></h3><p>研究用户协作机制如何改善深度学习负载调度的确定性。</p></li></ul></section>
 <section id="part-4"><h2><span>04</span>集群负载数据</h2>
-<ul><li><h3>Alibaba GPU Trace 2026</h3><p>约六个月的异构 GPU 集群轨迹，覆盖开发、训练、在线推理和离线推理，可用于研究资源碎片与优先级调度。</p><div class="destinations"><a href="https://www.usenix.org/conference/osdi26/presentation/li-suyi" target="_blank" rel="noopener noreferrer" aria-label="Alibaba GPU Trace 2026 · OSDI">OSDI</a><a href="https://github.com/alibaba/clusterdata/blob/master/cluster-trace-gpu-v2026/README.md" target="_blank" rel="noopener noreferrer" aria-label="Alibaba GPU Trace 2026 · 数据">数据</a></div></li>
-<li><h3>Alibaba xMaaS 2026</h3><p>来自模型即服务平台的六个月匿名推理轨迹，记录线上与离线请求。</p><div class="destinations"><a href="https://github.com/alibaba/clusterdata/blob/master/cluster-trace-v2026-maas/README.md" target="_blank" rel="noopener noreferrer" aria-label="Alibaba xMaaS 2026 · 数据">数据</a></div></li>
-<li><h3>Google Borg 集群轨迹</h3><p>公开生产集群的任务事件、资源请求与使用记录，可分析调度约束和负载波动。</p><div class="destinations"><a href="https://github.com/google/cluster-data" target="_blank" rel="noopener noreferrer" aria-label="Google Borg 集群轨迹 · 数据">数据</a></div></li>
-<li><h3>Alibaba Cluster Trace</h3><p>阿里巴巴生产环境中的多批次集群轨迹，包含混部、GPU 作业与模型服务等负载。</p><div class="destinations"><a href="https://github.com/alibaba/clusterdata" target="_blank" rel="noopener noreferrer" aria-label="Alibaba Cluster Trace · 数据">数据</a></div></li></ul></section>
+<ul><li><h3>Alibaba GPU Trace 2026</h3><p>约六个月的异构 GPU 集群运行记录，可分析训练与在线、离线推理作业之间的资源竞争和碎片问题。</p><div class="destinations"><a href="https://www.usenix.org/conference/osdi26/presentation/li-suyi" target="_blank" rel="noopener noreferrer" aria-label="Alibaba GPU Trace 2026 · OSDI">OSDI</a><a href="https://github.com/alibaba/clusterdata/blob/master/cluster-trace-gpu-v2026/README.md" target="_blank" rel="noopener noreferrer" aria-label="Alibaba GPU Trace 2026 · 数据">数据</a></div></li>
+<li><h3><a href="https://github.com/alibaba/clusterdata/blob/master/cluster-trace-v2026-maas/README.md" target="_blank" rel="noopener noreferrer" aria-label="Alibaba xMaaS 2026 · 数据">Alibaba xMaaS 2026</a></h3><p>来自模型即服务平台的六个月匿名推理轨迹，记录线上与离线请求。</p></li>
+<li><h3><a href="https://github.com/google/cluster-data" target="_blank" rel="noopener noreferrer" aria-label="Google Borg 集群轨迹 · 数据">Google Borg 集群轨迹</a></h3><p>公开生产集群的任务事件、资源请求与使用记录，可分析调度约束和负载波动。</p></li>
+<li><h3><a href="https://github.com/alibaba/clusterdata" target="_blank" rel="noopener noreferrer" aria-label="Alibaba Cluster Trace · 数据">Alibaba Cluster Trace</a></h3><p>阿里巴巴历次公开的生产集群轨迹，包括混部、GPU 作业和模型服务负载。</p></li></ul></section>
 <section id="part-5"><h2><span>05</span>集群管理与调度工具</h2>
-<ul><li><h3>Kubernetes 调度器</h3><p>中文文档介绍 Pod 的调度周期、候选节点过滤与打分机制。</p><div class="destinations"><a href="https://kubernetes.io/zh-cn/docs/concepts/scheduling-eviction/kube-scheduler/" target="_blank" rel="noopener noreferrer" aria-label="Kubernetes 调度器 · 文档">文档</a></div></li>
-<li><h3>Slurm</h3><p>面向高性能计算集群的调度配置指南，解释优先级、资源预留与回填调度。</p><div class="destinations"><a href="https://slurm.schedmd.com/sched_config.html" target="_blank" rel="noopener noreferrer" aria-label="Slurm · 文档">文档</a></div></li>
-<li><h3>Volcano</h3><p>Kubernetes 批处理系统，提供队列管理与多任务成组调度。</p><div class="destinations"><a href="https://github.com/volcano-sh/volcano" target="_blank" rel="noopener noreferrer" aria-label="Volcano · 代码">代码</a></div></li>
-<li><h3>昇腾 MindCluster</h3><p>面向昇腾集群的设备发现、NPU 虚拟化、资源监测与任务调度。</p><div class="destinations"><a href="https://github.com/Ascend/mind-cluster" target="_blank" rel="noopener noreferrer" aria-label="昇腾 MindCluster · 代码">代码</a></div></li>
-<li><h3>KAI Scheduler</h3><p>面向 AI 工作负载的 Kubernetes 调度器，支持 GPU 共享与分层队列。</p><div class="destinations"><a href="https://github.com/kai-scheduler/KAI-Scheduler" target="_blank" rel="noopener noreferrer" aria-label="KAI Scheduler · 代码">代码</a></div></li>
-<li><h3>Blox</h3><p>模块化深度学习调度工具，可组合任务排序、资源放置和抢占策略。</p><div class="destinations"><a href="https://github.com/msr-fiddle/blox" target="_blank" rel="noopener noreferrer" aria-label="Blox · 代码">代码</a></div></li>
-<li><h3>Lucid</h3><p>ASPLOS 2023 训练作业调度器，附集群实验的仿真脚本和复现说明。</p><div class="destinations"><a href="https://github.com/S-Lab-System-Group/Lucid" target="_blank" rel="noopener noreferrer" aria-label="Lucid · 代码">代码</a></div></li>
-<li><h3>Carbon Aware SDK</h3><p>绿色软件基金会提供的工具，按地区与时间查询碳强度，辅助计算任务选址与择时。</p><div class="destinations"><a href="https://github.com/Green-Software-Foundation/carbon-aware-sdk" target="_blank" rel="noopener noreferrer" aria-label="Carbon Aware SDK · 代码">代码</a></div></li>
-<li id="ref-carbon-aware-scheduler" tabindex="-1"><h3>Carbon Aware Scheduler</h3><p>面向 Kubernetes 的调度器，根据电网碳强度安排作业执行时间。</p><div class="destinations"><a href="https://github.com/carbon-aware/scheduler" target="_blank" rel="noopener noreferrer" aria-label="Carbon Aware Scheduler · 代码">代码</a></div></li></ul></section>
+<ul><li><h3><a href="https://kubernetes.io/zh-cn/docs/concepts/scheduling-eviction/kube-scheduler/" target="_blank" rel="noopener noreferrer" aria-label="Kubernetes 调度器 · 文档">Kubernetes 调度器</a></h3><p>按 Pod 调度流程讲解候选节点的过滤、打分与选择。</p></li>
+<li><h3><a href="https://slurm.schedmd.com/sched_config.html" target="_blank" rel="noopener noreferrer" aria-label="Slurm · 文档">Slurm</a></h3><p>面向高性能计算集群的调度配置指南，解释优先级、资源预留与回填调度。</p></li>
+<li><h3><a href="https://github.com/volcano-sh/volcano" target="_blank" rel="noopener noreferrer" aria-label="Volcano · 代码">Volcano</a></h3><p>在 Kubernetes 上管理批处理队列，对多个任务执行成组调度。</p></li>
+<li><h3><a href="https://github.com/Ascend/mind-cluster" target="_blank" rel="noopener noreferrer" aria-label="昇腾 MindCluster · 代码">昇腾 MindCluster</a></h3><p>面向昇腾集群的设备发现、NPU 虚拟化、资源监测与任务调度。</p></li>
+<li><h3><a href="https://github.com/kai-scheduler/KAI-Scheduler" target="_blank" rel="noopener noreferrer" aria-label="KAI Scheduler · 代码">KAI Scheduler</a></h3><p>在 Kubernetes 集群中用分层队列管理 AI 作业和 GPU 共享。</p></li>
+<li><h3><a href="https://github.com/msr-fiddle/blox" target="_blank" rel="noopener noreferrer" aria-label="Blox · 代码">Blox</a></h3><p>模块化深度学习调度工具，可组合任务排序、资源放置和抢占策略。</p></li>
+<li><h3><a href="https://github.com/S-Lab-System-Group/Lucid" target="_blank" rel="noopener noreferrer" aria-label="Lucid · 代码">Lucid</a></h3><p>ASPLOS 2023 训练作业调度器，附集群实验的仿真脚本和复现说明。</p></li>
+<li><h3><a href="https://github.com/Green-Software-Foundation/carbon-aware-sdk" target="_blank" rel="noopener noreferrer" aria-label="Carbon Aware SDK · 代码">Carbon Aware SDK</a></h3><p>按地区和时间查询电力碳强度，比较同一任务在不同地点和时段运行的碳排放。</p></li>
+<li id="ref-carbon-aware-scheduler" tabindex="-1"><h3><a href="https://github.com/carbon-aware/scheduler" target="_blank" rel="noopener noreferrer" aria-label="Carbon Aware Scheduler · 代码">Carbon Aware Scheduler</a></h3><p>面向 Kubernetes 的调度器，根据电网碳强度安排作业执行时间。</p></li></ul></section>
 <section id="part-6"><h2><span>06</span>推理服务框架</h2>
-<ul><li><h3>vLLM</h3><p>以 PagedAttention 管理键值缓存，通过连续批处理提高推理吞吐量。</p><div class="destinations"><a href="https://github.com/vllm-project/vllm" target="_blank" rel="noopener noreferrer" aria-label="vLLM · 代码">代码</a></div></li>
-<li><h3>SGLang</h3><p>支持前缀缓存复用与结构化生成的语言模型和多模态模型推理框架。</p><div class="destinations"><a href="https://github.com/sgl-project/sglang" target="_blank" rel="noopener noreferrer" aria-label="SGLang · 代码">代码</a></div></li>
-<li><h3>llm-d</h3><p>Kubernetes 上的分布式推理系统，涵盖请求路由与预填充、解码分离部署。</p><div class="destinations"><a href="https://github.com/llm-d/llm-d" target="_blank" rel="noopener noreferrer" aria-label="llm-d · 代码">代码</a></div></li>
-<li><h3>NVIDIA Dynamo</h3><p>根据各节点已有的键值缓存选择推理实例，支持在不同 GPU 上分别执行预填充和解码。</p><div class="destinations"><a href="https://github.com/ai-dynamo/dynamo" target="_blank" rel="noopener noreferrer" aria-label="NVIDIA Dynamo · 代码">代码</a></div></li></ul></section>
+<ul><li><h3><a href="https://github.com/vllm-project/vllm" target="_blank" rel="noopener noreferrer" aria-label="vLLM · 代码">vLLM</a></h3><p>以 PagedAttention 管理键值缓存，通过连续批处理提高推理吞吐量。</p></li>
+<li><h3><a href="https://github.com/sgl-project/sglang" target="_blank" rel="noopener noreferrer" aria-label="SGLang · 代码">SGLang</a></h3><p>复用相同输入前缀的计算结果，执行多模态推理和结构化生成。</p></li>
+<li><h3><a href="https://github.com/llm-d/llm-d" target="_blank" rel="noopener noreferrer" aria-label="llm-d · 代码">llm-d</a></h3><p>在 Kubernetes 上调度推理请求，分别部署预填充和解码服务。</p></li>
+<li><h3><a href="https://github.com/ai-dynamo/dynamo" target="_blank" rel="noopener noreferrer" aria-label="NVIDIA Dynamo · 代码">NVIDIA Dynamo</a></h3><p>根据各节点已有的键值缓存选择推理实例，支持在不同 GPU 上分别执行预填充和解码。</p></li></ul></section>
 <section id="part-7"><h2><span>07</span>集群与电网仿真工具</h2>
-<ul><li><h3>CloudSim</h3><p>用数据中心、主机、虚拟机和计算任务等对象模拟资源分配策略。</p><div class="destinations"><a href="https://github.com/Cloudslab/cloudsim" target="_blank" rel="noopener noreferrer" aria-label="CloudSim · 代码">代码</a></div></li>
-<li><h3>Vidur</h3><p>微软大模型推理仿真器，用于评估不同并行策略与部署配置下的延迟和吞吐量。</p><div class="destinations"><a href="https://github.com/microsoft/vidur" target="_blank" rel="noopener noreferrer" aria-label="Vidur · 代码">代码</a></div></li>
-<li><h3>Splitwise-Sim</h3><p>分阶段推理集群模拟器，用于分析预填充和解码阶段的独立资源配置。</p><div class="destinations"><a href="https://github.com/mutinifni/splitwise-sim" target="_blank" rel="noopener noreferrer" aria-label="Splitwise-Sim · 代码">代码</a></div></li>
-<li><h3>OpenG2G<small class="year">2026</small></h3><p>将推理功率轨迹接入配电网仿真器，分析推理批大小对电网电压和服务延迟的影响。</p><div class="destinations"><a href="https://github.com/gpu2grid/openg2g" target="_blank" rel="noopener noreferrer" aria-label="OpenG2G · 代码">代码</a></div></li>
-<li id="ref-sustaincluster" tabindex="-1"><h3>SustainCluster</h3><p>面向多数据中心调度的仿真基准，联合考虑计算需求、制冷、电价与碳排放。</p><div class="destinations"><a href="https://github.com/HewlettPackard/sustain-cluster" target="_blank" rel="noopener noreferrer" aria-label="SustainCluster · 代码">代码</a></div></li></ul></section>
+<ul><li><h3><a href="https://github.com/Cloudslab/cloudsim" target="_blank" rel="noopener noreferrer" aria-label="CloudSim · 代码">CloudSim</a></h3><p>用数据中心、主机、虚拟机和计算任务等对象模拟资源分配策略。</p></li>
+<li><h3><a href="https://github.com/microsoft/vidur" target="_blank" rel="noopener noreferrer" aria-label="Vidur · 代码">Vidur</a></h3><p>微软的大模型推理仿真器，比较不同并行策略与部署配置下的延迟和吞吐量。</p></li>
+<li><h3><a href="https://github.com/mutinifni/splitwise-sim" target="_blank" rel="noopener noreferrer" aria-label="Splitwise-Sim · 代码">Splitwise-Sim</a></h3><p>模拟预填充与解码分开部署时，两个阶段的资源分配对推理性能的影响。</p></li>
+<li><h3><a href="https://github.com/gpu2grid/openg2g" target="_blank" rel="noopener noreferrer" aria-label="OpenG2G · 代码">OpenG2G</a><small class="year">2026</small></h3><p>将推理功率轨迹接入配电网仿真器，分析推理批大小对电网电压和服务延迟的影响。</p></li>
+<li id="ref-sustaincluster" tabindex="-1"><h3><a href="https://github.com/HewlettPackard/sustain-cluster" target="_blank" rel="noopener noreferrer" aria-label="SustainCluster · 代码">SustainCluster</a></h3><p>面向多数据中心调度的仿真基准，联合考虑计算需求、制冷、电价与碳排放。</p></li></ul></section>
 </div></div>
 </main>
 <footer><span>© 2026 ACAT @ SCUT</span></footer>

@@ -11,6 +11,7 @@
 
 ## 论文目录
 
+- 2026-12-20 核对林伟伟教授 Google Scholar 的 343 条记录，按条目 ID 和规范化题名比对，结合 Crossref、OpenAlex 的 DOI、作者、单位与合著者补录 11 项，目录共 297 项。Arbitrator 与 InterfaceRCA 补上 Scholar 入口。TACR 为 SSRN 预印本，若正式发表须合并版本。Deep Feature Learning for Liver Tumor Diagnosis 的作者归属待确认，暂未收录。历史统计 matched_curated 和 crossref_enriched 沿用首次整理时的数值。
 - [林伟伟教授的 Google Scholar 档案](https://scholar.google.com/citations?user=IWsha94AAAAJ&hl=en)于 2026-11-29 逐页取得 342 条公开记录。该次整理收录 284 条。处理时合并已识别的译名重复及部分预印本，留出专著、更正和归属存疑条目，并补入可核实的漏收成果。
 - [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/)可按 ORCID `0000-0001-6876-1795` 校对书目。匹配题名时同时检查作者和出处。已核实卷期的记录优先采用正式年份，已在线公开但编入未来卷期的记录标注卷期年份。
 - 下次核对同名条目时，优先看原文署名与机构。2017 年保险大数据随机森林的同题记录分别来自期刊及会议目录，会议记录待核对 DOI 和版本关系。历史条目可能保留 Scholar 作者缩写或缺少年份。

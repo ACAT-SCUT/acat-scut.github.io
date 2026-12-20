@@ -4,7 +4,7 @@
     "items": [
       [
         "ML Systems Papers",
-        "按系统方向汇集机器学习系统研究，覆盖分布式训练、资源管理和模型服务。",
+        "按分布式训练、资源管理和模型服务等系统问题查找论文。",
         {
           "索引": "https://github.com/byungsoo-oh/ml-systems-papers"
         }
@@ -84,7 +84,7 @@
     "items": [
       [
         "Alibaba GPU Trace 2026",
-        "约六个月的异构 GPU 集群轨迹，覆盖开发、训练、在线推理和离线推理，可用于研究资源碎片与优先级调度。",
+        "约六个月的异构 GPU 集群运行记录，可分析训练与在线、离线推理作业之间的资源竞争和碎片问题。",
         {
           "OSDI": "https://www.usenix.org/conference/osdi26/presentation/li-suyi",
           "数据": "https://github.com/alibaba/clusterdata/blob/master/cluster-trace-gpu-v2026/README.md"
@@ -106,7 +106,7 @@
       ],
       [
         "Alibaba Cluster Trace",
-        "阿里巴巴生产环境中的多批次集群轨迹，包含混部、GPU 作业与模型服务等负载。",
+        "阿里巴巴历次公开的生产集群轨迹，包括混部、GPU 作业和模型服务负载。",
         {
           "数据": "https://github.com/alibaba/clusterdata"
         }
@@ -118,7 +118,7 @@
     "items": [
       [
         "Kubernetes 调度器",
-        "中文文档介绍 Pod 的调度周期、候选节点过滤与打分机制。",
+        "按 Pod 调度流程讲解候选节点的过滤、打分与选择。",
         {
           "文档": "https://kubernetes.io/zh-cn/docs/concepts/scheduling-eviction/kube-scheduler/"
         }
@@ -132,7 +132,7 @@
       ],
       [
         "Volcano",
-        "Kubernetes 批处理系统，提供队列管理与多任务成组调度。",
+        "在 Kubernetes 上管理批处理队列，对多个任务执行成组调度。",
         {
           "代码": "https://github.com/volcano-sh/volcano"
         }
@@ -146,7 +146,7 @@
       ],
       [
         "KAI Scheduler",
-        "面向 AI 工作负载的 Kubernetes 调度器，支持 GPU 共享与分层队列。",
+        "在 Kubernetes 集群中用分层队列管理 AI 作业和 GPU 共享。",
         {
           "代码": "https://github.com/kai-scheduler/KAI-Scheduler"
         }
@@ -167,7 +167,7 @@
       ],
       [
         "Carbon Aware SDK",
-        "绿色软件基金会提供的工具，按地区与时间查询碳强度，辅助计算任务选址与择时。",
+        "按地区和时间查询电力碳强度，比较同一任务在不同地点和时段运行的碳排放。",
         {
           "代码": "https://github.com/Green-Software-Foundation/carbon-aware-sdk"
         }
@@ -193,14 +193,14 @@
       ],
       [
         "SGLang",
-        "支持前缀缓存复用与结构化生成的语言模型和多模态模型推理框架。",
+        "复用相同输入前缀的计算结果，执行多模态推理和结构化生成。",
         {
           "代码": "https://github.com/sgl-project/sglang"
         }
       ],
       [
         "llm-d",
-        "Kubernetes 上的分布式推理系统，涵盖请求路由与预填充、解码分离部署。",
+        "在 Kubernetes 上调度推理请求，分别部署预填充和解码服务。",
         {
           "代码": "https://github.com/llm-d/llm-d"
         }
@@ -226,14 +226,14 @@
       ],
       [
         "Vidur",
-        "微软大模型推理仿真器，用于评估不同并行策略与部署配置下的延迟和吞吐量。",
+        "微软的大模型推理仿真器，比较不同并行策略与部署配置下的延迟和吞吐量。",
         {
           "代码": "https://github.com/microsoft/vidur"
         }
       ],
       [
         "Splitwise-Sim",
-        "分阶段推理集群模拟器，用于分析预填充和解码阶段的独立资源配置。",
+        "模拟预填充与解码分开部署时，两个阶段的资源分配对推理性能的影响。",
         {
           "代码": "https://github.com/mutinifni/splitwise-sim"
         }
