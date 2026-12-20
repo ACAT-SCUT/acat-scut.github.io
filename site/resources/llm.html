@@ -20,11 +20,11 @@
 <link rel="stylesheet" href="../edition.css?v=91791356c7">
 <script defer src="../edition.js?v=e64b79a6fc"></script>
 <link rel="stylesheet" href="../studies.css?v=5b1e05f260">
-<script defer src="../studies.js?v=7f1b1d0873"></script>
+<script defer src="../studies.js?v=4fda673ec1"></script>
 <link rel="stylesheet" href="../atmosphere.css?v=05ce821530">
 <script src="../atmosphere.js?v=9065f8343a"></script>
-<link rel="stylesheet" href="../library.css?v=7340a9998c">
-<script defer src="../library.js?v=5847152811"></script>
+<link rel="stylesheet" href="../library.css?v=70b66ff37d">
+<script defer src="../library.js?v=99a078de66"></script>
 </head>
 <body class="back-to-top-page library">
 <div id="page-top" tabindex="-1" role="region" aria-label="页首"></div>
@@ -75,16 +75,18 @@
 </header>
 <nav class="subjects" aria-label="切换研究方向"><a href="power.html" aria-label="绿色计算"><span>绿色计算</span><span>节能</span></a><a href="scheduling.html" aria-label="算力与算电"><span>算力与算电</span><span>调度</span></a><a href="llm.html" aria-label="大模型与智能体" aria-current="page"><span>大模型与智能体</span><span>大模型</span></a><a href="ts.html" aria-label="时序预测"><span>时序预测</span><span>时序</span></a><a href="fl.html" aria-label="边缘与联邦"><span>边缘与联邦</span><span>边缘与联邦</span></a></nav>
 <figure class="task-example">
-<a class="enlarge" href="../assets/reading-llm.svg?v=7649331b35" aria-label="放大查看大模型与智能体技术示意图" data-caption="大模型与智能体技术 · 任务示意图">
-<img src="../assets/reading-llm.svg?v=7649331b35" width="500" height="210" alt="虚构的图书馆问答示例。模型识别问题，调用检索工具查询本周公告，再根据公告回答周日闭馆时间。">
+<div class="task-label"><strong>任务示意</strong><span>智能体规划与工具调用</span></div>
+<a class="enlarge" href="../assets/reading-llm.svg?v=6e5262c766" aria-label="放大查看大模型与智能体技术示意图" data-caption="任务示意 · 智能体规划与工具调用">
+<img src="../assets/reading-llm.svg?v=6e5262c766" width="500" height="210" alt="六处候选点中，A 和 B 是一组选址方案。智能体核算限定时间内可步行到达的人口占比，覆盖不足时重新选址。">
 </a>
-<figcaption><h2>大模型怎样查到最新的开放时间？</h2><p>大语言模型能理解问题、生成回答，但训练时学到的知识可能已经过时。智能体可以调用检索工具，查找最新公告，再把查询结果交给模型。</p></figcaption>
+<figcaption><h2>社区新增两台 AED，放在哪里？</h2><p>多模态大模型从街景中识别出入口。智能体结合路网和人口分布，调用优化求解器，从六处候选点中选出两处。随后，智能体用路径规划工具估算有多少居民能在限定时间内取到自动体外除颤器（AED）。若覆盖率未达标，就调整点位并重新评估。</p>
+<div class="related"><span>相关资料</span><a href="#ref-hello-agents">Hello-Agents</a><a href="#ref-langgraph">LangGraph</a></div></figcaption>
 </figure>
 <div class="library-grid">
+<div class="find" hidden><label><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="搜索本方向资料" aria-label="搜索本方向资料"></label><output aria-live="polite"></output></div>
 <nav class="contents" aria-label="资料分类"><strong>本页目录</strong><a href="#part-1">基础教材与课程</a><a href="#part-2">语言模型架构与训练</a><a href="#part-3">高效微调与偏好对齐</a><a href="#part-4">智能体与工具调用</a><a href="#part-5">数据治理与多模态应用</a><a href="#part-6">推理服务与能效</a><a href="#part-7">能力与安全评测</a><a href="#part-8">团队开源成果</a>
 <a class="papers" href="../publications.html?topic=llm">本方向论文 →</a></nav>
 <div class="shelf">
-<div class="find" hidden><label><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="搜索本方向资料" aria-label="搜索本方向资料"></label><output aria-live="polite"></output></div>
 <p class="empty" hidden>未找到相关资料，请更换关键词。</p>
 <section id="part-1"><h2><span>01</span>基础教材与课程</h2>
 <ul><li><h3>云计算与 AI 应用技术<small>ACAT</small></h3><p>林伟伟著，涵盖云计算、大数据平台、神经网络与云服务器能耗建模等案例。</p><div class="destinations"><a href="https://www.tup.tsinghua.edu.cn/booksCenter/book_08494101.html" target="_blank" rel="noopener noreferrer" aria-label="云计算与 AI 应用技术 · 出版社">出版社</a></div></li>
@@ -107,10 +109,10 @@
 <li><h3>TRL</h3><p>提供监督微调、直接偏好优化与强化学习等训练方法。</p><div class="destinations"><a href="https://huggingface.co/docs/trl/" target="_blank" rel="noopener noreferrer" aria-label="TRL · 文档">文档</a><a href="https://github.com/huggingface/trl" target="_blank" rel="noopener noreferrer" aria-label="TRL · 代码">代码</a></div></li>
 <li><h3>LLaMA-Factory</h3><p>用统一配置管理多种语言与多模态模型的微调、量化和导出。</p><div class="destinations"><a href="https://github.com/hiyouga/LlamaFactory" target="_blank" rel="noopener noreferrer" aria-label="LLaMA-Factory · 代码">代码</a></div></li></ul></section>
 <section id="part-4"><h2><span>04</span>智能体与工具调用</h2>
-<ul><li><h3>Hello-Agents</h3><p>Datawhale 中文开源教材，介绍智能体架构、记忆、工具调用与多智能体协作。</p><div class="destinations"><a href="https://github.com/datawhalechina/hello-agents" target="_blank" rel="noopener noreferrer" aria-label="Hello-Agents · 教材">教材</a></div></li>
+<ul><li id="ref-hello-agents" tabindex="-1"><h3>Hello-Agents</h3><p>Datawhale 中文开源教材，介绍智能体架构、记忆、工具调用与多智能体协作。</p><div class="destinations"><a href="https://github.com/datawhalechina/hello-agents" target="_blank" rel="noopener noreferrer" aria-label="Hello-Agents · 教材">教材</a></div></li>
 <li><h3>Agents Course</h3><p>Hugging Face 的智能体课程，以工具、动作和观测解释智能体的执行过程。</p><div class="destinations"><a href="https://huggingface.co/learn/agents-course/en/unit1/introduction" target="_blank" rel="noopener noreferrer" aria-label="Agents Course · 课程">课程</a></div></li>
 <li><h3>smolagents</h3><p>支持用代码或结构化工具调用表达智能体动作的轻量框架。</p><div class="destinations"><a href="https://github.com/huggingface/smolagents" target="_blank" rel="noopener noreferrer" aria-label="smolagents · 代码">代码</a></div></li>
-<li><h3>LangGraph</h3><p>用状态图组织多步任务，支持中断、人工审核与恢复执行。</p><div class="destinations"><a href="https://github.com/langchain-ai/langgraph" target="_blank" rel="noopener noreferrer" aria-label="LangGraph · 代码">代码</a></div></li>
+<li id="ref-langgraph" tabindex="-1"><h3>LangGraph</h3><p>用状态图组织多步任务，支持中断、人工审核与恢复执行。</p><div class="destinations"><a href="https://github.com/langchain-ai/langgraph" target="_blank" rel="noopener noreferrer" aria-label="LangGraph · 代码">代码</a></div></li>
 <li><h3>Model Context Protocol</h3><p>定义模型应用与外部工具、数据资源和提示模板交互的协议。</p><div class="destinations"><a href="https://modelcontextprotocol.io/docs/getting-started/intro" target="_blank" rel="noopener noreferrer" aria-label="Model Context Protocol · 规范">规范</a></div></li></ul></section>
 <section id="part-5"><h2><span>05</span>数据治理与多模态应用</h2>
 <ul><li><h3>DataFlow</h3><p>用可组合的数据处理算子构建清洗、过滤、合成和质量评估流程。</p><div class="destinations"><a href="https://github.com/OpenDCAI/DataFlow" target="_blank" rel="noopener noreferrer" aria-label="DataFlow · 代码">代码</a></div></li>

@@ -63,4 +63,4 @@ python3 -m http.server 8765 --directory site
 
 ### 方向任务示意图
 
-五页图文说明由 `content/task-examples.json` 提供。在 `scripts/task_figures.py` 更新相应示例，运行 `python3 scripts/task_figures.py` 后再生成网站。图中数字均为教学示例。核对图、正文、图像替代文本的时间与单位，并在手机和桌面测试放大。
+五页图文说明由 `content/task-examples.json` 提供。在 `scripts/task_figures.py` 更新相应示例，运行 `python3 scripts/task_figures.py` 后再生成网站。图中数字均为教学示例。核对图、正文、图像替代文本的时间与单位，并在手机和桌面测试放大。 每个示例的 `related` 列出对应方向的资料名称，须与条目名称完全一致。更名时同步更新，避免页内链接失效。

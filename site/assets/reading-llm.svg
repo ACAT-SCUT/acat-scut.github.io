@@ -1,30 +1,80 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 500 210">
-<title>智能体调用工具检索公告，再由大模型根据查询结果回答问题</title>
+<title>智能体结合街景与路网提出候选方案，评估步行覆盖率，未达标时调整选址。</title>
 <rect width="500" height="210" fill="#f6f9fc"/>
 <g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" stroke-linecap="round" stroke-linejoin="round">
-<rect x="18" y="16" width="464" height="35" rx="4" fill="#e5effa" stroke="none"/>
-<text x="250" y="39" fill="#163958" font-size="16" font-weight="650" text-anchor="middle">提问　图书馆周日几点闭馆？</text>
-<rect x="24" y="77" width="126" height="57" rx="6" fill="#e5effa" stroke="none"/>
-<text x="87" y="99" fill="#296ba9" font-size="16" font-weight="650" text-anchor="middle">大语言模型</text>
-<text x="87" y="121" fill="#536d81" font-size="14" font-weight="550" text-anchor="middle">理解问题</text>
-<rect x="187" y="77" width="126" height="57" rx="6" fill="#d8f1ee" stroke="none"/>
-<text x="250" y="99" fill="#00847f" font-size="16" font-weight="650" text-anchor="middle">检索工具</text>
-<text x="250" y="121" fill="#536d81" font-size="14" font-weight="550" text-anchor="middle">查询开放公告</text>
-<rect x="350" y="77" width="126" height="57" rx="6" fill="#e5effa" stroke="none"/>
-<text x="413" y="99" fill="#296ba9" font-size="16" font-weight="650" text-anchor="middle">大语言模型</text>
-<text x="413" y="121" fill="#536d81" font-size="14" font-weight="550" text-anchor="middle">依据公告作答</text>
-<path d="M87 53L87 73" stroke="#296ba9" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
-<path d="M87 73l-3.3 -6.2" stroke="#296ba9" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
-<path d="M87 73l3.3 -6.2" stroke="#296ba9" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
-<path d="M154 105L183 105" stroke="#00847f" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
-<path d="M183 105l-6.2 3.3" stroke="#00847f" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
-<path d="M183 105l-6.2 -3.3" stroke="#00847f" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
-<path d="M317 105L346 105" stroke="#00847f" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
-<path d="M346 105l-6.2 3.3" stroke="#00847f" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
-<path d="M346 105l-6.2 -3.3" stroke="#00847f" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
-<path d="M413 138L413 158" stroke="#296ba9" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
-<path d="M413 158l-3.3 -6.2" stroke="#296ba9" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
-<path d="M413 158l3.3 -6.2" stroke="#296ba9" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
-<rect x="18" y="162" width="464" height="34" rx="4" fill="#d8f1ee" stroke="none"/>
-<text x="250" y="184" fill="#00847f" font-size="15" font-weight="650" text-anchor="middle">回答　根据本周开放公告，周日 21:00 闭馆。</text>
+<text x="99" y="23" fill="#163958" font-size="15" font-weight="650" text-anchor="middle">从六处候选点选两处</text>
+<rect x="12" y="35" width="174" height="159" rx="7" fill="#e5ecf1" stroke="none"/>
+<rect x="18" y="41" width="44" height="34" rx="3" fill="#cfdee8" stroke="none"/>
+<rect x="18" y="86" width="44" height="29" rx="3" fill="#cfdee8" stroke="none"/>
+<rect x="18" y="128" width="44" height="60" rx="3" fill="#cfdee8" stroke="none"/>
+<rect x="74" y="41" width="58" height="30" rx="3" fill="#cfdee8" stroke="none"/>
+<rect x="74" y="84" width="58" height="31" rx="3" fill="#cfdee8" stroke="none"/>
+<rect x="74" y="128" width="58" height="26" rx="3" fill="#cfdee8" stroke="none"/>
+<rect x="74" y="166" width="58" height="22" rx="3" fill="#cfdee8" stroke="none"/>
+<rect x="144" y="41" width="36" height="30" rx="3" fill="#cfdee8" stroke="none"/>
+<rect x="144" y="84" width="36" height="31" rx="3" fill="#cfdee8" stroke="none"/>
+<rect x="144" y="128" width="36" height="60" rx="3" fill="#cfdee8" stroke="none"/>
+<path d="M68 38V191" stroke="white" stroke-width="8" stroke-dasharray="none" fill="none"/>
+<path d="M138 38V191" stroke="white" stroke-width="8" stroke-dasharray="none" fill="none"/>
+<path d="M16 78H182" stroke="white" stroke-width="8" stroke-dasharray="none" fill="none"/>
+<path d="M16 121H182" stroke="white" stroke-width="8" stroke-dasharray="none" fill="none"/>
+<path d="M68 160H138" stroke="white" stroke-width="8" stroke-dasharray="none" fill="none"/>
+<rect x="24" y="46" width="13" height="13" rx="2" fill="#afc8da" stroke="none"/>
+<rect x="44" y="46" width="13" height="13" rx="2" fill="#afc8da" stroke="none"/>
+<rect x="82" y="47" width="13" height="13" rx="2" fill="#afc8da" stroke="none"/>
+<rect x="105" y="47" width="13" height="13" rx="2" fill="#afc8da" stroke="none"/>
+<rect x="83" y="90" width="13" height="13" rx="2" fill="#afc8da" stroke="none"/>
+<rect x="106" y="90" width="13" height="13" rx="2" fill="#afc8da" stroke="none"/>
+<rect x="150" y="90" width="13" height="13" rx="2" fill="#afc8da" stroke="none"/>
+<rect x="25" y="94" width="13" height="13" rx="2" fill="#afc8da" stroke="none"/>
+<rect x="82" y="133" width="13" height="13" rx="2" fill="#afc8da" stroke="none"/>
+<rect x="106" y="133" width="13" height="13" rx="2" fill="#afc8da" stroke="none"/>
+<rect x="82" y="170" width="13" height="13" rx="2" fill="#afc8da" stroke="none"/>
+<rect x="105" y="170" width="13" height="13" rx="2" fill="#afc8da" stroke="none"/>
+<rect x="150" y="134" width="13" height="13" rx="2" fill="#afc8da" stroke="none"/>
+<rect x="150" y="163" width="13" height="13" rx="2" fill="#afc8da" stroke="none"/>
+<rect x="18" y="128" width="44" height="60" rx="4" fill="#b6e3d6" stroke="none"/>
+<path d="M68 78H138V160" stroke="#00847f" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<path d="M138 121H68V160" stroke="#00847f" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<path d="M68 121V78" stroke="#00847f" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="68" cy="78" r="7" fill="#00847f"/>
+<circle cx="68" cy="78" r="5" fill="white"/>
+<circle cx="138" cy="160" r="7" fill="#00847f"/>
+<circle cx="138" cy="160" r="5" fill="white"/>
+<circle cx="138" cy="121" r="7" fill="#00847f"/>
+<circle cx="138" cy="121" r="5" fill="white"/>
+<circle cx="68" cy="160" r="7" fill="#00847f"/>
+<circle cx="68" cy="160" r="5" fill="white"/>
+<circle cx="68" cy="121" r="13" fill="white"/>
+<circle cx="68" cy="121" r="11" fill="#296ba9"/>
+<text x="68" y="126" fill="white" font-size="14" font-weight="700" text-anchor="middle">A</text>
+<circle cx="138" cy="78" r="13" fill="white"/>
+<circle cx="138" cy="78" r="11" fill="#296ba9"/>
+<text x="138" y="83" fill="white" font-size="14" font-weight="700" text-anchor="middle">B</text>
+<text x="311" y="23" fill="#163958" font-size="15" font-weight="650" text-anchor="middle">智能体规划与评估</text>
+<rect x="207" y="35" width="208" height="36" rx="5" fill="#e5effa" stroke="none"/>
+<text x="237" y="58" fill="#296ba9" font-size="15" font-weight="650" text-anchor="middle">感知</text>
+<path d="M265 43v20" stroke="#c4d6e4" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="339" y="58" fill="#163958" font-size="14" font-weight="550" text-anchor="middle">识别街景出入口</text>
+<rect x="207" y="87" width="208" height="36" rx="5" fill="#e5effa" stroke="none"/>
+<text x="237" y="110" fill="#296ba9" font-size="15" font-weight="650" text-anchor="middle">选址</text>
+<path d="M265 95v20" stroke="#c4d6e4" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="339" y="110" fill="#163958" font-size="14" font-weight="550" text-anchor="middle">调用优化求解器</text>
+<rect x="207" y="139" width="208" height="36" rx="5" fill="#d8f1ee" stroke="none"/>
+<text x="237" y="162" fill="#00847f" font-size="15" font-weight="650" text-anchor="middle">评估</text>
+<path d="M265 147v20" stroke="#c4d6e4" stroke-width="1" stroke-dasharray="none" fill="none"/>
+<text x="339" y="162" fill="#163958" font-size="14" font-weight="550" text-anchor="middle">核算可达人口占比</text>
+<path d="M311 72L311 85" stroke="#296ba9" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M311 85l-3.3 -6.2" stroke="#296ba9" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M311 85l3.3 -6.2" stroke="#296ba9" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M311 124L311 137" stroke="#296ba9" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M311 137l-3.3 -6.2" stroke="#296ba9" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M311 137l3.3 -6.2" stroke="#296ba9" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M416 157H488V105H438" stroke="#bc5426" stroke-width="1.7" stroke-dasharray="none" fill="none"/>
+<path d="M438 105L418 105" stroke="#bc5426" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M418 105l6.2 -3.3" stroke="#bc5426" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<path d="M418 105l6.2 3.3" stroke="#bc5426" stroke-width="1.8" stroke-dasharray="none" fill="none"/>
+<text x="451" y="126" fill="#bc5426" font-size="13" font-weight="600" text-anchor="middle">覆盖不足</text>
+<text x="451" y="143" fill="#bc5426" font-size="13" font-weight="600" text-anchor="middle">重新选址</text>
+<text x="311" y="198" fill="#00847f" font-size="14" font-weight="650" text-anchor="middle">达标后输出推荐点位</text>
 </g></svg>

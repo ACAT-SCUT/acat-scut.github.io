@@ -2,7 +2,7 @@
 <title>计算设备和制冷系统共同节电，示例总用电量从 120 降至 100 千瓦时</title>
 <rect width="500" height="210" fill="#f6f9fc"/>
 <g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif" stroke-linecap="round" stroke-linejoin="round">
-<text x="250" y="26" fill="#163958" font-size="16" font-weight="650" text-anchor="middle">完成同一批计算任务的用电量</text>
+<text x="250" y="26" fill="#163958" font-size="16" font-weight="650" text-anchor="middle">同一批任务的用电量对比（示例）</text>
 <text x="77" y="71" fill="#163958" font-size="15" font-weight="600" text-anchor="end">原方案</text>
 <rect x="90" y="48" width="200.0" height="34" rx="2" fill="#296ba9" stroke="none"/>
 <text x="190.0" y="71" fill="white" font-size="15" font-weight="650" text-anchor="middle">80</text>

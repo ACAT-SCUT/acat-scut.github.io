@@ -15,6 +15,7 @@
   for (const link of document.querySelectorAll('.enlarge')) {
     link.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      if (link.closest('.task-example') && matchMedia('(max-width: 760px)').matches) return;
       event.preventDefault();
       const caption = link.parentElement.querySelector('figcaption');
       dialog.querySelector('strong').textContent = link.dataset.caption || (caption.querySelector('a').textContent + ' · 方法示意图');

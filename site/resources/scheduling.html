@@ -20,11 +20,11 @@
 <link rel="stylesheet" href="../edition.css?v=91791356c7">
 <script defer src="../edition.js?v=e64b79a6fc"></script>
 <link rel="stylesheet" href="../studies.css?v=5b1e05f260">
-<script defer src="../studies.js?v=7f1b1d0873"></script>
+<script defer src="../studies.js?v=4fda673ec1"></script>
 <link rel="stylesheet" href="../atmosphere.css?v=05ce821530">
 <script src="../atmosphere.js?v=9065f8343a"></script>
-<link rel="stylesheet" href="../library.css?v=7340a9998c">
-<script defer src="../library.js?v=5847152811"></script>
+<link rel="stylesheet" href="../library.css?v=70b66ff37d">
+<script defer src="../library.js?v=99a078de66"></script>
 </head>
 <body class="back-to-top-page library">
 <div id="page-top" tabindex="-1" role="region" aria-label="页首"></div>
@@ -75,16 +75,18 @@
 </header>
 <nav class="subjects" aria-label="切换研究方向"><a href="power.html" aria-label="绿色计算"><span>绿色计算</span><span>节能</span></a><a href="scheduling.html" aria-label="算力与算电" aria-current="page"><span>算力与算电</span><span>调度</span></a><a href="llm.html" aria-label="大模型与智能体"><span>大模型与智能体</span><span>大模型</span></a><a href="ts.html" aria-label="时序预测"><span>时序预测</span><span>时序</span></a><a href="fl.html" aria-label="边缘与联邦"><span>边缘与联邦</span><span>边缘与联邦</span></a></nav>
 <figure class="task-example">
-<a class="enlarge" href="../assets/reading-scheduling.svg?v=5ede54ed15" aria-label="放大查看算力优化和算电协同示意图" data-caption="算力优化和算电协同 · 任务示意图">
-<img src="../assets/reading-scheduling.svg?v=5ede54ed15" width="500" height="210" alt="绿电供应在中午前后较多。将原定 14 点至 17 点的训练改到 10 点至 13 点，在线推理排期不变。">
+<div class="task-label"><strong>任务示意</strong><span>算电协同调度</span></div>
+<a class="enlarge" href="../assets/reading-scheduling.svg?v=6ee1710746" aria-label="放大查看算力优化和算电协同示意图" data-caption="任务示意 · 算电协同调度">
+<img src="../assets/reading-scheduling.svg?v=6ee1710746" width="500" height="210" alt="绿电供应在中午前后较多。固定作业时间不变，训练作业从 14 点至 17 点移到 10 点至 13 点。">
 </a>
-<figcaption><h2>哪些计算任务可以换个时间运行？</h2><p>集群调度要决定每个任务在哪台机器上、何时运行。在线推理需要及时响应，允许调整排期的训练作业则可以利用风电、光伏出力较高的时段。</p></figcaption>
+<figcaption><h2>让训练作业赶上绿电充足的时段</h2><p>有些作业必须在指定时间运行，另一些只需在截止时间前完成。调度器根据集群的空闲算力和绿电供应预测，将可提前的训练作业安排在光伏发电高峰。</p>
+<div class="related"><span>相关资料</span><a href="#ref-carbon-aware-scheduler">Carbon Aware Scheduler</a><a href="#ref-sustaincluster">SustainCluster</a></div></figcaption>
 </figure>
 <div class="library-grid">
+<div class="find" hidden><label><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="搜索本方向资料" aria-label="搜索本方向资料"></label><output aria-live="polite"></output></div>
 <nav class="contents" aria-label="资料分类"><strong>本页目录</strong><a href="#part-1">云计算与集群管理</a><a href="#part-2">异构算力与训练调度</a><a href="#part-3">大模型推理系统</a><a href="#part-4">算电协同与低碳调度</a><a href="#part-5">集群负载数据</a><a href="#part-6">论文索引</a><a href="#part-7">团队研究论文</a>
 <a class="papers" href="../publications.html?topic=scheduling">本方向论文 →</a></nav>
 <div class="shelf">
-<div class="find" hidden><label><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="搜索本方向资料" aria-label="搜索本方向资料"></label><output aria-live="polite"></output></div>
 <p class="empty" hidden>未找到相关资料，请更换关键词。</p>
 <section id="part-1"><h2><span>01</span>云计算与集群管理</h2>
 <ul><li><h3>《分布式计算、云计算与大数据》<small>ACAT</small></h3><p>林伟伟、刘波、刘发贵编著，第二版介绍分布式系统、虚拟化与大数据处理。</p><div class="destinations"><a href="https://www.cmpedu.com/books/book/5608230.htm" target="_blank" rel="noopener noreferrer" aria-label="《分布式计算、云计算与大数据》 · 图书">图书</a></div></li>
@@ -107,8 +109,8 @@
 <section id="part-4"><h2><span>04</span>算电协同与低碳调度</h2>
 <ul><li><h3>Google 数据中心需求响应</h3><p>介绍如何在电网高峰期间削减数据中心负载，并推迟执行可延后任务。</p><div class="destinations"><a href="https://cloud.google.com/blog/products/infrastructure/using-demand-response-to-reduce-data-center-power-consumption" target="_blank" rel="noopener noreferrer" aria-label="Google 数据中心需求响应 · 案例">案例</a></div></li>
 <li><h3>Carbon Aware SDK</h3><p>绿色软件基金会提供的工具，按地区与时间查询碳强度，辅助计算任务选址与择时。</p><div class="destinations"><a href="https://github.com/Green-Software-Foundation/carbon-aware-sdk" target="_blank" rel="noopener noreferrer" aria-label="Carbon Aware SDK · 代码">代码</a></div></li>
-<li><h3>Carbon Aware Scheduler</h3><p>面向 Kubernetes 的调度器，根据电网碳强度安排作业执行时间。</p><div class="destinations"><a href="https://github.com/carbon-aware/scheduler" target="_blank" rel="noopener noreferrer" aria-label="Carbon Aware Scheduler · 代码">代码</a></div></li>
-<li><h3>SustainCluster</h3><p>面向多数据中心调度的仿真基准，联合考虑计算需求、制冷、电价与碳排放。</p><div class="destinations"><a href="https://github.com/HewlettPackard/sustain-cluster" target="_blank" rel="noopener noreferrer" aria-label="SustainCluster · 代码">代码</a></div></li></ul></section>
+<li id="ref-carbon-aware-scheduler" tabindex="-1"><h3>Carbon Aware Scheduler</h3><p>面向 Kubernetes 的调度器，根据电网碳强度安排作业执行时间。</p><div class="destinations"><a href="https://github.com/carbon-aware/scheduler" target="_blank" rel="noopener noreferrer" aria-label="Carbon Aware Scheduler · 代码">代码</a></div></li>
+<li id="ref-sustaincluster" tabindex="-1"><h3>SustainCluster</h3><p>面向多数据中心调度的仿真基准，联合考虑计算需求、制冷、电价与碳排放。</p><div class="destinations"><a href="https://github.com/HewlettPackard/sustain-cluster" target="_blank" rel="noopener noreferrer" aria-label="SustainCluster · 代码">代码</a></div></li></ul></section>
 <section id="part-5"><h2><span>05</span>集群负载数据</h2>
 <ul><li><h3>云计算公开数据集综述<small>ACAT</small></h3><p>团队整理云计算数据集的采集场景、属性和获取方式，附论文配套索引。</p><div class="destinations"><a href="https://www.cs.newpaltz.edu/~lik/publications/Guozhi-Liu-ACM-CSUR-2025" target="_blank" rel="noopener noreferrer" aria-label="云计算公开数据集综述 · 论文">论文</a><a href="https://github.com/ACAT-SCUT/Awesome-CloudComputing-Datasets" target="_blank" rel="noopener noreferrer" aria-label="云计算公开数据集综述 · 索引">索引</a></div></li>
 <li><h3>Google Borg 集群轨迹</h3><p>公开生产集群的任务事件、资源请求与使用记录，可分析调度约束和负载波动。</p><div class="destinations"><a href="https://github.com/google/cluster-data" target="_blank" rel="noopener noreferrer" aria-label="Google Borg 集群轨迹 · 数据">数据</a></div></li>

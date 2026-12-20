@@ -20,11 +20,11 @@
 <link rel="stylesheet" href="../edition.css?v=91791356c7">
 <script defer src="../edition.js?v=e64b79a6fc"></script>
 <link rel="stylesheet" href="../studies.css?v=5b1e05f260">
-<script defer src="../studies.js?v=7f1b1d0873"></script>
+<script defer src="../studies.js?v=4fda673ec1"></script>
 <link rel="stylesheet" href="../atmosphere.css?v=05ce821530">
 <script src="../atmosphere.js?v=9065f8343a"></script>
-<link rel="stylesheet" href="../library.css?v=7340a9998c">
-<script defer src="../library.js?v=5847152811"></script>
+<link rel="stylesheet" href="../library.css?v=70b66ff37d">
+<script defer src="../library.js?v=99a078de66"></script>
 </head>
 <body class="back-to-top-page library">
 <div id="page-top" tabindex="-1" role="region" aria-label="页首"></div>
@@ -75,16 +75,18 @@
 </header>
 <nav class="subjects" aria-label="切换研究方向"><a href="power.html" aria-label="绿色计算"><span>绿色计算</span><span>节能</span></a><a href="scheduling.html" aria-label="算力与算电"><span>算力与算电</span><span>调度</span></a><a href="llm.html" aria-label="大模型与智能体"><span>大模型与智能体</span><span>大模型</span></a><a href="ts.html" aria-label="时序预测" aria-current="page"><span>时序预测</span><span>时序</span></a><a href="fl.html" aria-label="边缘与联邦"><span>边缘与联邦</span><span>边缘与联邦</span></a></nav>
 <figure class="task-example">
-<a class="enlarge" href="../assets/reading-ts.svg?v=16284e303f" aria-label="放大查看时序预测模型与应用示意图" data-caption="时序预测模型与应用 · 任务示意图">
+<div class="task-label"><strong>任务示意</strong><span>网约车需求预测</span></div>
+<a class="enlarge" href="../assets/reading-ts.svg?v=16284e303f" aria-label="放大查看时序预测模型与应用示意图" data-caption="任务示意 · 网约车需求预测">
 <img src="../assets/reading-ts.svg?v=16284e303f" width="500" height="210" alt="订单量示意图。左侧两天都出现早晚高峰，右侧为模型预测的下一天订单量，阴影表示预测的不确定性。">
 </a>
-<figcaption><h2>根据过去两天的订单量，预测今天的需求</h2><p>网约车订单量通常在早晚高峰上升。时序预测模型从历史订单中学习这种变化规律，估计未来各时段的用车需求。</p></figcaption>
+<figcaption><h2>预测网约车的早晚高峰</h2><p>每天零点，平台根据过去两天的订单记录，预测当天各时段的订单量。除了每天重复出现的高峰，天气变化、节假日和大型活动也会影响出行需求。</p>
+<div class="related"><span>相关资料</span><a href="#ref-cyclenet">CycleNet</a><a href="#ref-ridebench">RideBench</a></div></figcaption>
 </figure>
 <div class="library-grid">
+<div class="find" hidden><label><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="搜索本方向资料" aria-label="搜索本方向资料"></label><output aria-live="polite"></output></div>
 <nav class="contents" aria-label="资料分类"><strong>本页目录</strong><a href="#part-1">教材与综述</a><a href="#part-2">团队开源成果</a><a href="#part-3">经典模型与外生变量</a><a href="#part-4">时序基础模型</a><a href="#part-5">数据集与评测基准</a><a href="#part-6">预测框架与工具</a><a href="#part-7">异常检测与缺失数据</a>
 <a class="papers" href="../publications.html?topic=ts">本方向论文 →</a></nav>
 <div class="shelf">
-<div class="find" hidden><label><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="搜索本方向资料" aria-label="搜索本方向资料"></label><output aria-live="polite"></output></div>
 <p class="empty" hidden>未找到相关资料，请更换关键词。</p>
 <section id="part-1"><h2><span>01</span>教材与综述</h2>
 <ul><li><h3>Forecasting: Principles and Practice</h3><p>Hyndman 与 Athanasopoulos 的开放教材，涵盖时序分解、指数平滑、ARIMA 和预测区间。</p><div class="destinations"><a href="https://otexts.com/fpp3/" target="_blank" rel="noopener noreferrer" aria-label="Forecasting: Principles and Practice · 英文版">英文版</a><a href="https://otexts.com/fpp3cn/" target="_blank" rel="noopener noreferrer" aria-label="Forecasting: Principles and Practice · 中文版">中文版</a></div></li>
@@ -93,10 +95,10 @@
 <li><h3>TSFpaper</h3><p>按模型结构和应用领域整理时间序列与时空预测论文。</p><div class="destinations"><a href="https://github.com/ddz16/TSFpaper" target="_blank" rel="noopener noreferrer" aria-label="TSFpaper · 索引">索引</a></div></li></ul></section>
 <section id="part-2"><h2><span>02</span>团队开源成果</h2>
 <ul><li><h3>SparseTSF<small>ACAT</small></h3><p>跨周期采样将长序列拆成较短的子序列，以少量参数完成长期预测。</p><div class="destinations"><a href="https://proceedings.mlr.press/v235/lin24n.html" target="_blank" rel="noopener noreferrer" aria-label="SparseTSF · ICML">ICML</a><a href="https://doi.org/10.1109/TPAMI.2025.3602445" target="_blank" rel="noopener noreferrer" aria-label="SparseTSF · TPAMI">TPAMI</a><a href="https://github.com/lss-1138/SparseTSF" target="_blank" rel="noopener noreferrer" aria-label="SparseTSF · 代码">代码</a></div></li>
-<li><h3>CycleNet<small>ACAT</small></h3><p>用可学习的周期模板分离重复模式，预测剩余变化后再恢复周期分量。</p><div class="destinations"><a href="https://arxiv.org/abs/2409.18479" target="_blank" rel="noopener noreferrer" aria-label="CycleNet · 论文">论文</a><a href="https://github.com/ACAT-SCUT/CycleNet" target="_blank" rel="noopener noreferrer" aria-label="CycleNet · 代码">代码</a></div></li>
+<li id="ref-cyclenet" tabindex="-1"><h3>CycleNet<small>ACAT</small></h3><p>用可学习的周期模板分离重复模式，预测剩余变化后再恢复周期分量。</p><div class="destinations"><a href="https://arxiv.org/abs/2409.18479" target="_blank" rel="noopener noreferrer" aria-label="CycleNet · 论文">论文</a><a href="https://github.com/ACAT-SCUT/CycleNet" target="_blank" rel="noopener noreferrer" aria-label="CycleNet · 代码">代码</a></div></li>
 <li><h3>SegRNN<small>ACAT</small></h3><p>以序列片段作为循环网络的输入单元，减少长序列预测中的递归步数。</p><div class="destinations"><a href="https://ieeexplore.ieee.org/document/11313095" target="_blank" rel="noopener noreferrer" aria-label="SegRNN · 论文">论文</a><a href="https://github.com/lss-1138/SegRNN" target="_blank" rel="noopener noreferrer" aria-label="SegRNN · 代码">代码</a></div></li>
 <li><h3>TQNet<small>ACAT</small></h3><p>借助时间查询向量建模多变量序列中的时间规律与变量依赖。</p><div class="destinations"><a href="https://proceedings.mlr.press/v267/lin25e.html" target="_blank" rel="noopener noreferrer" aria-label="TQNet · 论文">论文</a><a href="https://github.com/ACAT-SCUT/TQNet" target="_blank" rel="noopener noreferrer" aria-label="TQNet · 代码">代码</a></div></li>
-<li><h3>RideBench<small>ACAT</small></h3><p>网约车预测基准，覆盖天气、节假日与大型活动影响。合成数据由滴滴开放平台提供。</p><div class="destinations"><a href="https://arxiv.org/abs/2610.11164" target="_blank" rel="noopener noreferrer" aria-label="RideBench · 论文">论文</a><a href="https://outreach.didichuxing.com/opendata/datasets" target="_blank" rel="noopener noreferrer" aria-label="RideBench · 数据集">数据集</a><a href="https://github.com/ACAT-SCUT/ridebench" target="_blank" rel="noopener noreferrer" aria-label="RideBench · 代码">代码</a></div></li></ul></section>
+<li id="ref-ridebench" tabindex="-1"><h3>RideBench<small>ACAT</small></h3><p>网约车预测基准，覆盖天气、节假日与大型活动影响。合成数据由滴滴开放平台提供。</p><div class="destinations"><a href="https://arxiv.org/abs/2610.11164" target="_blank" rel="noopener noreferrer" aria-label="RideBench · 论文">论文</a><a href="https://outreach.didichuxing.com/opendata/datasets" target="_blank" rel="noopener noreferrer" aria-label="RideBench · 数据集">数据集</a><a href="https://github.com/ACAT-SCUT/ridebench" target="_blank" rel="noopener noreferrer" aria-label="RideBench · 代码">代码</a></div></li></ul></section>
 <section id="part-3"><h2><span>03</span>经典模型与外生变量</h2>
 <ul><li><h3>DLinear</h3><p>将序列分解为趋势项和剩余项，分别用线性映射预测。</p><div class="destinations"><a href="https://arxiv.org/abs/2205.13504" target="_blank" rel="noopener noreferrer" aria-label="DLinear · 论文">论文</a><a href="https://github.com/cure-lab/LTSF-Linear" target="_blank" rel="noopener noreferrer" aria-label="DLinear · 代码">代码</a></div></li>
 <li><h3>PatchTST</h3><p>将相邻时间点切成片段作为 Transformer 的输入，各通道共享模型参数。</p><div class="destinations"><a href="https://arxiv.org/abs/2211.14730" target="_blank" rel="noopener noreferrer" aria-label="PatchTST · 论文">论文</a><a href="https://github.com/yuqinie98/PatchTST" target="_blank" rel="noopener noreferrer" aria-label="PatchTST · 代码">代码</a></div></li>

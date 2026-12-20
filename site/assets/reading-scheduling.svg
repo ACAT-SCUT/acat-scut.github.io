@@ -22,12 +22,12 @@
 <path d="M470 70V169" stroke="#c4d6e4" stroke-width="1" stroke-dasharray="3 3" fill="none"/>
 <text x="91" y="99" fill="#163958" font-size="15" font-weight="600" text-anchor="end">原排期</text>
 <rect x="110" y="79" width="360" height="31" rx="4" fill="#e5effa" stroke="none"/>
-<rect x="110" y="79" width="86" height="31" rx="4" fill="#296ba9" stroke="none"/>
-<text x="153" y="100" fill="white" font-size="14" font-weight="550" text-anchor="middle">在线推理</text>
+<rect x="110" y="79" width="90" height="31" rx="4" fill="#296ba9" stroke="none"/>
+<text x="155" y="100" fill="white" font-size="14" font-weight="550" text-anchor="middle">固定作业</text>
 <text x="91" y="146" fill="#163958" font-size="15" font-weight="600" text-anchor="end">调整后</text>
 <rect x="110" y="126" width="360" height="31" rx="4" fill="#e5effa" stroke="none"/>
-<rect x="110" y="126" width="86" height="31" rx="4" fill="#296ba9" stroke="none"/>
-<text x="153" y="147" fill="white" font-size="14" font-weight="550" text-anchor="middle">在线推理</text>
+<rect x="110" y="126" width="90" height="31" rx="4" fill="#296ba9" stroke="none"/>
+<text x="155" y="147" fill="white" font-size="14" font-weight="550" text-anchor="middle">固定作业</text>
 <rect x="350" y="79" width="90" height="31" rx="4" fill="#f7dfc9" stroke="none"/>
 <text x="395" y="100" fill="#bc5426" font-size="14" font-weight="550" text-anchor="middle">批量训练</text>
 <rect x="230" y="126" width="90" height="31" rx="4" fill="#00847f" stroke="none"/>
