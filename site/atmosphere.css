@@ -49,10 +49,10 @@ h1 {font-size:32px;letter-spacing:.014em;font-weight:700}
 .about p:not(.kicker):not(.english-name) {line-height:1.85;font-size:16px}
 .about strong {color:var(--ink);font-weight:670}
 .profile {margin-top:24px}
-h2,.home-page h2 {font-size:22px;font-weight:670}
+h2,main .section-heading h2 {font-size:22px;font-weight:670}
 .home-page .section-heading,.research-area .section-heading {justify-content:space-between}
-.home-page .section-heading h2,.research-area .section-heading h2 {display:flex;align-items:center;gap:10px}
-.home-page .section-heading h2:before,.research-area .section-heading h2:before {content:"";height:.83em;width:4px;border-radius:3px;background:var(--aqua)}
+main .section-heading h2 {display:flex;align-items:center;gap:10px;line-height:1.4;color:var(--ink)}
+main .section-heading h2:before {content:"";height:.83em;flex:0 0 4px;border-radius:3px;background:var(--aqua)}
 .home-page .section {margin-top:28px}
 .home-page .news-list li {padding:9px 0;line-height:1.7;border-bottom:1px solid var(--line-soft);grid-template-columns:76px 1fr;align-items:baseline}
 .news-list time {color:var(--muted);letter-spacing:-.02em;font-size:13px}
@@ -68,6 +68,12 @@ h2,.home-page h2 {font-size:22px;font-weight:670}
 .catalog-filters button[aria-pressed=true] {border-color:transparent;color:var(--accent)}
 .catalog-filters button:hover {text-decoration:none}
 .catalog-tools input,.catalog-tools select {border-radius:7px;background:var(--bg);color:var(--text);padding:7px 11px}
+.crumb {display:flex;gap:10px;color:var(--muted);align-items:center;font-size:14px}
+.crumb span {opacity:.55}
+.crumb + h1 {margin:9px 0 0;line-height:1.4}
+main .research-evidence h3,main #postdoc h3 {color:var(--ink);font-size:16px;font-weight:650}
+.honor {white-space:nowrap}
+.works li div span:not(.research-project-note) {white-space:normal}
 .catalog-year h2 {color:var(--ink);font-size:24px}
 .catalog-title a {font-weight:630}
 .catalog-title {line-height:1.48}
@@ -76,7 +82,7 @@ h2,.home-page h2 {font-size:22px;font-weight:670}
 .catalog-record {padding:17px 0}
 .roster-cohort h4,.roster-degree h5 {font-size:14px}
 .roster-cohort {padding:11px 0}
-.roster-group h3 {font-size:20px}
+.roster-group h3 {font-size:18px;color:var(--ink)}
 .research-evidence li span:not(.research-project-note) {color:var(--muted)}
 .study img,.method img {border-radius:8px}
 [data-theme=dark] :is(.study img,.method img) {background:white;filter:brightness(.91)}
@@ -132,11 +138,24 @@ dialog.study,dialog.study button,.skip-link {background:var(--bg);color:var(--in
  .about h1,h1 {font-size:clamp(23px,6.55vw,28px)}
  .home-page .english-name {letter-spacing:0;font-size:15px;margin-bottom:14px}
  .about p:not(.kicker):not(.english-name) {font-size:15px;line-height:1.76}
- h2,.home-page h2 {font-size:19px}
+ h2,main .section-heading h2 {font-size:19px}
  .profile,.home-page .section {margin-top:20px}
  .home-page .news-list li {grid-template-columns:55px minmax(0,1fr);font-size:14px;padding:8px 0}
  .news-list time {font-size:11.5px}
  .news-archive {margin-left:0}
+}
+@media(max-width:480px){
+ main .research-index,main .subjects {
+   display:grid;
+   grid-template-columns:repeat(3,max-content);
+   justify-content:start;
+   justify-items:start;
+   column-gap:clamp(12px,5vw,24px);
+ }
+ main .research-index a,main .subjects a {font-size:14px}
+}
+@media(max-width:310px){
+ main .research-index,main .subjects {display:flex;flex-wrap:wrap}
 }
 @media(prefers-reduced-motion:no-preference){
  a,button,.roster-cohort,.catalog-record,.news-list li {transition:background-color .17s,color .17s}
@@ -190,4 +209,14 @@ dialog.study,dialog.study button,.skip-link {background:var(--bg);color:var(--in
 footer {align-items:center;gap:6px 12px}
 @media(max-width:800px){
   .back-to-top-page footer {padding-bottom:56px}
+}
+
+/* Standalone outbound links. Keep inline citations free of icons. */
+.faculty-intro .paper-links a[href^="https:"]::after,
+#graduate-admissions a[href^="https:"]::after,
+#postdoc a[href^="https:"]::after {
+  content:"↗";
+  margin-left:.28em;
+  font-size:.78em;
+  color:var(--muted);
 }

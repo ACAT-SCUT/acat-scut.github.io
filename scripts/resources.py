@@ -8,12 +8,6 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
-SHORT = dict(power="绿色计算", scheduling="算力与算电", llm="大模型与智能体", ts="时序预测", fl="边缘与联邦")
-
-
-MOBILE = dict(power="节能", scheduling="调度", llm="大模型", ts="时序", fl="边缘与联邦")
-
-
 # Keep previously shared fragment URLs working after removing the figure shortcuts.
 LEGACY_REFS = {
     "power": ["TEVP", "SustainDC"],
@@ -70,9 +64,10 @@ def render(directions):
         head = top.replace('研究方向 · ACAT', f'{title} · 学习资料 · ACAT').replace(
             'https://acat-scut.github.io/research.html', f'https://acat-scut.github.io/resources/{key}.html')
         toc, sections, tabs = [], [], []
-        for other, label in SHORT.items():
+        for subject in directions:
+            other, label = subject['id'], escape(subject['short'])
             active = ' aria-current="page"' if other == key else ''
-            tabs.append(f'<a href="{other}.html" aria-label="{label}"{active}><span>{label}</span><span>{MOBILE[other]}</span></a>')
+            tabs.append(f'<a href="{other}.html"{active}>{label}</a>')
         for i, group in enumerate(groups, 1):
             label = escape(group['title'])
             team_section = group['title'].startswith('团队')
@@ -98,7 +93,7 @@ def render(directions):
 <div class="library-grid">
 <div class="find" hidden><label><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="搜索本方向资料" aria-label="搜索本方向资料"></label><output aria-live="polite"></output></div>
 <nav class="contents" aria-label="资料分类"><strong>本页目录</strong>{"".join(toc)}
-<a class="papers" href="../publications.html?topic={key}">本方向论文 →</a></nav>
+<a class="papers" href="../publications.html?topic={key}">完整论文 →</a></nav>
 <div class="shelf">
 <p class="empty" hidden>未找到相关资料，请更换关键词。</p>
 {chr(10).join(sections)}

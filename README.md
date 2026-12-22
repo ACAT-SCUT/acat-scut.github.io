@@ -11,7 +11,7 @@
 ## 信息更新原则
 
 - **首页简介和合作。** 依照团队确认的介绍材料更新机构、人员、合作与荣誉。涉及「近五年」等统计时，核对起止区间和口径，区分团队数据与个人数据。新增合作企业、项目名称及进展须经相关老师确认可公开。
-- **最新动态。** 保留有明确日期和出处的团队进展，例如重要论文录用、奖项、学术荣誉或项目进展。日期写事件实际发生的月份，区分录用、在线发表和正式刊出。正文交代人、事和结果，有论文、获奖名单或官方报道时附对应链接。首页自动显示最新五条，其余可展开。
+- **最新动态。** 保留有明确日期和出处的团队进展，例如重要论文录用、奖项、学术荣誉或项目进展。日期写事件实际发生的月份，区分录用、在线发表和正式刊出。正文交代人、事和结果，有论文、获奖名单或官方报道时附对应链接。首页动态按月份倒序排列，列表高度随前五条的实际高度调整，较小屏幕最多占视口高度的 65%。更早的动态可在列表内滚动查看。
 - **研究方向和项目。** 按老师确认的方向、研究内容与课题对应关系更新。状态标为「预研」的课题，按确认进展再修改。项目名称、类别、周期和资助信息以获准公开的立项材料为准。
 - **论文成果。** 用 Google Scholar 发现条目，优先以出版方、正式论文集、DOI 或论文原文核对作者、题目、出处和年份。检查同一成果的预印本、会议版和期刊扩展版，避免重复收录。只添加内容确实对应的方向标签。完整核查并更新目录后，把 `source.date` 改为本次收录截止日期。若只校正个别条目，沿用已有日期。
 - **成员、招生和联系方式。** 成员按在校、往届及入学年级维护。毕业去向、肖像和成员资料采用已确认可以公开的版本。招生类别、应聘要求、邮箱和办公地址以团队或学院确认的信息为准。
@@ -24,15 +24,17 @@
 | 首页简介与联系 | [site/index.html](site/index.html) 的 `#about` 和 `#join`。邮箱或地址调整时一并核对加入页。 |
 | 首页动态 | [content/news.json](content/news.json)。每条填写 `month`（`YYYY-MM`）和 `parts`，按阅读顺序填写 `text`，有链接的文字同时填写 `url`。 |
 | 相关学习资料 | [content/resources/](content/resources/)。每个方向一份 JSON，按分类顺序呈现。参见下文。 |
-| 研究方向 | [content/research.json](content/research.json)。`title` 和 `summary` 用于首页及方向页，`short` 用于方向目录与论文标签，`projects` 填课题名及可选的项目锚点和状态，`featured` 引用代表论文 ID。沿用既有方向 ID，例如 `llm`。 |
+| 研究方向 | [content/research.json](content/research.json)。`title` 和 `summary` 用于首页及方向页，`short` 用于方向目录、学习资料导航与论文标签，`projects` 填课题名及可选的项目锚点和状态，`featured` 引用代表论文 ID。沿用既有方向 ID，例如 `llm`。 |
 | 论文目录 | [content/publications.json](content/publications.json) 的 `records`。新增条目填写稳定的 `id`、`title`、`authors`、`venue`、`year` 和 `url` 或 `scholar`。`topics` 可填多个方向 ID，也可留空数组。题名或卷期更新时沿用原 `id`，以免旧链接失效。 |
-| 科研项目 | [site/projects.html](site/projects.html)。维护纵向、横向课题条目，沿用已有 `project-*` 锚点，检查研究方向中的链接。 |
+| 科研项目 | [content/projects.json](content/projects.json)。纵向和横向课题直接显示在研究方向页，旧地址 `projects.html` 仅用于跳转。维护项目时，沿用已有 `project-*` 锚点，检查研究方向中的链接。 |
 | 团队成员 | [site/people.html](site/people.html)。院系、导师资料及在校、往届名录在此维护。每个入学年级内按博士、硕士分行，有成员的类别才展示。毕业后移到往届相同年级和类别。 |
 | 加入与联系 | [site/join.html](site/join.html)。维护招生与应聘信息，核对学院公告和首页联系入口。 |
 | 侧边栏与公众号 | 侧边栏在各个 `site/*.html` 中。改导师入口、公众号名称或二维码时，搜索对应文案或文件名逐页更新，包含 404 页面。二维码位于 [site/assets/abc-wechat-qrcode.png](site/assets/abc-wechat-qrcode.png)。 |
 | 累计访问 | [site/site-visit-counter.js](site/site-visit-counter.js) 为正式站的各内容页加载同一个 Hits.sh 计数。新增页面时沿用 `<footer>` 并引入该脚本，保留现有服务地址的路径以沿用历史累计值。 |
 
 首页 `NEWS` 和 `RESEARCH` 标记内的片段，以及 [研究方向页](site/research.html) 和 [论文成果页](site/publications.html) 的 `<main>` 正文由 [scripts/build_catalog.py](scripts/build_catalog.py) 生成。更新这些内容时先改源数据，再运行生成脚本。页面外层的侧边栏和页脚可直接编辑。
+
+研究方向的图注和代表论文与论文列表共用会刊、年份和荣誉格式。图注通过 `content/diagrams.json` 的 `paper` 关联论文 ID。论文列表由 [scripts/citations.py](scripts/citations.py) 统一显示会议或期刊名与年份。保留原始刊名、卷期和页码供搜索。确认完整署名后可用 `display_authors` 补全缩写，`equal_contributors` 填写共同第一作者姓名数组，与展示名一致。
 
 ## 本地检查和发布
 

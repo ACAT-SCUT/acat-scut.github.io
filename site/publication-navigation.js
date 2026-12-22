@@ -8,6 +8,7 @@
   const selected = controls.querySelector("#featured");
   const yearControl = controls.querySelector("#catalog-year");
   const status = document.querySelector(".catalog-count");
+  const legend = document.querySelector(".contribution-key");
   const empty = document.querySelector(".catalog-empty");
   const years = [...list.querySelectorAll(".catalog-year")];
   const entries = years.map(section => ({
@@ -51,6 +52,7 @@
     status.textContent = count === Number(status.dataset.total)
       ? `共 ${count} 条`
       : `显示 ${count} 条，共 ${status.dataset.total} 条`;
+    legend.hidden = !list.querySelector(".catalog-record:not([hidden]) .catalog-authors sup");
     empty.hidden = count !== 0;
   }
 

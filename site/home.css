@@ -106,21 +106,44 @@
   font-weight: 650;
 }
 
-.news-archive {
-  margin-top: 8px;
+#updates {position: relative}
+#updates::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: var(--news-top, 0);
+  height: var(--news-thumb, 0);
+  width: 4px;
+  border-radius: 4px;
+  background: var(--muted);
+  opacity: .55;
+  pointer-events: none;
 }
 
-.news-archive summary {
-  width: fit-content;
-  min-height: 26px;
-  color: var(--accent);
-  cursor: pointer;
-  font-size: .875rem;
-  font-weight: 600;
+.news-window {
+  max-height: min(var(--news-height, 20rem), 65vh);
+  overflow-y: auto;
+  padding-right: 12px;
+  scrollbar-gutter: stable;
 }
 
-.news-archive[open] summary {
-  margin-bottom: 5px;
+.news-window:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.news-window::-webkit-scrollbar {width: 6px}
+.news-window::-webkit-scrollbar-track {background: var(--line-soft); border-radius: 4px}
+.news-window::-webkit-scrollbar-thumb {background: var(--line-section); border-radius: 4px}
+.news-window:hover::-webkit-scrollbar-thumb {background: var(--muted)}
+
+@supports not selector(::-webkit-scrollbar) {
+  .news-window {scrollbar-width: thin; scrollbar-color: var(--muted) var(--line-soft)}
+}
+
+@media print {
+  #updates::after {display: none}
+  .news-window {max-height: none; overflow: visible; padding: 0}
 }
 
 @media (max-width: 600px) {

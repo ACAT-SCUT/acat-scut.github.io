@@ -46,7 +46,11 @@
       "topics": [
         "llm"
       ],
-      "publication_detail": "已录用 · 肖湘玺、都端阳为共同第一作者"
+      "publication_detail": "已录用 · 肖湘玺、都端阳为共同第一作者",
+      "equal_contributors": [
+        "Xiangxi Xiao",
+        "Duanyang Du"
+      ]
     },
     {
       "id": "paper-tacr-2026",
@@ -631,8 +635,8 @@
       "topics": [
         "ts"
       ],
-      "short": "SparseTSF 期刊扩展版",
-      "summary": "在稀疏时序建模框架中进一步研究轻量化与鲁棒性；为 ICML 2024 工作的期刊扩展版。",
+      "short": "SparseTSF",
+      "summary": "在稀疏时序建模框架中进一步研究轻量化与鲁棒性。",
       "doi": "10.1109/tpami.2025.3602445",
       "links": [
         {
@@ -647,7 +651,7 @@
       "figure": "assets/sparsetsf-model.png",
       "series": {
         "id": "paper-sparsetsf-2024",
-        "label": "查看 ICML 会议版"
+        "label": "SparseTSF · ICML 2024 →"
       },
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:Azgs6IHzeyYC"
     },
@@ -1221,7 +1225,8 @@
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:DXE8ND7PrJAC",
       "topics": [
         "power"
-      ]
+      ],
+      "display_authors": "Wenjun Lin, Jianpeng Lin, Jiachun Li, Mian Guo, Ligang He, Weiwei Lin"
     },
     {
       "id": "scholar-QoJ_w57xiyAC",
@@ -1515,7 +1520,7 @@
       "topics": [
         "ts"
       ],
-      "short": "SparseTSF 会议版",
+      "short": "SparseTSF",
       "summary": "通过跨周期稀疏预测分离周期性与趋势，以极少参数完成长时间序列预测。",
       "links": [
         {
@@ -1529,7 +1534,7 @@
       ],
       "series": {
         "id": "paper-sparsetsf-2026",
-        "label": "查看 IEEE TPAMI 期刊扩展版"
+        "label": "SparseTSF · IEEE TPAMI 2026 →"
       },
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:hQUaER0FWQ4C",
       "honor": "ESI 高被引论文"
@@ -1627,7 +1632,8 @@
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&pagesize=100&citation_for_view=IWsha94AAAAJ:naSTrk-c4S8C",
       "topics": [
         "power"
-      ]
+      ],
+      "display_authors": "Jianpeng Lin, Wenjun Lin, Weiwei Lin, Tianyi Liu, Jiangtao Wang, Hongliang Jiang"
     },
     {
       "id": "scholar-27LrP4qxOz0C",
@@ -2065,7 +2071,8 @@
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:qwy9JoKyICEC",
       "topics": [
         "fl"
-      ]
+      ],
+      "display_authors": "Huabin Wang, Yuping Chen, Bo Liu, Ruichao Mo, Weiwei Lin"
     },
     {
       "id": "scholar-HGTzPopzzJcC",
@@ -2098,7 +2105,8 @@
       "topics": [
         "power",
         "ts"
-      ]
+      ],
+      "display_authors": "Jianpeng Lin, Weiwei Lin, Wenjun Lin, Jiangtao Wang, Hongliang Jiang"
     },
     {
       "id": "scholar-U_HPUtbDl20C",
@@ -3249,7 +3257,8 @@
       "venue": "2011 Third Pacific-Asia Conference on Circuits, Communications and System … , 2011",
       "year": 2011,
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=100&pagesize=100&citation_for_view=IWsha94AAAAJ:P5F9QuxV20EC",
-      "topics": []
+      "topics": [],
+      "display_authors": "Weiwei Lin, Liang Chen, Bo Liu"
     },
     {
       "id": "scholar-MXK_kJrjxJIC",
@@ -3364,7 +3373,8 @@
       "venue": "2009 First International Workshop on Education Technology and Computer … , 2009",
       "year": 2009,
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=200&pagesize=100&citation_for_view=IWsha94AAAAJ:u5HHmVD_uO8C",
-      "topics": []
+      "topics": [],
+      "display_authors": "Min Dong, Sheng Bi, Deyu Qi, Weiwei Lin"
     },
     {
       "id": "scholar-JV2RwH3_ST0C",
@@ -3601,10 +3611,13 @@
       "id": "scholar-HhcuHIWmDEUC",
       "title": "A Flexible Data Structure for Heterogeneous Information Integration",
       "authors": "XY WANG, DY QI, WW LIN, NQ ZHOU",
-      "venue": "",
-      "year": null,
+      "venue": "DEStech Transactions on Computer Science and Engineering",
+      "year": 2017,
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=IWsha94AAAAJ&cstart=300&pagesize=100&citation_for_view=IWsha94AAAAJ:HhcuHIWmDEUC",
-      "topics": []
+      "topics": [],
+      "doi": "10.12783/dtcse/cst2017/12521",
+      "url": "https://doi.org/10.12783/dtcse/cst2017/12521",
+      "display_authors": "Xin-Yang Wang, De-Yu Qi, Wei-Wei Lin, Na-Qin Zhou"
     }
   ]
 }
