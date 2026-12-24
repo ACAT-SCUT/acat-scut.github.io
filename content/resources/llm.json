@@ -17,6 +17,13 @@
         }
       ],
       [
+        "Cool Papers（papers.cool）",
+        "按学科浏览 arXiv 每日新论文，按会议和年份查找录用论文。",
+        {
+          "论文检索": "https://papers.cool/"
+        }
+      ],
+      [
         "Terminal-Bench",
         "比较智能体完成终端任务的成功率、耗时与成本，可用 Harbor 复现实验。",
         {
@@ -141,6 +148,13 @@
   {
     "title": "教程与示例代码",
     "items": [
+      [
+        "MiniMind",
+        "以 6400 万参数的语言模型为例，提供从数据清洗、预训练、监督微调到强化学习对齐的完整代码，涵盖 LoRA、工具调用、智能体强化学习与模型蒸馏。",
+        {
+          "代码": "https://github.com/jingyaogong/minimind"
+        }
+      ],
       [
         "Keras Code Examples",
         "按自然语言处理、视觉和生成建模等主题整理的示例代码。",
