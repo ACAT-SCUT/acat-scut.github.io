@@ -1,7 +1,7 @@
 (() => {
   const panel = document.querySelector('.news-window');
   if (!panel || !window.ResizeObserver) return;
-  const rows = [...panel.querySelectorAll('li')].slice(0, 8);
+  const rows = [...panel.querySelectorAll('li')].slice(0, 6);
   if (!rows.length) return;
 
   // Only supplement overlay scrollbars, which can disappear when idle.
